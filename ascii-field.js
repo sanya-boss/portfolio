@@ -46,14 +46,20 @@
   const inGutter = x => { const c = column(); return enabled && w >= MIN_W && x > DOCK && (x < c.l || x > c.r); };
   const blit = (ch, hot, x, y) => { const i = atlas.idx[ch]; if (i === undefined) return; const s = atlas.cw; ctx.drawImage(atlas.sheet, i * s, hot ? s : 0, s, s, (x - CELL / 2) * dpr, (y - CELL / 2) * dpr, s, s); };
 
+  // The loop only runs while the field is visible; it sleeps (no rAF at all) when the field is off,
+  // the window is narrow, hidden or unfocused, and wake() restarts it on input, scroll, resize or toggle.
+  let rafId = 0, scrolledAt = -1e9;
+  const wake = () => { if (!rafId && cv) rafId = requestAnimationFrame(frame); };
   function frame(ts) {
-    requestAnimationFrame(frame);
-    placeButton();
+    rafId = 0;
     const fp = fadeP(ts), fading = ts - fadeT0 < FADE_MS;
-    if (fp <= 0.001 || w < MIN_W || document.hidden || !focused) { if (last !== -1) { ctx.clearRect(0, 0, cv.width, cv.height); last = -1; } return; }
+    if ((fp <= 0.001 && !fading) || w < MIN_W || document.hidden || !focused) { if (last !== -1) { ctx.clearRect(0, 0, cv.width, cv.height); last = -1; } return; }
+    rafId = requestAnimationFrame(frame);
     const t = now();
+    // The field follows scrollY, so while the page scrolls it redraws every frame to stay in step.
+    const scrolling = ts - scrolledAt < 200;
     const busy = fading || down || waves.length || trail.length || ts - lastInput < IDLE_AFTER;
-    if (ts - last < 1000 / (busy ? FPS_ACTIVE : FPS_IDLE)) return; last = ts;
+    if (!scrolling && ts - last < 1000 / (busy ? FPS_ACTIVE : FPS_IDLE)) return; last = ts;
     const col = column(), sy = scrollY * 0.15;
     ctx.clearRect(0, 0, cv.width, cv.height);
     mAct += ((mx > 0 ? 1 : 0) - mAct) * 0.15;
@@ -114,13 +120,16 @@
     document.body.appendChild(cv); ctx = cv.getContext('2d');
     colors = { dim: css('--text-subtle', '#6B6B6B'), hot: css('--text-strong', '#FFFFFF') };
     size(); focused = document.hasFocus() || window.top !== window;
-    addEventListener('resize', size);
-    addEventListener('focus', () => { focused = true; lastInput = performance.now(); });
+    addEventListener('resize', () => { size(); placeButton(); wake(); });
+    addEventListener('focus', () => { focused = true; lastInput = performance.now(); wake(); });
+    addEventListener('scroll', () => { if (enabled || fadeFrom > 0) { scrolledAt = performance.now(); wake(); } }, { passive: true });
+    document.addEventListener('visibilitychange', wake);
     addEventListener('blur', () => { focused = false; down = false; });
     addEventListener('pointermove', e => {
       if (e.pointerType !== 'mouse') return;
       mx = e.clientX; my = e.clientY; lastInput = performance.now(); focused = true;
       if (down) addTrail(e.clientX, e.clientY);
+      if (enabled) wake();
     }, { passive: true });
     document.addEventListener('mouseleave', () => { mx = my = -1e4; down = false; });
     addEventListener('pointerdown', e => {
@@ -129,12 +138,15 @@
       e.preventDefault(); // no text selection while drawing
       down = true; lastPt = null; lastInput = performance.now();
       waves.push({ x: e.clientX, y: e.clientY, t: now() }); if (waves.length > 6) waves.shift();
-      addTrail(e.clientX, e.clientY);
+      addTrail(e.clientX, e.clientY); wake();
     });
     addEventListener('pointerup', () => { down = false; lastPt = null; });
     new MutationObserver(readColors).observe(document.documentElement, { attributes: true, attributeFilter: ['style', 'class', 'data-theme'] });
     makeButton();
-    requestAnimationFrame(frame);
+    // The footer slot is rendered (and re-rendered on language change) by the page; place the toggle then.
+    let placeQ = false;
+    new MutationObserver(() => { if (!placeQ) { placeQ = true; requestAnimationFrame(() => { placeQ = false; placeButton(); }); } }).observe(document.body, { childList: true, subtree: true });
+    wake();
   }
   function paintBtn() {
     btn.setAttribute('aria-pressed', String(enabled));
@@ -173,7 +185,7 @@
       enabled = !enabled; localStorage.setItem('am-ascii', enabled ? 'on' : 'off');
       waves = []; trail = []; down = false; last = 0; lastInput = ts;
       busyAnim = true; btn.style.cursor = 'default'; btn.setAttribute('aria-busy', 'true');
-      paintBtn(); scrambleLabel();
+      paintBtn(); scrambleLabel(); wake();
       setTimeout(() => { busyAnim = false; btn.style.cursor = 'pointer'; btn.removeAttribute('aria-busy'); }, FADE_MS);
     });
     paintBtn(); placeButton();

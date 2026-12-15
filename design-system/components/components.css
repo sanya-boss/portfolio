@@ -24,8 +24,12 @@
 .am-badge--outline{background:transparent;border:var(--hairline) solid var(--border-strong);color:var(--text-muted)}
 .am-badge--live{background:var(--signal-live-dim);color:var(--signal-live)}
 .am-dot{width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
-.am-dot--pulse{box-shadow:0 0 0 0 currentColor;animation:am-pulse 2s var(--ease-out) infinite}
-@keyframes am-pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.5)}100%{box-shadow:0 0 0 6px rgba(74,222,128,0)}}
+/* Pulse ring: a scaled pseudo-element (transform + opacity) so the compositor animates it without repaints.
+   Same look as the old 0→6px box-shadow ring: a 6px dot scaled 3× = 18px. */
+.am-dot--pulse{position:relative}
+.am-dot--pulse::after{content:"";position:absolute;inset:0;border-radius:50%;background:rgb(74,222,128);opacity:0;pointer-events:none;animation:am-pulse 2s var(--ease-out) infinite}
+@keyframes am-pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(3);opacity:0}}
+@media (prefers-reduced-motion: reduce){.am-dot--pulse::after{animation:none}}
 .am-field{width:100%;min-height:40px;padding:10px 12px;border-radius:var(--radius-md);border:var(--hairline) solid var(--border-default);background:var(--surface-card);color:var(--text-strong);font:var(--fw-regular) var(--fs-14)/1.4 var(--font-sans);outline:none;transition:border-color var(--dur-fast),background var(--dur-fast)}
 .am-field::placeholder{color:var(--text-subtle)}
 .am-field:hover{border-color:var(--border-strong)}
