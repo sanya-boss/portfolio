@@ -144,10 +144,10 @@ html[style*="color-scheme: light"] .am-btn:not(.am-btn--ghost):not(.am-btn--prim
 
     <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:40px;padding:4px;border-radius:var(--radius-lg);border:var(--hairline) solid var(--border-default);background:var(--surface-card);box-shadow:var(--inset-highlight)">
       <div data-photo="1" style="position:relative;aspect-ratio:4/5;border-radius:var(--radius-md);overflow:hidden;background:var(--surface-sunken)">
-        <img src="../assets/images/about-1.jpg?v=3" alt="Aleksandr Mežennõi on a scrambler motorcycle" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block">
+        <img src="../assets/images/about-1.jpg?v=3" alt="Aleksandr Mežennõi on a scrambler motorcycle" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block">
       </div>
       <div data-photo="1" style="position:relative;aspect-ratio:4/5;border-radius:var(--radius-md);overflow:hidden;background:var(--surface-sunken)">
-        <img src="../assets/images/about-2.jpg?v=3" alt="Aleksandr Mežennõi on a motorcycle at night" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;display:block">
+        <img src="../assets/images/about-2.jpg?v=3" alt="Aleksandr Mežennõi on a motorcycle at night" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;display:block">
       </div>
     </div>
 
@@ -296,7 +296,7 @@ class Component extends DCLogic {
   initUsa() {
     if (!window.matchMedia('(hover: hover)').matches) return;
     const el = document.createElement('div'); el.className = 'am-tlgif'; el.setAttribute('aria-hidden', 'true');
-    const img = document.createElement('img'); img.alt = ''; img.src = '../assets/easter-eggs/america.webp'; el.appendChild(img);
+    const img = document.createElement('img'); img.alt = ''; img.decoding = 'async'; img.src = '../assets/easter-eggs/america.webp'; el.appendChild(img);
     document.body.appendChild(el); this.usaEl = el;
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let tx = 0, ty = 0, x = 0, y = 0, s = .85, ts = .85, on = false, raf = 0;
