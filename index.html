@@ -220,14 +220,14 @@ html[style*="color-scheme: light"] .am-btn:not(.am-btn--ghost):not(.am-btn--prim
     <section id="about" style="margin-top:var(--section-gap);scroll-margin-top:80px">
       <h2 style="margin:0 0 10px;font:var(--type-h2, 400 var(--fs-24)/1.2 var(--font-serif));font-family:var(--font-serif);letter-spacing:var(--ls-heading);color:var(--text-strong)">{{ t.toolsTitle }}</h2>
       <p style="margin:0;color:var(--text-muted);line-height:2.05;text-wrap:pretty">
-        <sc-for list="{{ toolText }}" as="seg" hint-placeholder-count="1"><sc-if value="{{ seg.isText }}">{{ seg.t }}</sc-if><sc-if value="{{ seg.isTool }}"><span class="am-tag" style="vertical-align:middle;margin:0 2px;color:var(--text-strong);font-weight:500;gap:6px"><sc-if value="{{ seg.mark }}"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;flex:none;border-radius:4px;background:var(--surface-inverse);color:var(--text-inverse);font:700 8.5px/1 var(--font-sans);letter-spacing:-0.02em">{{ seg.mark }}</span></sc-if><sc-if value="{{ seg.icon }}"><span class="am-icon" aria-hidden="true" style="width:14px;height:14px;color:var(--text-strong);--am-icon:{{ seg.icon }}"></span></sc-if>{{ seg.name }}</span></sc-if></sc-for>
+        <sc-for list="{{ toolText }}" as="seg" hint-placeholder-count="1"><sc-if value="{{ seg.isText }}">{{ seg.t }}</sc-if><sc-if value="{{ seg.isTool }}"><span class="am-tag" style="vertical-align:middle;margin:0 2px;color:var(--text-strong);font-weight:500;gap:6px"><sc-if value="{{ seg.mark }}"><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;flex:none;border-radius:4px;background:var(--surface-inverse);color:var(--text-inverse);font:700 8.5px/1 var(--font-sans);letter-spacing:-0.02em">{{ seg.mark }}</span></sc-if><sc-if value="{{ seg.logo }}" hint-placeholder-val="{{ false }}"><img src="{{ seg.logo }}" alt="" aria-hidden="true" width="16" height="16" decoding="async" style="display:block;width:16px;height:16px;flex:none;border-radius:4px"></sc-if><sc-if value="{{ seg.icon }}"><span class="am-icon" aria-hidden="true" style="width:14px;height:14px;color:var(--text-strong);--am-icon:{{ seg.icon }}"></span></sc-if>{{ seg.name }}</span></sc-if></sc-for>
       </p>
       <div style="display:grid;transition:grid-template-rows 420ms cubic-bezier(.22,1,.36,1), opacity 320ms cubic-bezier(.22,1,.36,1);grid-template-rows:{{ toolsRows }};opacity:{{ toolsOpacity }}" aria-hidden="{{ toolsHidden }}">
         <div style="min-height:0;overflow:hidden">
           <div style="display:flex;flex-direction:column;padding-top:14px">
             <sc-for list="{{ allTools }}" as="tl" hint-placeholder-count="6">
               <div style="display:flex;align-items:center;gap:14px;padding:12px 0;border-top:var(--hairline) solid var(--border-subtle)">
-                <span data-tool-tile="1" style="display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;border-radius:10px;border:var(--hairline) solid var(--border-default);background:{{ tl.bg }};color:{{ tl.fg }}"><sc-if value="{{ tl.mark }}"><span style="font:700 14px/1 var(--font-sans);letter-spacing:-0.02em">{{ tl.mark }}</span></sc-if><sc-if value="{{ tl.icon }}"><span class="am-icon" aria-hidden="true" style="width:20px;height:20px;--am-icon:{{ tl.icon }}"></span></sc-if><sc-if value="{{ tl.img }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="width:24px;height:24px;display:block;background:center/contain no-repeat;background-image:{{ tl.img }}"></span></sc-if></span>
+                <span data-tool-tile="1" style="display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;border-radius:10px;border:var(--hairline) solid var(--border-default);background:{{ tl.bg }};color:{{ tl.fg }}"><sc-if value="{{ tl.mark }}"><span style="font:700 14px/1 var(--font-sans);letter-spacing:-0.02em">{{ tl.mark }}</span></sc-if><sc-if value="{{ tl.logo }}" hint-placeholder-val="{{ false }}"><img src="{{ tl.logo }}" alt="" aria-hidden="true" width="40" height="40" decoding="async" style="display:block;width:100%;height:100%;border-radius:inherit"></sc-if><sc-if value="{{ tl.icon }}"><span class="am-icon" aria-hidden="true" style="width:20px;height:20px;--am-icon:{{ tl.icon }}"></span></sc-if><sc-if value="{{ tl.img }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="width:24px;height:24px;display:block;background:center/contain no-repeat;background-image:{{ tl.img }}"></span></sc-if></span>
                 <span style="display:flex;flex-direction:column;gap:2px;min-width:0">
                   <span style="font-size:15px;font-weight:500;line-height:1.3;color:var(--text-strong)">{{ tl.name }}</span>
                   <span style="font-size:13px;line-height:1.3;color:var(--text-subtle)">{{ tl.cat }}</span>
@@ -479,14 +479,14 @@ const LIGHT = {
   '--inset-highlight': 'none', '--shadow-md': '0 4px 16px rgba(0,0,0,.08)', '--shadow-lg': '0 16px 48px rgba(0,0,0,.14)', '--link': '#0A0A0A', '--link-hover': '#4A4A4A'
 };
 const TOOLS = {
-  figma: { name: 'Figma', icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/figma.svg)' }, ps: { name: 'Photoshop', mark: 'Ps' }, ai: { name: 'Illustrator', mark: 'Ai' },
+  figma: { name: 'Figma', icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/figma.svg)' }, ps: { name: 'Photoshop', logo: 'assets/icons/photoshop.svg' }, ai: { name: 'Illustrator', logo: 'assets/icons/illustrator.svg' },
   claude: { name: 'Claude', icon: 'url(https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/claude.svg)' }, cd: { name: 'Claude Design', icon: 'url(https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/claude.svg)' },
   cc: { name: 'Claude Code', icon: 'url(https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/claude.svg)' }, gh: { name: 'GitHub', icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/github.svg)' }
 };
 const LU = n => 'url(https://unpkg.com/lucide-static@0.460.0/icons/' + n + '.svg)';
 const TOOL_LIST = [
-  { name: 'Illustrator', mark: 'Ai', c: 'design', bg: '#330000', fg: '#FF9A00' },
-  { name: 'Photoshop', mark: 'Ps', c: 'photo', bg: '#001E36', fg: '#31A8FF' },
+  { name: 'Illustrator', logo: 'assets/icons/illustrator.svg', c: 'design', bg: '#330000', fg: '#FF9A00' },
+  { name: 'Photoshop', logo: 'assets/icons/photoshop.svg', c: 'photo', bg: '#001E36', fg: '#31A8FF' },
   { name: 'Claude Design', icon: TOOLS.cd.icon, c: 'tune', bg: '#D97757', fg: '#FFFFFF' },
   { name: 'Claude Code', icon: TOOLS.cc.icon, c: 'dev', bg: '#D97757', fg: '#FFFFFF' },
   { name: 'GitHub', icon: TOOLS.gh.icon, c: 'dev', bg: '#181717', fg: '#FFFFFF' },
@@ -499,7 +499,7 @@ const TOOL_CATS = {
   et: { design: 'Disain', photo: 'Fototöötlus', tune: 'Disaini viimistlemine', ai: 'Tehisintellekt', dev: 'Arendus', prod: 'Produktiivsus' }
 };
 const TAG_META = {
-  'Adobe Illustrator': { mark: 'Ai' }, 'Adobe Photoshop': { mark: 'Ps' },
+  'Adobe Illustrator': { logo: 'assets/icons/illustrator.svg' }, 'Adobe Photoshop': { logo: 'assets/icons/photoshop.svg' },
   'UI Design': { icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/layout-template.svg)' }, 'UI-дизайн': { icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/layout-template.svg)' }, 'UI-disain': { icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/layout-template.svg)' },
   'Print Design': { icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/printer.svg)' }, 'Полиграфия': { icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/printer.svg)' }, 'Trükidisain': { icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/printer.svg)' },
   'Social Media': { icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/megaphone.svg)' }, 'Соцсети': { icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/megaphone.svg)' }, 'Sotsiaalmeedia': { icon: 'url(https://unpkg.com/lucide-static@0.460.0/icons/megaphone.svg)' },
@@ -508,7 +508,7 @@ const TAG_META = {
 const PROJECT_VIDEOS = { LIIDIA: 'assets/video/liidia.mp4', SARLE: 'assets/video/sarle.mp4', 'QUEEN OF THE BALTIC': 'assets/video/queen.mp4', 'A-MEZTRANS': 'assets/video/ameztrans.mp4', 'BLACK ANTARRA': 'assets/video/antarra.mp4' };
 const GIF_VIDEOS = { LIIDIA: true, 'BLACK ANTARRA': true, 'A-MEZTRANS': true, SARLE: true, 'QUEEN OF THE BALTIC': true };
 const CARD_TOOLS = [
-  { name: 'Illustrator', mark: 'Ai' }, { name: 'Photoshop', mark: 'Ps' },
+  { name: 'Illustrator', logo: 'assets/icons/illustrator.svg' }, { name: 'Photoshop', logo: 'assets/icons/photoshop.svg' },
   { name: 'Claude Code', icon: 'https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/claude.svg' }, { name: 'Web Design', icon: 'https://unpkg.com/lucide-static@0.460.0/icons/monitor.svg' }, { name: 'Branding Design', icon: 'https://unpkg.com/lucide-static@0.460.0/icons/gem.svg' }
 ];
 const SMM_TOOL = { name: 'SMM', icon: 'https://unpkg.com/lucide-static@0.460.0/icons/megaphone.svg' };
@@ -709,7 +709,8 @@ class Component extends DCLogic {
       tools.forEach(t => {
         const i = document.createElement('span'); i.className = 'am-stack__i'; i.setAttribute('role', 'listitem'); i.tabIndex = 0; i.title = t.name;
         const g = document.createElement('span'); g.className = 'am-stack__g';
-        if (t.mark) { const m = document.createElement('span'); m.className = 'am-stack__m'; m.textContent = t.mark; g.appendChild(m); }
+        if (t.logo) { const m = document.createElement('img'); m.className = 'am-stack__m'; m.src = t.logo; m.alt = ''; m.decoding = 'async'; m.style.background = 'none'; g.appendChild(m); }
+        else if (t.mark) { const m = document.createElement('span'); m.className = 'am-stack__m'; m.textContent = t.mark; g.appendChild(m); }
         else { const ic = document.createElement('span'); ic.className = 'am-stack__ic'; ic.style.setProperty('--src', 'url(' + t.icon + ')'); g.appendChild(ic); }
         const tx = document.createElement('span'); tx.className = 'am-stack__t'; tx.textContent = t.name;
         i.append(g, tx); s.appendChild(i);
