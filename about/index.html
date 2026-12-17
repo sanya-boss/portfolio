@@ -287,10 +287,10 @@ class Component extends DCLogic {
     this.initUsa();
     this.applyTheme(); this.applyLang();
     requestAnimationFrame(() => this.typeIn());
-    this.onResize = () => { const m = window.innerWidth < 900; if (m !== this.state.mobile) this.setState({ mobile: m }); };
+    this.onResize = () => { if (innerWidth === this.rsW) return; this.rsW = innerWidth; const m = window.innerWidth < 900; if (m !== this.state.mobile) this.setState({ mobile: m }); };
     window.addEventListener('resize', this.onResize);
     this.fitFn = () => requestAnimationFrame(() => this.fitText());
-    window.addEventListener('resize', this.fitFn); this.fitFn(); document.fonts && document.fonts.ready.then(this.fitFn);
+    this.fitW = innerWidth; this.fitRs = () => { if (innerWidth !== this.fitW) { this.fitW = innerWidth; this.fitFn(); } }; window.addEventListener('resize', this.fitRs); this.fitFn(); document.fonts && document.fonts.ready.then(this.fitFn);
     this.clockT = setInterval(() => { const v = this.fmt(); if (v !== this.state.tl) this.setState({ tl: v }); }, 1000);
   }
   initUsa() {
@@ -319,7 +319,7 @@ class Component extends DCLogic {
     };
     document.addEventListener('mousemove', this.onUsaMove, { passive: true });
   }
-  componentWillUnmount() { if (this.onUsaMove) document.removeEventListener('mousemove', this.onUsaMove); if (this.usaEl) this.usaEl.remove(); window.removeEventListener('resize', this.onResize); window.removeEventListener('resize', this.fitFn); clearInterval(this.clockT); }
+  componentWillUnmount() { if (this.onUsaMove) document.removeEventListener('mousemove', this.onUsaMove); if (this.usaEl) this.usaEl.remove(); window.removeEventListener('resize', this.onResize); window.removeEventListener('resize', this.fitRs); clearInterval(this.clockT); }
   fmt() {
     try {
       const d = new Date();
