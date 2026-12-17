@@ -31,8 +31,13 @@
     const n = { dim: css('--text-subtle', '#6B6B6B'), hot: css('--text-strong', '#FFFFFF') };
     if (n.dim !== colors.dim || n.hot !== colors.hot) { colors = n; if (ctx) buildAtlas(); }
   }
+  let hAlloc = 0;
   function size() {
-    dpr = Math.min(2, devicePixelRatio || 1); w = innerWidth; h = innerHeight;
+    const d = Math.min(2, devicePixelRatio || 1);
+    // Mobile in-app browsers (Telegram, etc.) resize the height on every toolbar show/hide while scrolling:
+    // keep the existing canvas when only the height shrinks/grows within what is already allocated.
+    if (cv.width && d === dpr && innerWidth === w && innerHeight <= hAlloc) { h = innerHeight; return; }
+    dpr = d; w = innerWidth; h = innerHeight; hAlloc = h;
     cv.width = w * dpr; cv.height = h * dpr; cv.style.width = w + 'px'; cv.style.height = h + 'px';
     ctx.setTransform(1, 0, 0, 1, 0, 0); buildAtlas(); lastInput = performance.now();
   }

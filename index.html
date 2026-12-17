@@ -580,7 +580,7 @@ class Component extends DCLogic {
     this.ytObs = new MutationObserver(() => { if (!this.ytQ) { this.ytQ = true; requestAnimationFrame(() => { this.ytQ = false; this.ytFill(); }); } });
     this.ytObs.observe(document.body, { childList: true, subtree: true });
     this.ytFill();
-    this.onResize = () => { const m = window.innerWidth < 900; if (m !== this.state.mobile) this.setState({ mobile: m }); if (this.cv) this.layoutPlinko(); };
+    this.onResize = () => { if (innerWidth === this.rsW) return; this.rsW = innerWidth; const m = window.innerWidth < 900; if (m !== this.state.mobile) this.setState({ mobile: m }); if (this.cv) this.layoutPlinko(); };
     // Scroll events can fire several times per frame; measure at most once per frame.
     this.onScroll = () => { if (!this.scrollRaf) this.scrollRaf = requestAnimationFrame(this.measureActive); };
     this.measureActive = () => {
@@ -605,7 +605,7 @@ class Component extends DCLogic {
     { const v0 = document.querySelector('[data-feat-video]'); if (v0) { v0.muted = true; v0.play().catch(() => {}); } }
     this.initTallinnGif();
     this.fitFn = () => requestAnimationFrame(() => this.fitText());
-    window.addEventListener('resize', this.fitFn); this.fitFn();
+    this.fitW = innerWidth; this.fitRs = () => { if (innerWidth !== this.fitW) { this.fitW = innerWidth; this.fitFn(); } }; window.addEventListener('resize', this.fitRs); this.fitFn();
     document.fonts && document.fonts.ready.then(this.fitFn);
   }
   fmtTallinn() {
@@ -748,7 +748,7 @@ class Component extends DCLogic {
   }
   componentWillUnmount() {
     if (this.ytObs) this.ytObs.disconnect();
-    clearInterval(this.clockT); if (this.onTlMove) { window.removeEventListener('mousemove', this.onTlMove); document.removeEventListener('mouseleave', this.onTlLeave); } if (this.tlEl) this.tlEl.remove(); window.removeEventListener('resize', this.fitFn); if (this.vidIO) this.vidIO.disconnect(); if (this.gifIO) this.gifIO.disconnect(); if (this.flIO) this.flIO.disconnect(); if (this.vidMO) this.vidMO.disconnect();
+    clearInterval(this.clockT); if (this.onTlMove) { window.removeEventListener('mousemove', this.onTlMove); document.removeEventListener('mouseleave', this.onTlLeave); } if (this.tlEl) this.tlEl.remove(); window.removeEventListener('resize', this.fitRs); if (this.vidIO) this.vidIO.disconnect(); if (this.gifIO) this.gifIO.disconnect(); if (this.flIO) this.flIO.disconnect(); if (this.vidMO) this.vidMO.disconnect();
     window.removeEventListener('resize', this.onResize); window.removeEventListener('scroll', this.onScroll); cancelAnimationFrame(this.scrollRaf); window.removeEventListener('keydown', this.onKey); window.removeEventListener('click', this.onDetailClick, true); window.removeEventListener('click', this.onExtLink, true); clearTimeout(this.copyT);
     cancelAnimationFrame(this.raf); cancelAnimationFrame(this.cntRaf);
     if (this.typeStop) this.typeStop();
