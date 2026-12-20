@@ -1,48 +1,41 @@
 # Aleksandr Mežennõi — Portfolio
 
 Personal site of a graphic & web designer from Tallinn.
-Trilingual (EN / ET / RU), dark & light theme, plain static HTML — no build step.
+Trilingual (EN / ET / RU), plain static HTML — no build step.
 
-| Page      | URL       | Source                |
-| --------- | --------- | --------------------- |
-| Portfolio | `/`       | `index.html`          |
-| About     | `/about/` | `about/index.html`    |
-| CV (A4)   | `/cv/`    | `cv/index.html`       |
-| Not found | any other | `404.html`            |
+The main address serves the **retro** version (Windows XP / 2004 web-portal style).
+The previous dark/light design is kept under `modern/`; the retro site links to it
+via the "Back to the modern design" button.
+
+| Page              | URL               | Source                     |
+| ----------------- | ----------------- | -------------------------- |
+| Portfolio (retro) | `/`               | `index.html`               |
+| About (retro)     | `/about/`         | `about/index.html`         |
+| CV (retro, A4)    | `/cv/`            | `cv/index.html`            |
+| Not found         | any other         | `404.html`                 |
+| Portfolio (modern)| `/modern/`        | `modern/index.html`        |
+| About (modern)    | `/modern/about/`  | `modern/about/index.html`  |
+| CV (modern)       | `/modern/cv/`     | `modern/cv/index.html`     |
 
 ## Structure
 
 ```
 .
-├── index.html              Portfolio — hero, tools, experience, projects, contact, Plinko
-├── about/index.html        About — story, photos, contacts
-├── cv/index.html           One-page A4 résumé, printable to PDF
-├── 404.html                Not-found page (GitHub Pages serves it for any missing URL)
-├── sitemap.xml             Page list for Google Search Console
-│
+├── index.html              Retro portfolio
+├── about/index.html        Retro "About me"
+├── cv/index.html           Retro CV — A4 sheet in a WordPad window, printable
+├── 404.html                Not-found page (absolute /portfolio/… paths)
+├── sitemap.xml             Retro + modern pages
+├── lib/support.js          Page runtime
 ├── assets/
-│   ├── favicon.png · apple-touch-icon.png
-│   ├── og-image.jpg        1200×630 link preview (Telegram, LinkedIn, X…)
-│   ├── cv/                 Ready-made CV PDFs: EN · ET · RU
-│   ├── images/             About page photos
-│   ├── logos/              Organisation logos (Snape, Kaitsevägi)
-│   ├── easter-eggs/        Cursor-follow media (estonia, america, ai-slop, kv-meme · WebP)
-│   └── video/              Project screen recordings + posters/ (see video/README.md)
+│   ├── favicon.png · apple-touch-icon.png · og-image.jpg
+│   ├── cv/                 CV PDFs: EN · ET · RU (one A4 page each)
+│   └── retro/              Icons, images, videos, posters and easter eggs of the retro site
+│                           (lo-*.gif are pixel fallback logos used in code — keep them)
 │
-├── design-system/          Tokens, component CSS and React primitives (am-*)
-│   ├── tokens/             colors · typography · spacing · effects · fonts · base
-│   ├── components/
-│   ├── styles.css
-│   ├── _ds_bundle.js
-│   └── readme.md           Design-system guide
+├── modern/                 Previous dark/light site, moved as-is (own assets/, design-system/, lib/)
 │
-├── lib/                    Page runtime
-│   ├── support.js          Design Component runtime
-│   ├── doc-page.js         A4 page shell (CV)
-│   └── image-slot.js       Image placeholder component
-│
-└── docs/
-    └── design-handoff.md   Full design spec: layout, copy, interactions
+└── docs/                   Design spec of the modern site
 ```
 
 ## Run locally
@@ -63,4 +56,4 @@ Hosted on GitHub Pages from the repository root (`.nojekyll` keeps the `_ds_bund
 - Language and theme persist across pages via `localStorage` keys `am_lang` (`en|et|ru`) and `am_theme` (`dark|light`).
 - Fonts (Geist, EB Garamond), React and Lucide icons load from public CDNs.
 - The CV page's **Download PDF** button downloads `assets/cv/Mezhenny-CV-{EN|ET|RU}.pdf` for the current language.
-- SEO and link-preview tags (`description`, `og:*`, `twitter:*`, `canonical`) live in each page's static `<head>`, so crawlers and messengers see them without running JavaScript. Absolute URLs point to `https://sanya-boss.github.io/portfolio/` — update them (and `sitemap.xml`) if the site moves to a custom domain.
+- SEO and link-preview tags (`description`, `og:*`, `twitter:*`, `canonical`) live in each page's static `<head>`, so crawlers and messengers see them without running JavaScript. Absolute URLs point to `https://sanya-boss.github.io/portfolio/` (retro) and `…/portfolio/modern/` (modern) — update them (and `sitemap.xml`) if the site moves to a custom domain.
