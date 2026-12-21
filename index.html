@@ -19,13 +19,21 @@
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600&amp;family=Archivo+Black&amp;family=Noto+Sans:ital,wght@0,400;0,700;1,400&amp;family=Tinos:ital,wght@0,400;0,700;1,400&amp;family=VT323&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600&amp;family=Archivo+Black&amp;family=Arimo:ital,wght@0,400;0,700;1,400;1,700&amp;family=Noto+Sans:ital,wght@0,400;0,700;1,400&amp;family=Tinos:ital,wght@0,400;0,700;1,400&amp;family=VT323&amp;display=swap">
 <style>
+@font-face{font-family:'XP Sans';src:url(assets/retro/xp-sans.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Sans';src:url(assets/retro/xp-sans-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Sans';src:url(assets/retro/xp-sans-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'XP Cond';src:url(assets/retro/xp-cond.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Cond';src:url(assets/retro/xp-cond-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Mono';src:url(assets/retro/xp-mono.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Mono';src:url(assets/retro/xp-mono-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html,body{margin:0;min-height:100%;background:#3F69C2}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.site{--v:Verdana,'Noto Sans',Geneva,'DejaVu Sans',sans-serif;--tr:'Trebuchet MS','Noto Sans',Verdana,sans-serif;--px:'VT323','Courier New',monospace;
+.site{--v:Verdana,'XP Sans',Geneva,'DejaVu Sans',sans-serif;--tr:'Trebuchet MS','XP Sans',Verdana,'XP Sans',sans-serif;--px:'VT323','XP Mono','Courier New',monospace;
  --mar:#1E3F8A;--mar2:#2A55C0;--yel:#FFE27A;--red:#2A55C0;--beige:#E6ECF8;--card:#FFFFFF;--ink:#111;--mut:#555E70;
  min-height:100vh;padding:18px 14px 30px;font:400 12.5px/1.55 var(--v);color:var(--ink);
  background-color:#3F69C2;background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1.6px),linear-gradient(180deg,#7EA2E6 0,#4A74CC 600px,#3F69C2 1400px);background-size:7px 7px,100% 1400px;background-repeat:repeat,no-repeat}
@@ -77,7 +85,7 @@ a:hover{color:#2A55C0}
 .win-m{display:flex;gap:14px;padding:3px 9px;background:#ECE9D8;border-bottom:1px solid #ACA899;font:400 11px/1.3 var(--v);color:#000}
 .strip{display:block;aspect-ratio:4 / 1.55;background:#7DA2E2 url(assets/retro/bliss.gif) center 62% / cover no-repeat}
 .win-s{display:flex;justify-content:space-between;padding:3px 9px;background:#ECE9D8;border-top:1px solid #fff;font:400 10.5px/1.3 var(--v);color:#444}
-.hero h1{margin:0;font:700 30px/1.08 Arial,Helvetica,sans-serif;color:#111;letter-spacing:-.01em}
+.hero h1{margin:0;font:700 30px/1.08 Arial,Helvetica,Arimo,sans-serif;color:#111;letter-spacing:-.01em}
 .hero h1 .l2{display:block;margin-top:4px;font-size:21px;color:#3A66D0}
 .nm{font:inherit;letter-spacing:inherit;color:#3A66D0;background:none;border:0;padding:0;cursor:pointer;border-bottom:2px dotted #9DB3E6}
 .welcome90{margin:0 0 6px;font:italic 700 12px/1 var(--v);color:#2E7D1A}
@@ -114,9 +122,9 @@ a:hover{color:#2A55C0}
 .feat{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:center}
 .feat .fimg{display:block;padding:2px;background:#fff;border:1px solid #9DB3E6}
 .feat .fimg img{display:block;width:100%;aspect-ratio:16 / 10;object-fit:cover}
-.feat-name{margin:0;font:italic 400 30px/1 'Archivo Black','Arial Black',Arial,sans-serif;color:#1F4FC9;text-shadow:2px 2px 0 #A9C4FF}
+.feat-name{margin:0;font:italic 400 30px/1 'Archivo Black','Arial Black',Arial,Arimo,sans-serif;color:#1F4FC9;text-shadow:2px 2px 0 #A9C4FF}
 .feat-name .new{font:700 10px/1 var(--v);font-style:normal;text-shadow:none;vertical-align:8px;margin-left:6px}
-.tab{position:absolute;right:14px;top:-14px;padding:4px 14px;border:2px solid #000;border-radius:50%;background:#3366CC;color:#fff;text-shadow:1px 1px 0 #000;font:italic 400 12px/1.2 'Arial Black','Archivo Black',Arial,sans-serif;transform:rotate(-4deg);box-shadow:2px 2px 0 rgba(0,0,0,.3)}
+.tab{position:absolute;right:14px;top:-14px;padding:4px 14px;border:2px solid #000;border-radius:50%;background:#3366CC;color:#fff;text-shadow:1px 1px 0 #000;font:italic 400 12px/1.2 'Arial Black','Archivo Black',Arial,Arimo,sans-serif;transform:rotate(-4deg);box-shadow:2px 2px 0 rgba(0,0,0,.3)}
 .new{display:inline-block;padding:1px 4px;background:#CC0000;color:#fff;font:700 10px/1.2 var(--v);vertical-align:2px;animation:blink 1.2s steps(2,start) infinite}
 @keyframes blink{to{visibility:hidden}}
 @media (prefers-reduced-motion: reduce){.new{animation:none}}
@@ -160,7 +168,7 @@ details:not([open]) .more .m2{display:none}
 .edu p{margin:2px 0 0;font-size:11.5px}
 .lead-x{margin:0 0 6px;font:700 13px/1.3 var(--tr);color:var(--red)}
 /* contact */
-.big{margin:0;font:700 26px/1.1 Arial,Helvetica,sans-serif;color:#3A66D0}
+.big{margin:0;font:700 26px/1.1 Arial,Helvetica,Arimo,sans-serif;color:#3A66D0}
 .big sup{font:italic 400 12px/1 var(--v);color:var(--mut)}
 .ktbl{width:100%;border-collapse:collapse;margin-top:10px;background:#fff;border:1px solid #9DB3E6}
 .ktbl td{padding:7px 10px;border-bottom:1px solid #DCE6FA;vertical-align:top}
@@ -202,10 +210,10 @@ details:not([open]) .more .m2{display:none}
 .led{display:inline-flex;align-items:center;justify-content:flex-end;min-width:56px;height:30px;padding:0 6px;background:#100;color:#FF2A1A;font:400 28px/1 var(--px);letter-spacing:.06em;border:2px solid;border-color:#7B7B7B #FFF #FFF #7B7B7B;font-variant-numeric:tabular-nums}
 .msw{display:inline-block;max-width:100%;padding:8px;background:#C0C0C0;border:3px solid;border-color:#FFFFFF #808080 #808080 #FFFFFF}
 .ms-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:5px 6px;margin-bottom:8px;border:2px solid;border-color:#808080 #FFFFFF #FFFFFF #808080}
-.ms-face{width:40px;height:40px;padding:0;border:3px solid;border-color:#FFFFFF #808080 #808080 #FFFFFF;background:#C0C0C0;font:700 15px/1 Arial,Helvetica,sans-serif;color:#000;cursor:pointer}
+.ms-face{width:40px;height:40px;padding:0;border:3px solid;border-color:#FFFFFF #808080 #808080 #FFFFFF;background:#C0C0C0;font:700 15px/1 Arial,Helvetica,Arimo,sans-serif;color:#000;cursor:pointer}
 .ms-face:active{border-color:#808080 #FFFFFF #FFFFFF #808080}
 .ms-grid{display:grid;grid-template-columns:repeat(9,32px);border:3px solid;border-color:#808080 #FFFFFF #FFFFFF #808080}
-.msc{width:32px;height:32px;padding:0;border:3px solid;border-color:#FFFFFF #808080 #808080 #FFFFFF;background:#C0C0C0;font:700 18px/1 Arial,Helvetica,sans-serif;cursor:pointer;user-select:none;-webkit-user-select:none}
+.msc{width:32px;height:32px;padding:0;border:3px solid;border-color:#FFFFFF #808080 #808080 #FFFFFF;background:#C0C0C0;font:700 18px/1 Arial,Helvetica,Arimo,sans-serif;cursor:pointer;user-select:none;-webkit-user-select:none}
 .msc:active:not(.o){border-color:#808080;border-width:1px 0 0 1px}
 .msc.o{border:solid #9A9A9A;border-width:0 1px 1px 0;cursor:default}
 .msc.x{background:#FF0000}
@@ -219,7 +227,7 @@ details:not([open]) .more .m2{display:none}
 .copy{margin:10px 0 0;text-align:center;color:#fff;font:400 11px/1.5 var(--v)}
 .copy .upd{color:#DCE8FF}
 .badges{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:12px}
-.b88{display:inline-flex;flex-direction:column;justify-content:center;width:88px;height:31px;padding:0 4px;border:1px solid #000;font:700 8px/1.05 Verdana,Arial,sans-serif;letter-spacing:.02em;text-align:center;box-shadow:inset 1px 1px 0 rgba(255,255,255,.5),inset -1px -1px 0 rgba(0,0,0,.35);user-select:none}
+.b88{display:inline-flex;flex-direction:column;justify-content:center;width:88px;height:31px;padding:0 4px;border:1px solid #000;font:700 8px/1.05 Verdana,'XP Sans',Arial,Arimo,sans-serif;letter-spacing:.02em;text-align:center;box-shadow:inset 1px 1px 0 rgba(255,255,255,.5),inset -1px -1px 0 rgba(0,0,0,.35);user-select:none}
 .b88 i{font-style:normal;font-size:10px;letter-spacing:.04em}
 .b-tal{background:linear-gradient(180deg,#0072CE 0 33%,#000 33% 66%,#FFF 66%);color:#fff;text-shadow:1px 1px 0 #000}
 .b-tal i{color:#000;text-shadow:none;background:#fff}
@@ -234,10 +242,10 @@ details:not([open]) .more .m2{display:none}
 .toast b{display:flex;align-items:center;gap:6px}
 .toast svg{width:14px;height:14px;color:#1F9E35}
 .toast>span{display:block}
-.toast .tx{position:absolute;top:3px;right:3px;width:20px;height:20px;padding:0;border:1px solid transparent;background:none;font:700 14px/1 Verdana,sans-serif;color:#555;cursor:pointer}
+.toast .tx{position:absolute;top:3px;right:3px;width:20px;height:20px;padding:0;border:1px solid transparent;background:none;font:700 14px/1 Verdana,'XP Sans',sans-serif;color:#555;cursor:pointer}
 .toast .tx:hover{border-color:#888;background:#fff}
 .toast.modern{max-width:min(330px,calc(100vw - 28px));padding:10px 30px 12px 12px}
-.modern-btn{display:inline-flex;align-items:center;min-height:30px;margin-top:8px;padding:0 12px;border:1px solid #000;border-radius:4px;background:#111;color:#fff !important;font:700 12px/1 Arial,Helvetica,sans-serif;text-decoration:none !important}
+.modern-btn{display:inline-flex;align-items:center;min-height:30px;margin-top:8px;padding:0 12px;border:1px solid #000;border-radius:4px;background:#111;color:#fff !important;font:700 12px/1 Arial,Helvetica,Arimo,sans-serif;text-decoration:none !important}
 @keyframes tin{from{transform:translateY(8px);opacity:0}}
 @media (prefers-reduced-motion: reduce){.toast{animation:none}}
 .boot{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#000}
@@ -281,11 +289,10 @@ details:not([open]) .more .m2{display:none}
 .hero-go a span:first-of-type{flex:1}
 .hero-go a::after{content:"»";color:#3A66D0;font-weight:700}
 @media (max-width:899px){.hero>div:last-child{order:-1}}
-@media (max-width:640px){#projects .mr{display:none}#projects .tab-in{top:-2px}}
+@media (max-width:640px){#projects .mr{display:none}}
 /* round: collapsible sidebar + inline sticker */
 .bh-r{display:flex;align-items:center;gap:12px}
 .tab.tab-in{position:relative;top:-6px;right:auto;flex:none}
-main{overflow-x:clip}
 details.sec>summary.sh{cursor:pointer;user-select:none}
 details.sec>summary.sh:hover{background:#365AAA}
 details.sec>summary.sh::after{transition:transform .15s}
@@ -306,7 +313,7 @@ i.wb{cursor:default}
 .dlg .win-t{height:26px}
 .dlg-b{display:flex;gap:12px;align-items:flex-start;padding:16px 16px 6px;font:400 12.5px/1.5 var(--v);color:#000}
 .dlg-b p{margin:0}
-.dlg-i{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8DB4FF,#2A55C0 70%);color:#fff;font:700 20px/1 Georgia,serif;box-shadow:inset 0 -2px 0 rgba(0,0,0,.2)}
+.dlg-i{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8DB4FF,#2A55C0 70%);color:#fff;font:700 20px/1 Georgia,Tinos,serif;box-shadow:inset 0 -2px 0 rgba(0,0,0,.2)}
 .dlg-f{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:8px;padding:10px 16px 14px}
 .dlg-f .gold{margin-top:0}
 @media (prefers-reduced-motion: reduce){.dlg{animation:none}}
@@ -314,7 +321,7 @@ i.wb{cursor:default}
 .tab{animation:none}
 @keyframes wob{0%,100%{transform:rotate(-4deg) scale(1)}25%{transform:rotate(3deg) scale(1.08)}50%{transform:rotate(-6deg) scale(1)}75%{transform:rotate(2deg) scale(1.05)}}
 @media (prefers-reduced-motion: reduce){.tab{animation:none}}
-.pc h3{font:700 17px/1.2 Tahoma,Verdana,'Noto Sans',sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#1F4FC9;text-shadow:1px 1px 0 #DCE6FA}
+.pc h3{font:700 17px/1.2 Tahoma,'XP Cond',Verdana,'XP Sans',sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#1F4FC9;text-shadow:1px 1px 0 #DCE6FA}
 .pc h3 a{color:#1F4FC9}
 .pc h3 .new,.pc h3 .uc{font-family:var(--v);letter-spacing:0;text-shadow:none}
 /* interactive hero window */
@@ -357,10 +364,373 @@ i.wb{cursor:default}
 .egg img{display:block;width:100%;height:auto}
 @media (hover:hover) and (pointer:fine){.peek:hover .pk{display:none !important}}
 .peek{cursor:help}
+
+/* avatar user tile */
+.me{display:flex;align-items:center;gap:12px;margin:8px 0 16px}
+.ava{flex:none;width:82px;height:82px;padding:3px;border-radius:7px;background:#fff;border:1px solid #7FA0DC;box-shadow:0 2px 4px rgba(20,50,120,.25),inset 0 0 0 1px #DCE6FA;transition:border-color .15s,box-shadow .15s}
+.ava img{display:block;width:100%;height:100%;object-fit:cover;border-radius:4px}
+.ava:hover{border-color:#F0A830;box-shadow:0 0 0 2px #FFD36B,0 2px 4px rgba(20,50,120,.25)}
+.me-i{display:flex;flex-direction:column;gap:5px;min-width:0}
+.me-n{font:700 15px/1.15 var(--tr);color:#1F3F8F}
+.me-s{display:flex;align-items:center;gap:6px;font:400 11px/1.2 var(--v);color:var(--mut)}
+.me-s i{flex:none;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#B6F57A,#3BA51B 70%);box-shadow:0 0 0 1px #2B7A12}
+.hero-r h1{margin-top:0}
+
+/* Win7 start menu */
+.w7{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0;margin-top:30px;padding:8px;border-radius:7px;border:1px solid #1B3E66;background:linear-gradient(180deg,rgba(120,170,225,.95) 0,rgba(64,116,182,.97) 45%,rgba(38,82,140,.98) 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 0 0 1px rgba(255,255,255,.18),3px 5px 14px rgba(10,30,70,.35);font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif}
+.w7::before{content:"";position:absolute;inset:0;border-radius:7px;background:linear-gradient(115deg,rgba(255,255,255,.28) 0,rgba(255,255,255,0) 38%,rgba(255,255,255,0) 62%,rgba(255,255,255,.12) 80%,rgba(255,255,255,0) 100%);pointer-events:none}
+.w7-ava{position:absolute;right:calc(22.7% - 33px);top:-30px;z-index:2;width:66px;height:66px;padding:4px;border-radius:7px;background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(190,215,240,.75));border:1px solid #6A8DB8;box-shadow:0 2px 6px rgba(0,0,0,.35),inset 0 1px 0 #fff}
+.w7-ava img{display:block;width:100%;height:100%;object-fit:cover;border-radius:3px;border:1px solid rgba(0,0,0,.35)}
+.w7-l{position:relative;z-index:1;display:flex;flex-direction:column;background:#fff;border:1px solid #7A97BD;border-radius:5px;padding:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.8)}
+.w7-p{list-style:none;margin:0;padding:0}
+.w7-p a{display:flex;align-items:center;gap:10px;padding:4px 6px;border:1px solid transparent;border-radius:3px;color:#1E1E1E;font-size:12.5px;text-decoration:none}
+.w7-p a:hover,.w7-p a:focus-visible{background:linear-gradient(180deg,#F2F8FE,#D9EBFB);border-color:#94C1EA;outline:0}
+.w7-p img{flex:none;width:32px;height:32px;object-fit:cover;border-radius:3px;border:1px solid #B9C7DA;image-rendering:pixelated}
+.w7-none{margin:8px 6px;color:#666;font-size:12px}
+.w7-all{display:flex;align-items:center;gap:8px;margin-top:auto;padding:8px 6px 6px;border-top:1px solid #DCE4EE;color:#1E1E1E;font-size:12.5px;text-decoration:none}
+.w7-all svg{width:9px;height:9px;color:#222}
+.w7-all:hover{color:#1550A8;text-decoration:underline}
+.w7-s{position:relative;display:block;margin:8px 0 2px}
+.w7-s input{width:100%;height:26px;padding:0 26px 0 7px;border:1px solid #9EAFC6;border-radius:2px;font:italic 400 12px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;color:#222;background:#fff;box-shadow:inset 0 1px 2px rgba(0,0,0,.08)}
+.w7-s input::placeholder{color:#7A8494}
+.w7-s input:focus{outline:0;border-color:#3C7FB1}
+.w7-s svg{position:absolute;right:7px;top:6px;width:14px;height:14px;pointer-events:none}
+.w7-r{position:relative;z-index:1;display:flex;flex-direction:column;padding:42px 4px 0 10px;color:#fff}
+.w7-u{margin:0 0 6px;padding:3px 8px;font:400 13px/1.3 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;color:#fff;text-shadow:0 0 6px rgba(0,20,60,.6)}
+.w7-r>a{display:block;padding:6px 8px;border:1px solid transparent;border-radius:3px;color:#fff;font-size:12.5px;line-height:1.2;text-decoration:none;text-shadow:0 0 6px rgba(0,20,60,.65)}
+.w7-r>a:hover,.w7-r>a:focus-visible{background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08));border-color:rgba(255,255,255,.45);box-shadow:inset 0 0 0 1px rgba(255,255,255,.15);outline:0}
+.w7-r hr{width:100%;margin:4px 0;border:0;height:1px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.35),rgba(255,255,255,0))}
+.w7-sd{display:inline-flex;flex:none;width:max-content;align-self:flex-start;margin:auto 0 0 4px;border:1px solid rgba(0,15,45,.75);border-radius:3px;overflow:hidden;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 0 0 1px rgba(255,255,255,.25)}
+.w7-sd button{flex:none;width:auto;border:0;padding:5px 9px;white-space:nowrap;background:linear-gradient(180deg,#5E8EC4 0,#3C6DA6 48%,#285892 52%,#3768A3 100%);font:400 12px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;color:#fff;cursor:pointer;text-shadow:0 0 4px rgba(0,0,0,.5)}
+.w7-sd>span{display:grid;place-items:center;width:20px;border-left:1px solid rgba(0,15,45,.6);background:linear-gradient(180deg,#5E8EC4 0,#3C6DA6 48%,#285892 52%,#3768A3 100%);color:#fff}
+.w7-sd>span svg{width:8px;height:8px}
+.w7-sd button:hover,.w7-sd button:hover+span{background:linear-gradient(180deg,#7FB0E6 0,#4F86C6 48%,#2F6AB0 52%,#4A82C2 100%)}
+.hero-r .lead{margin-top:10px}
+/* hero as a Win7 desktop */
+.hero.desk{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);grid-template-areas:"menu text" "tb tb";column-gap:34px;row-gap:0;align-items:end;padding:26px 0 0;border:1px solid #1B4A86;border-radius:8px;overflow:hidden;
+ background:#3A7BD5 url(assets/retro/bliss-hero.jpg) center 38% / cover no-repeat}
+.hero.desk::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 78% 40%,rgba(10,40,100,.38),rgba(10,40,100,0) 72%);pointer-events:none}
+.hero.desk>.w7{grid-area:menu;margin:30px 0 0 14px;align-self:end;border-bottom-left-radius:0;border-bottom-right-radius:0;transition:opacity .18s,transform .18s}
+.hero.desk>.w7{background:linear-gradient(180deg,rgba(70,110,160,.88) 0,rgba(32,62,104,.9) 40%,rgba(18,40,74,.94) 100%);border-color:#0D2547;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 0 0 1px rgba(255,255,255,.14),4px 0 18px rgba(5,20,50,.4)}
+.hero.desk>.w7.w7-off{opacity:0;transform:translateY(14px);pointer-events:none;visibility:hidden}
+.hero.desk>.hero-r{grid-area:text;align-self:center;position:relative;padding:0 26px 24px 0;color:#fff}
+.desk .welcome90{color:#E7FFB8;text-shadow:0 1px 3px rgba(5,25,70,.8)}
+.desk .hero-r h1{color:#fff;text-shadow:0 2px 8px rgba(5,25,70,.7),0 0 2px rgba(5,25,70,.6);font-size:31px}
+.desk .hero-r h1 .l2{font-size:21px}
+.nmw{white-space:nowrap}
+.desk .hero-r h1 .nm{color:#E4F3FF;border-bottom-color:rgba(191,227,255,.8)}
+.desk .hero-r h1 .l2{color:#F0F8FF}
+.desk .hero-r .coords{color:#CFE2F8;border-top-color:rgba(255,255,255,.35)}
+.desk .lead{color:#fff;text-shadow:0 1px 4px rgba(5,25,70,.85),0 0 1px rgba(5,25,70,.8)}
+.desk .lead b{color:#fff}
+.desk .lead::before{background:#9FD3FF}
+.tb{grid-area:tb;position:relative;z-index:2;display:flex;align-items:center;gap:4px;height:42px;padding:0 10px 0 6px;background:linear-gradient(180deg,rgba(140,175,215,.55) 0,rgba(40,70,115,.82) 6%,rgba(22,44,80,.92) 100%);border-top:1px solid rgba(255,255,255,.45);box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+.orb{position:relative;flex:none;width:40px;height:40px;margin:-6px 8px 0 4px;padding:0;border:1px solid #0B2A55;border-radius:50%;cursor:pointer;background:radial-gradient(circle at 50% 30%,#BDE6FF 0,#5FB4F2 30%,#1C6CC6 62%,#0D3E85 100%);box-shadow:inset 0 2px 2px rgba(255,255,255,.7),inset 0 -3px 6px rgba(0,20,60,.5),0 0 10px rgba(120,200,255,.55)}
+.orb::before{content:"";position:absolute;left:6px;right:6px;top:3px;height:45%;border-radius:50% 50% 45% 45%;background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(255,255,255,.05))}
+.orb span{position:relative;font:900 19px/1 Arial,Helvetica,Arimo,sans-serif;color:#fff;text-shadow:0 1px 2px rgba(0,25,70,.8)}
+.orb:hover{box-shadow:inset 0 2px 2px rgba(255,255,255,.7),inset 0 -3px 6px rgba(0,20,60,.5),0 0 16px rgba(150,220,255,.9)}
+.orb[aria-expanded="true"]{background:radial-gradient(circle at 50% 30%,#DDF3FF 0,#7CC8FA 30%,#2A80D8 62%,#0F4A98 100%)}
+.tb-b{display:flex;align-items:center;gap:7px;height:34px;padding:0 12px 0 8px;border:1px solid rgba(255,255,255,.28);border-radius:3px;background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,.04) 50%,rgba(0,0,0,.08) 51%,rgba(255,255,255,.06));color:#fff;font:400 12px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;text-decoration:none;text-shadow:0 0 4px rgba(0,0,0,.6);box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+.tb-b:hover{color:#fff !important;text-decoration:none;background:linear-gradient(180deg,rgba(255,255,255,.38),rgba(255,255,255,.12) 50%,rgba(255,255,255,.05) 51%,rgba(255,255,255,.16))}
+.tb-b img{width:20px;height:20px;image-rendering:pixelated}
+.tb-tray{display:flex;align-items:center;gap:10px;margin-left:auto;padding-left:12px;border-left:1px solid rgba(255,255,255,.18);height:100%}
+.tb-on{width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#B6F57A,#3BA51B 70%);box-shadow:0 0 0 1px #0E3A06}
+.tb-clk{display:flex;flex-direction:column;align-items:center;gap:2px;font:400 12px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;color:#fff;text-shadow:0 0 4px rgba(0,0,0,.6)}
+.tb-clk small{font-size:10px;color:#C8DAF0}
+@media (max-width:899px){
+ .hero.desk{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "menu" "tb";padding-top:20px}
+ .hero.desk>.hero-r{order:0 !important;padding:0 16px 8px}
+ .hero.desk>.w7{order:0 !important;margin:40px 10px 0}
+ .tb-x{display:none}
+ .tb-b{padding:0 9px 0 6px}
+}
+/* Cool sites sticker: inline next to the section title on every screen */
+#projects .bh-r{display:flex;align-items:center;gap:12px}
+#projects .tab.cool{position:relative;top:-13px;right:auto;flex:none;margin:0;padding:5px 16px;font-size:13.5px;transform:rotate(-4deg)}
+/* hero text readability over the wallpaper */
+.hero.desk>.hero-r{padding:0}
+.hero.desk>.hero-r{margin:0 22px 26px 0;padding:16px 18px 18px;background:rgba(8,32,96,.66);border:1px solid rgba(255,255,255,.28);border-radius:6px;box-shadow:0 4px 14px rgba(0,15,60,.35);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+@media (max-width:899px){.hero.desk>.hero-r{margin:0 10px 4px}}
+/* hero text card aligned with the start menu */
+@media (min-width:900px){.hero.desk>.hero-r{align-self:stretch !important;display:flex;flex-direction:column;margin:30px 22px 0 0 !important;border-bottom:0 !important;border-radius:6px 6px 0 0 !important}}
+.hero.desk>.hero-r>.welcome90{white-space:nowrap;font-size:11px;letter-spacing:0;overflow:hidden;text-overflow:ellipsis}
+/* shutdown split button menu + restart / sleep / lock */
+.w7-sdw{position:relative;align-self:flex-start;margin:auto 0 0 4px}
+.w7-sdw>.w7-sd{margin:0}
+.w7-sd .w7-ar{display:grid;place-items:center;width:20px;padding:0;border:0;border-left:1px solid rgba(0,15,45,.6);background:linear-gradient(180deg,#5E8EC4 0,#3C6DA6 48%,#285892 52%,#3768A3 100%);color:#fff;cursor:pointer}
+.w7-sd .w7-ar svg{width:8px;height:8px}
+.w7-sd .w7-ar:hover,.w7-sd .w7-ar[aria-expanded="true"]{background:linear-gradient(180deg,#7FB0E6 0,#4F86C6 48%,#2F6AB0 52%,#4A82C2 100%)}
+.w7-pop{position:absolute;left:calc(100% + 4px);bottom:0;z-index:20;display:flex;flex-direction:column;min-width:190px;padding:3px;background:#F5F6F7;border:1px solid #979797;border-radius:2px;box-shadow:2px 3px 8px rgba(0,0,0,.35)}
+.w7-pop button{display:block;width:100%;padding:6px 12px 6px 26px;border:1px solid transparent;border-radius:3px;background:none;text-align:left;font:400 12px/1.2 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;color:#1E1E1E;cursor:pointer;white-space:nowrap}
+.w7-pop button:hover,.w7-pop button:focus-visible{background:linear-gradient(180deg,#F2F8FE,#D9EBFB);border-color:#94C1EA;outline:0}
+.w7-pop hr{margin:3px 2px 3px 24px;border:0;border-top:1px solid #D7D7D7}
+@media (max-width:899px){.w7-pop{left:auto;right:0;bottom:calc(100% + 4px)}}
+.rbt{position:fixed;inset:0;z-index:120;display:grid;place-items:center;background:radial-gradient(80% 70% at 50% 45%,#2E73C2 0,#1B4F95 55%,#0E2F63 100%)}
+.rbt-b{display:flex;align-items:center;gap:14px;color:#fff;font:400 22px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.rbt-sp{width:26px;height:26px;border-radius:50%;border:3px solid rgba(255,255,255,.25);border-top-color:#fff;animation:rbspin .9s linear infinite}
+@keyframes rbspin{to{transform:rotate(360deg)}}
+.slp{position:fixed;inset:0;z-index:120;display:grid;place-items:end center;width:100%;padding:0 0 30px;border:0;background:#000;cursor:pointer}
+.slp span{font:400 12px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;color:#555;animation:slpb 2.4s ease-in-out infinite}
+@keyframes slpb{50%{color:#999}}
+.lck{position:fixed;inset:0;z-index:120;display:grid;place-items:center;background:#1B4F95 url(assets/retro/bliss-hero.jpg) center / cover no-repeat}
+.lck::before{content:"";position:absolute;inset:0;background:rgba(10,40,100,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.lck-b{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.lck-ava{width:136px;height:136px;padding:6px;border-radius:9px;background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(190,215,240,.7));border:1px solid #6A8DB8;box-shadow:0 4px 16px rgba(0,0,0,.45)}
+.lck-ava img{display:block;width:100%;height:100%;object-fit:cover;border-radius:4px}
+.lck-b b{margin-top:6px;font-size:22px;font-weight:400}
+.lck-b small{font-size:13px;color:#DCEBFF}
+.lck-go{display:grid;place-items:center;width:34px;height:34px;margin-top:6px;border:1px solid #0D2547;border-radius:50%;background:radial-gradient(circle at 50% 30%,#9AD0FF,#2C7FD6 60%,#14498F);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 2px 6px rgba(0,0,0,.4);cursor:pointer}
+.lck-go:hover{filter:brightness(1.12)}
+.lck-go svg{width:16px;height:16px}
+@media (prefers-reduced-motion: reduce){.rbt-sp,.slp span{animation:none}}
+/* yellow sticker on the experience box */
+.ystk{position:absolute;right:6px;top:-30px;z-index:3;display:grid;place-items:center;width:178px;height:84px;padding:0 26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 96' preserveAspectRatio='none'%3E%3Cpolygon points='197.0,48.0 176.8,53.1 193.1,60.7 170.6,63.0 181.6,72.3 158.6,71.6 163.5,82.0 142.0,78.3 140.3,88.9 121.9,82.5 113.8,92.5 100.0,84.0 86.2,92.5 78.1,82.5 59.7,88.9 58.0,78.3 36.5,82.0 41.4,71.6 18.4,72.3 29.4,63.0 6.9,60.7 23.2,53.1 3.0,48.0 23.2,42.9 6.9,35.3 29.4,33.0 18.4,23.7 41.4,24.4 36.5,14.0 58.0,17.7 59.7,7.1 78.1,13.5 86.2,3.5 100.0,12.0 113.8,3.5 121.9,13.5 140.3,7.1 142.0,17.7 163.5,14.0 158.6,24.4 181.6,23.7 170.6,33.0 193.1,35.3 176.8,42.9' fill='%23FFE95C' stroke='%23000' stroke-width='3' stroke-linejoin='miter' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;color:#111;font:italic 400 12.5px/1.15 'Arial Black','Archivo Black',Arial,Arimo,sans-serif;text-align:center;transform:rotate(6deg);filter:drop-shadow(2px 3px 0 rgba(0,0,0,.25));white-space:normal}
+
+@media (max-width:640px){.ystk{right:-2px;top:-34px;width:150px;height:72px;padding:0 22px;font-size:11px}}
+/* tools + languages: Windows 7 cmd.exe windows (mobile only) */
+@media (max-width:899px){
+.side>details.sec.cmd{margin:14px -2px 4px !important;padding:0 7px 7px !important;border:1px solid #2E4566 !important;border-radius:8px 8px 5px 5px !important;background:linear-gradient(180deg,rgba(196,218,240,.97) 0,rgba(160,190,224,.97) 34px,rgba(132,166,208,.97) 100%) !important;box-shadow:0 6px 16px rgba(0,20,60,.4),inset 0 0 0 1px rgba(255,255,255,.65) !important;color:#C0C0C0 !important;overflow:hidden}
+.side>details.sec.cmd>summary.sh{position:relative;display:block !important;margin:0 !important;padding:8px 52px 8px 22px !important;min-height:0;border:0 !important;border-radius:0 !important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Crect x='.5' y='1.5' width='15' height='13' fill='%23000' stroke='%23C0C0C0'/%3E%3Crect x='.5' y='1.5' width='15' height='3' fill='%23C0C0C0'/%3E%3Ctext x='2' y='12.5' font-family='monospace' font-size='7' fill='%23C0C0C0'%3EC:%5C%3C/text%3E%3C/svg%3E") 0 50% / 16px 16px no-repeat !important;color:#1B2A3E !important;font:400 12px/1.2 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;letter-spacing:0 !important;text-transform:none !important;text-shadow:0 0 8px #fff,0 0 3px #fff !important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:none !important}
+.side>details.sec.cmd>summary.sh::before{content:"cmd.exe — " !important;display:inline !important;color:#1B2A3E}
+.side>details.sec.cmd>summary.sh::after{content:"×" !important;position:absolute !important;right:0;top:0;width:44px !important;height:19px !important;margin:0 !important;border:1px solid #3D5577;border-top:0;border-radius:0 0 5px 5px;background:linear-gradient(180deg,#E9A99A 0,#D8735B 46%,#C2401F 52%,#D96E4E 100%) !important;color:#fff;font:700 12px/18px 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;text-align:center;text-shadow:0 0 3px #6B1203;transform:none !important}
+.side>details.sec.cmd:not([open])>summary.sh::after{content:"□" !important;background:linear-gradient(180deg,rgba(255,255,255,.75) 0,rgba(220,232,246,.55) 48%,rgba(150,178,214,.55) 52%,rgba(205,222,244,.7) 100%) !important;color:#1B2A3E;text-shadow:none}
+.side>details.sec.cmd>summary.sh:hover{background-color:transparent !important;filter:none}
+.side>details.sec.cmd .sb{position:relative;margin:0;padding:6px 10px 10px 8px !important;border:1px solid #7F95B4;background:#000 !important}
+.side>details.sec.cmd .sb::before{content:"Microsoft Windows [Version 6.1.7601]\A C:\\Users\\Aleksandr> " attr(data-cmd) !important;display:block !important;white-space:pre-wrap;color:#C0C0C0;font:400 11.5px/1.55 'Lucida Console','XP Mono','Courier New',monospace;margin:2px 0 6px}
+.side>details.sec.cmd .sb::after{content:"C:\\Users\\Aleksandr>_" !important;display:block !important;color:#C0C0C0;font:400 11.5px/1.55 'Lucida Console','XP Mono','Courier New',monospace;margin-top:8px;animation:termblink 1.06s steps(1) infinite}
+.side>details.sec.cmd .t2{font:400 11.5px/1.75 'Lucida Console','XP Mono','Courier New',monospace !important;color:#C0C0C0 !important}
+.side>details.sec.cmd .chip{height:auto;padding:1px 5px;background:#000 !important;border:1px solid #808080 !important;border-radius:0 !important;color:#fff !important;font:400 11px/1.4 'Lucida Console','XP Mono','Courier New',monospace !important}
+.side>details.sec.cmd .more{color:#fff !important;font-family:'Lucida Console','XP Mono','Courier New',monospace !important}
+.side>details.sec.cmd .feats{font-family:'Lucida Console','XP Mono','Courier New',monospace !important;color:#C0C0C0 !important}
+.side>details.sec.cmd .feats b{color:#fff !important}
+.side>details.sec.cmd a{color:#fff}
+.side>details.sec.cmd .lng{font:400 11.5px/1.5 'Lucida Console','XP Mono','Courier New',monospace !important;margin:4px 0 8px !important}
+.side>details.sec.cmd .lng b{color:#fff !important;font-weight:400 !important}
+.side>details.sec.cmd .lng b::before{content:none !important}
+.side>details.sec.cmd .lng i{color:#C0C0C0 !important}
+.side>details.sec.cmd .pb{height:10px;background:#000 !important;border:1px solid #808080 !important;border-radius:0 !important}
+.side>details.sec.cmd .pb i{background:repeating-linear-gradient(90deg,#C0C0C0 0 6px,transparent 6px 8px) !important}
+}
+/* hero text card: balanced layout */
+@media (min-width:900px){
+ .hero.desk{grid-template-columns:minmax(0,380px) minmax(0,1fr) !important;column-gap:22px !important}
+ .hero.desk>.hero-r{justify-content:center;padding:18px 20px !important;margin-right:16px !important}
+ .desk .hero-r h1{font-size:30px !important;line-height:1.1}
+ .desk .hero-r h1 .l2{font-size:19px !important;margin-top:8px}
+ .hero.desk>.hero-r>.lead{margin-top:14px;font-size:12px;line-height:1.6}
+}
+.hero.desk>.hero-r>.welcome90{overflow:visible !important;text-overflow:clip !important;font-size:10.5px !important;margin:0 0 10px !important}
+.hero.desk .tb-b:hover,.hero.desk .tb-b:focus-visible{color:#fff !important;text-decoration:none !important}
+@media (max-width:899px){.ystk{display:none !important}}
+.w7-p img{image-rendering:auto !important;border:0 !important;border-radius:5px !important;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+/* Contact box as an ICQ conversation window */
+.box.icqw{border:1px solid #5E9E3A !important;border-radius:9px !important;background:linear-gradient(180deg,#F1FBE8 0,#D6EFC2 60px,#C7E8AD 100%) !important;box-shadow:0 4px 12px rgba(0,30,10,.3),inset 0 0 0 1px rgba(255,255,255,.7) !important;overflow:hidden;padding-bottom:8px}
+.icqw .bh{background:linear-gradient(180deg,#B8E68C 0,#86CC4C 45%,#5FAE2E 55%,#79C142 100%) !important;border-bottom:1px solid #4F8E2C !important;border-radius:8px 8px 0 0 !important;text-shadow:0 1px 1px #2F6A12 !important;font-family:Tahoma,'XP Cond',Verdana,sans-serif !important}
+.icqw .bh h2{display:flex;align-items:center;gap:8px}
+.icqw .st{display:inline-block;width:12px;height:12px;border-radius:50%;flex:none;box-shadow:0 0 0 1px #fff}
+.icqw .st.on{background:radial-gradient(circle at 35% 35%,#E9FFD2,#5FC52A 60%,#2E8A10)}
+.icqw .st.off{background:radial-gradient(circle at 35% 35%,#FFD6D0,#E2492F 60%,#A3200D)}
+.icqw .bh{position:relative;padding-right:84px !important}
+.icq-tb{position:absolute;right:6px;top:0;display:flex}
+.icq-tb i{display:grid;place-items:center;width:27px;height:19px;border:1px solid #3D5577;border-top:0;border-radius:0;background:linear-gradient(180deg,rgba(255,255,255,.8) 0,rgba(225,236,248,.6) 48%,rgba(150,178,214,.6) 52%,rgba(210,226,246,.75) 100%);font:700 11px/18px 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;font-style:normal;color:#1B2A3E;text-shadow:0 0 3px #fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
+.icq-tb i:first-child{border-bottom-left-radius:5px}
+.icq-tb i+i{margin-left:-1px;width:45px;border-bottom-right-radius:5px;background:linear-gradient(180deg,#E9A99A 0,#D8735B 46%,#C2401F 52%,#D96E4E 100%);color:#fff;text-shadow:0 0 3px #6B1203}
+.icq-tabs{display:flex;align-items:center;gap:10px;padding:8px 10px 0}
+.icq-tab{display:inline-flex;align-items:center;gap:6px;padding:4px 14px;border:1px solid #7DBA55;border-radius:12px;background:linear-gradient(180deg,#FFFFFF,#E3F5D3);font:700 12px/1 Tahoma,'XP Cond',Verdana,sans-serif;color:#2D5E14}
+.icq-tab .st{width:10px;height:10px}
+.icq-st{font:400 11px/1 Tahoma,'XP Cond',Verdana,sans-serif;color:#3E6B25}
+.icq-tools{display:flex;gap:4px;padding:8px 10px}
+.icq-ib{display:grid;place-items:center;width:34px;height:30px;padding:0;border:1px solid #7DBA55;border-radius:4px;background:linear-gradient(180deg,#FFFFFF 0,#EAF8DE 50%,#CDEBB3 51%,#E2F5D2 100%);cursor:pointer;box-shadow:inset 0 1px 0 #fff}
+.icq-ib:hover{background:linear-gradient(180deg,#FFFFFF 0,#F3FCEA 50%,#D9F2C4 51%,#ECFAE0 100%)}
+.icq-ib img{width:20px;height:20px;image-rendering:pixelated}
+.icq-main{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:10px;padding:0 10px}
+.icq-chat{display:flex;flex-direction:column;gap:8px;min-width:0}
+.icq-log{padding:10px 12px;border:1px solid #9CCB7E;background:#fff;font:400 12.5px/1.55 Tahoma,'XP Cond',Verdana,sans-serif;color:#222}
+.icq-m{margin:0}.icq-m+.icq-m{margin-top:8px}
+.icq-m b{display:block;color:#3A8A12}
+.icq-m .k{color:#3A8A12;font-weight:700}
+.icq-m a{color:#1A55B8}
+.icq-in{width:100%;min-height:64px;padding:8px 10px;border:1px solid #9CCB7E;background:#fff;font:400 12.5px/1.45 Tahoma,'XP Cond',Verdana,sans-serif;color:#222;resize:vertical;box-sizing:border-box}
+.icq-in:focus{outline:2px solid #86CC4C;outline-offset:-1px}
+.icq-f{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.icq-emo{display:flex;flex-wrap:wrap;gap:2px}
+.icq-emo button{width:28px;height:26px;padding:0;border:1px solid transparent;border-radius:4px;background:none;font-size:16px;line-height:1;cursor:pointer}
+.icq-emo button:hover{border-color:#7DBA55;background:#F3FCEA}
+.icq-send{display:inline-flex;align-items:center;min-height:28px;padding:0 22px;border:1px solid #4F8E2C;border-radius:4px;background:linear-gradient(180deg,#FBFFF7 0,#DDF3C8 50%,#BFE59D 51%,#D6F0BC 100%);color:#1E4A0C !important;font:700 12.5px/1 Tahoma,'XP Cond',Verdana,sans-serif;text-decoration:none !important;box-shadow:inset 0 1px 0 #fff}
+.icq-send:hover{background:linear-gradient(180deg,#FFFFFF 0,#E8F9D8 50%,#CCEDAE 51%,#E0F5CB 100%)}
+.icq-buddy{display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:2px}
+.icq-pic{width:76px;height:76px;padding:3px;border:1px solid #7DBA55;border-radius:4px;background:#fff}
+.icq-pic img{display:block;width:100%;height:100%;object-fit:cover;border-radius:2px}
+.icq-bn{display:flex;align-items:center;gap:5px;font:700 11.5px/1 Tahoma,'XP Cond',Verdana,sans-serif;color:#2D5E14}
+.icq-bn .st{width:10px;height:10px}
+@media (max-width:640px){.icq-main{grid-template-columns:minmax(0,1fr)}.icq-buddy{display:none}.icq-tb{display:none}}
+.tb-on.off{background:radial-gradient(circle at 35% 35%,#FFD6D0,#E2492F 70%) !important;box-shadow:0 0 0 1px #5A0E04 !important}
+/* mobile overflow fix */
+html,body{overflow-x:hidden}
+.site{overflow-x:clip}
+@media (max-width:640px){
+ #projects .mr{display:none}
+ .dlg{width:100%}
+ .dlg-f{justify-content:stretch}
+ .dlg-f .gold,.dlg-f .btn{flex:1 1 auto;justify-content:center}
+}
+/* mobile: weave sidebar into the page */
+@media (max-width:899px){
+ .body{display:flex;flex-direction:column;padding:14px;gap:14px}
+ .body>.main,.body>.side{display:contents}
+ .body .box{margin-top:0 !important}
+ .hero{order:1}
+ .side>details.sec:has(#tools){order:2}
+ .main>.box:has(#projects){order:4}
+
+ .side>.score{order:5}
+ .main>.box:has(#experience){order:6}
+ .main>.box:has(#basics){order:7}
+ .side>details.sec:has(.lng){order:8}
+ .main>.box:has(#contact){order:9}
+ .main>#mines{order:10}
+ .side>details.sec:nth-of-type(1){display:none}
+ .side>details.sec:last-of-type{order:11;display:none !important}
+ .side>.banana{order:12}
+ .side>details.sec{background:#1F3466;color:#D6E0F5;border-radius:6px;padding:0 12px 4px;overflow:hidden}
+ .side>details.sec>summary.sh{margin:0 -12px;border-top:0}
+ .side>.score{border-radius:6px}
+}
+
+/* mobile: sidebar sections styled like the page boxes (Selected work) */
+@media (max-width:899px){
+ .side>details.sec{background:#fff !important;color:#222 !important;border:1px solid #9DB3E6 !important;border-radius:6px !important;padding:0 !important;box-shadow:none !important;overflow:hidden;font-family:var(--v)}
+ .side>details.sec>summary.sh{margin:0 !important;padding:0 12px;min-height:30px;border:0;border-radius:5px 5px 0 0;background:linear-gradient(90deg,#3A66D0,#5A85E0 60%,#8FB0EE) !important;color:#fff;font:700 14px/1 var(--tr);letter-spacing:0;text-transform:none;text-shadow:none}
+ .side>details.sec>summary.sh::before{content:none !important}
+ .side>details.sec>summary.sh::after{position:static;width:auto;height:auto;margin:0;background:none !important}
+ .side>details.sec .sb{padding:12px 14px 14px !important;background:none !important}
+ .side>details.sec .sb::before,.side>details.sec .sb::after{content:none !important;display:none !important}
+ .side>details.sec .t2{font:400 12.5px/1.75 var(--v) !important;color:#222 !important}
+ .side>details.sec .chip{background:#F5F8FE !important;border:1px solid #B7C6E6 !important;color:#222 !important;border-radius:3px !important;font:400 10.5px/1 var(--v) !important}
+ .side>details.sec .more{color:#0033CC !important;font-family:var(--v) !important}
+ .side>details.sec .feats{font-family:var(--v) !important;color:#333 !important}
+ .side>details.sec .feats b{color:#111 !important}
+ .side>details.sec a{color:#0033CC}
+ .side>details.sec .lng{font:400 12.5px/1.5 var(--v) !important;margin:4px 0 10px !important}
+ .side>details.sec .lng b{color:#1F4FC9 !important;font-weight:700 !important}
+ .side>details.sec .lng b::before{content:none !important}
+ .side>details.sec .lng i{color:#111 !important}
+ .side>details.sec .pb{height:10px;background:#EEF3FD !important;border:1px solid #9DB3E6 !important;border-radius:2px !important}
+ .side>details.sec .pb i{background:repeating-linear-gradient(90deg,#3A66D0 0 6px,transparent 6px 8px) !important}
+}
+@keyframes termblink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){.side>details.term .sb::after{animation:none}}
+/* === Aero theme: the whole site in the style of the Windows 7 hero === */
+.site{background:#3A7BD5 url(assets/retro/bliss-hero.jpg) center top / cover fixed no-repeat !important}
+.brand b{text-shadow:0 1px 8px rgba(0,25,80,.75),1px 1px 0 #0D2547}
+.brand i{color:#E7FFB8;text-shadow:0 1px 3px rgba(0,25,80,.8)}
+.tbox{background:linear-gradient(180deg,rgba(70,110,160,.9),rgba(18,40,74,.94));border:1px solid #0D2547;border-bottom:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+.nav{background:linear-gradient(180deg,rgba(140,175,215,.7) 0,rgba(40,70,115,.88) 8%,rgba(22,44,80,.94) 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45) !important;border:1px solid #0D2547;border-bottom:0}
+.nav a,.nav button{font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;text-shadow:0 0 5px rgba(0,0,0,.6)}
+.nav a:hover,.nav button:hover{color:#fff;text-decoration:none;background:linear-gradient(180deg,rgba(255,255,255,.25),rgba(255,255,255,.06));border-radius:3px}
+.nav a.on{background:linear-gradient(180deg,#fff,#EAF2FC);color:#1550A8;text-shadow:none}
+.nav a.on:hover{background:linear-gradient(180deg,#fff,#EAF2FC)}
+.bar2{background:linear-gradient(180deg,#22446F,#162C50);border-left:1px solid #0D2547;border-right:1px solid #0D2547;box-shadow:inset 0 1px 0 rgba(255,255,255,.15)}
+.bar2 .clk{color:#BFE3FF}.tk-i b{color:#BFE3FF}
+.body{background:rgba(236,243,252,.9) !important;border:1px solid #0D2547;border-top:0;box-shadow:0 10px 30px rgba(0,20,60,.45) !important;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.box{border:1px solid #6F8FB8;border-radius:7px;background:#fff;box-shadow:0 2px 6px rgba(10,30,70,.18);overflow:visible}
+.bh{border-radius:6px 6px 0 0;background:linear-gradient(180deg,rgba(84,124,176,1) 0,rgba(44,76,122,1) 45%,rgba(24,48,86,1) 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4);border-bottom:1px solid #0D2547;font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;text-shadow:0 0 6px rgba(0,20,60,.7)}
+.bh .mr,.bh .bh-r{color:#CFE6FF}
+.side{background:linear-gradient(180deg,rgba(32,62,104,.97),rgba(18,40,74,.98)) !important;border-left:1px solid #0D2547 !important}
+.sh{background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.04)) !important;border-top:1px solid rgba(255,255,255,.18) !important;font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;text-shadow:0 0 5px rgba(0,0,0,.5)}
+details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,.08)) !important}
+.score{border:1px solid rgba(255,255,255,.18)}
+.score b{background:linear-gradient(180deg,#8EE36A,#3FA52A) !important;border:1px solid #2B7A12;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.gold{border:1px solid rgba(0,15,45,.75) !important;border-radius:3px !important;background:linear-gradient(180deg,#5E8EC4 0,#3C6DA6 48%,#285892 52%,#3768A3 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 0 0 1px rgba(255,255,255,.25);text-shadow:0 0 4px rgba(0,0,0,.5) !important;font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;text-transform:none !important;letter-spacing:0 !important;font-size:12px !important}
+.gold:hover{background:linear-gradient(180deg,#7FB0E6 0,#4F86C6 48%,#2F6AB0 52%,#4A82C2 100%) !important}
+.chip{border-color:#B9CDE5;background:linear-gradient(180deg,#FFFFFF,#EEF4FB)}
+.hero-go a{border:1px solid #8EB2DB !important;border-radius:3px !important;background:linear-gradient(180deg,#FDFEFF,#E4EEFA) !important}
+.hero-go a:hover{background:linear-gradient(180deg,#F2F8FE,#D9EBFB) !important;border-color:#5C9AD6 !important}
+.foot{background:linear-gradient(180deg,rgba(140,175,215,.6) 0,rgba(40,70,115,.88) 8%,rgba(22,44,80,.95) 100%) !important;border:1px solid #0D2547;box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+.foot a,.foot button{color:#CFE6FF !important}
+.foot nav>*:not(:last-child)::after{color:#7FA6D8 !important}
+@media (max-width:899px){
+ .side>details.sec{border-color:#6F8FB8 !important;border-radius:7px !important;box-shadow:0 2px 6px rgba(10,30,70,.18) !important}
+ .side>details.sec>summary.sh{background:linear-gradient(180deg,rgba(84,124,176,1) 0,rgba(44,76,122,1) 45%,rgba(24,48,86,1) 100%) !important;border-radius:6px 6px 0 0;box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+ .side>details.sec .pb i{background:repeating-linear-gradient(90deg,#3C6DA6 0 6px,transparent 6px 8px) !important}
+}
+/* === Aero windows (Windows 7 frames for every window on the site) === */
+.pv,.edlg,.docwin,.dlg,.gwin{padding:0 7px 7px !important;border:1px solid #2E4566 !important;border-radius:8px 8px 5px 5px !important;background:linear-gradient(180deg,rgba(196,218,240,.97) 0,rgba(160,190,224,.97) 34px,rgba(132,166,208,.97) 100%) !important;box-shadow:0 8px 22px rgba(0,20,60,.42),inset 0 0 0 1px rgba(255,255,255,.65) !important}
+.pv .win-t,.edlg .win-t,.docwin .win-t,.dlg .win-t,.gwin .win-t{height:30px !important;padding:0 0 0 3px !important;gap:6px;background:none !important;color:#1B2A3E !important;font:400 12.5px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;text-shadow:0 0 8px #fff,0 0 3px #fff !important;align-items:flex-start}
+.pv .win-t span,.edlg .win-t span,.docwin .win-t span,.dlg .win-t span,.gwin .win-t span{align-self:center;line-height:1.45 !important;padding-bottom:1px}
+.pv .win-t .wb,.edlg .win-t .wb,.docwin .win-t .wb,.dlg .win-t .wb,.gwin .win-t .wb{width:27px !important;height:19px !important;margin:-1px 0 0 !important;border:1px solid #3D5577 !important;border-top:0 !important;border-radius:0 !important;background:linear-gradient(180deg,rgba(255,255,255,.75) 0,rgba(220,232,246,.55) 48%,rgba(150,178,214,.55) 52%,rgba(205,222,244,.7) 100%) !important;color:#1B2A3E !important;font:700 11px/18px 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;text-shadow:0 0 3px #fff !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5) !important}
+.pv .win-t .wb+.wb,.edlg .win-t .wb+.wb,.docwin .win-t .wb+.wb,.dlg .win-t .wb+.wb,.gwin .win-t .wb+.wb{margin-left:-7px !important}
+.pv .win-t span+.wb,.edlg .win-t span+.wb,.docwin .win-t span+.wb,.dlg .win-t span+.wb,.gwin .win-t span+.wb{border-bottom-left-radius:5px !important}
+.pv .win-t .wb.x,.edlg .win-t .wb.x,.docwin .win-t .wb.x,.dlg .win-t .wb.x,.gwin .win-t .wb.x{width:45px !important;border-bottom-right-radius:5px !important;background:linear-gradient(180deg,#E9A99A 0,#D8735B 46%,#C2401F 52%,#D96E4E 100%) !important;color:#fff !important;text-shadow:0 0 3px #6B1203 !important}
+.pv .win-t .wb:hover,.edlg .win-t .wb:hover,.docwin .win-t .wb:hover,.dlg .win-t .wb:hover,.gwin .win-t .wb:hover{background:linear-gradient(180deg,#F4FAFF 0,#C9E3FB 48%,#7FB6EC 52%,#B8DCFA 100%) !important}
+.pv .win-t .wb.x:hover,.edlg .win-t .wb.x:hover,.docwin .win-t .wb.x:hover,.dlg .win-t .wb.x:hover,.gwin .win-t .wb.x:hover{background:linear-gradient(180deg,#F7B9A8 0,#E8846A 46%,#D4441E 52%,#EA7C58 100%) !important}
+.pv-body,.edlg>:not(.win-t),.docwin>:not(.win-t),.dlg>:not(.win-t),.gwin>:not(.win-t){border-left:1px solid #7F95B4;border-right:1px solid #7F95B4}
+.pv-body{border-top:1px solid #7F95B4;border-bottom:1px solid #7F95B4;background:#fff}
+.pv-stage{background:#fff !important;border-bottom:0 !important}
+.pv-bar{background:linear-gradient(180deg,#EEF4FC 0,#D9E6F6 50%,#C7D9F0 100%) !important;border-top:1px solid #A9BEDB;justify-content:flex-start}
+.pv-b{min-height:30px;width:34px;padding:0 !important;border:1px solid #6E8BB3 !important;border-radius:50% !important;background:radial-gradient(circle at 50% 30%,#FFFFFF,#D7E6F8 55%,#A9C3E6 100%) !important;color:#1F3F75 !important;box-shadow:inset 0 1px 0 #fff,0 1px 2px rgba(0,30,80,.25)}
+.pv-b:hover{background:radial-gradient(circle at 50% 30%,#FFFFFF,#CBE6FF 55%,#7FB6EC 100%) !important}
+.pv-t{border-radius:3px}.pv-t.on{border-color:#3C7FB1 !important;box-shadow:0 0 0 2px rgba(60,127,177,.25)}
+.pv-n{color:#1B2A3E}
+.edlg>:not(.win-t){background:#fff !important}
+.edlg .ebody{border-top:1px solid #7F95B4}
+.edlg .efoot{border-bottom:1px solid #7F95B4;background:#F0F0F0 !important;border-top:1px solid #DFDFDF}
+.dlg-b{background:#fff !important;border-top:1px solid #7F95B4}
+.dlg-f{background:#F0F0F0 !important;border-top:1px solid #DFDFDF;border-bottom:1px solid #7F95B4}
+.doc-tb{background:linear-gradient(180deg,#F5F9FE,#DCE6F4) !important;border-top:1px solid #7F95B4;border-bottom:1px solid #A9BEDB !important}
+.docwin .win-s{background:#F0F0F0;border-bottom:1px solid #7F95B4;border-top:1px solid #DFDFDF}
+.gwin>:not(.win-t){background-color:#F0F0F0}
+.gwin>:not(.win-t):last-child{border-bottom:1px solid #7F95B4}
+/* mobile header: languages attached to the nav on the left, logo on the right */
+@media (max-width:640px){
+ .top{flex-direction:row !important;align-items:flex-end !important;justify-content:space-between;gap:8px;padding:0 0 0 !important}
+ .top .tbox{order:1;margin:0 12px 0 0 !important;border-radius:8px 8px 0 0 !important;padding:6px 6px 7px}
+ .top .tbox>span{display:none}
+ .top .brand{order:0;flex-direction:row;gap:8px;text-align:left;padding-bottom:8px}
+ .top .brand svg{width:36px;height:36px}
+ .top .brand b{font-size:20px !important}
+ .top .brand i{font-size:10px;margin-top:3px}
+ .nav{border-top-left-radius:8px !important;border-top-right-radius:8px !important}
+}
+/* sidebar details in Windows 7 style (desktop) */
+@media (min-width:900px){
+ .side .lng{margin:6px 0 10px}
+ .side .lng b{color:#fff !important;font:400 12.5px/1.2 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;text-shadow:0 0 5px rgba(0,0,0,.5)}
+ .side .lng i{color:#CFE6FF !important;font:700 12px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important}
+ .side .pb{height:14px !important;padding:0 !important;border:1px solid #1C3557 !important;border-radius:3px !important;background:linear-gradient(180deg,#DDDDDD,#F2F2F2 40%,#E4E4E4) !important;box-shadow:inset 0 1px 1px rgba(0,0,0,.2);overflow:hidden}
+ .side .pb i{border-radius:2px;background:linear-gradient(180deg,#B4F0A0 0,#5FD24A 40%,#2CB42C 55%,#56CC48 100%) !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+ .side .feats li{display:flex;align-items:center;gap:8px;margin:1px 0;padding:5px 8px;border:1px solid transparent;border-radius:3px;border-bottom:1px solid transparent !important}
+ .side .feats li:hover{background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.06));border-color:rgba(255,255,255,.35) !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+ .side .feats li a{color:#fff !important;text-decoration:none !important;font:400 12.5px/1.2 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;text-shadow:0 0 5px rgba(0,0,0,.5)}
+ .side .feats li img{width:20px;height:20px}
+ .side .ctc b,.side .ctc dt{color:#BFE3FF !important}
+}
+/* Win7 progress bar glint animation (desktop) */
+@media (min-width:900px){
+ .side .pb i{position:relative;overflow:hidden;transform-origin:left center;animation:pbfill 1.1s cubic-bezier(.2,.7,.2,1) both}
+ .side .pb i::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:60%;background:linear-gradient(90deg,rgba(255,255,255,0) 0,rgba(255,255,255,.75) 50%,rgba(255,255,255,0) 100%);animation:pbglint 2.6s ease-in-out infinite 1.1s}
+}
+@keyframes pbfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pbglint{0%{left:-60%}70%,100%{left:110%}}
+@media (prefers-reduced-motion: reduce){.side .pb i,.side .pb i::after{animation:none !important}}
 </style>
 </helmet>
 <div class="{{ siteCls }}" id="top" onClick="{{ rootClick }}">
 <sc-if value="{{ boot }}" hint-placeholder-val="{{ false }}"><div class="boot" role="status" aria-live="polite"><div class="boot-box"><div class="boot-logo">Aleksandr <b>Mežennõi</b></div><div class="boot-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="boot-t">{{ x.loading }}…</div><button type="button" class="btn" onClick="{{ endBoot }}">{{ x.skip }}</button></div></div></sc-if>
+<sc-if value="{{ rb }}" hint-placeholder-val="{{ false }}"><div class="rbt" role="status" aria-live="polite"><div class="rbt-b"><span class="rbt-sp" aria-hidden="true"></span><span>{{ t.w7Bye }}</span></div></div></sc-if>
+<sc-if value="{{ slp }}" hint-placeholder-val="{{ false }}"><button type="button" class="slp" onClick="{{ w7Wake }}" aria-label="{{ t.w7Wk }}"><span>{{ t.w7Wk }}</span></button></sc-if>
+<sc-if value="{{ lck }}" hint-placeholder-val="{{ false }}"><div class="lck" role="dialog" aria-modal="true" aria-label="{{ t.w7Lk }}"><div class="lck-b"><span class="lck-ava"><img src="assets/retro/avatar.jpg" alt="" width="120" height="120"></span><b>{{ shownName }}</b><small>{{ t.w7Locked }}</small><button type="button" class="lck-go" onClick="{{ w7Unlock }}" aria-label="{{ t.w7In }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8 4l4 4-4 4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div></div></sc-if>
+
+<div class="toasts" aria-live="polite">
+<sc-if value="{{ copied }}" hint-placeholder-val="{{ false }}"><div class="toast"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6"></path></svg>{{ S.copied }}</b>{{ email }}</div></sc-if>
+<sc-for list="{{ notes }}" as="nt" hint-placeholder-count="0"><sc-if value="{{ nt.plain }}" hint-placeholder-val="{{ true }}"><div class="{{ nt.cls }}" role="status"><button type="button" class="tx" aria-label="{{ x.close }}" onClick="{{ nt.close }}">×</button><b>{{ nt.icon }} {{ nt.title }}</b><span>{{ nt.txt }}</span></div></sc-if></sc-for>
+</div>
+<sc-for list="{{ notes }}" as="nt" hint-placeholder-count="0"><sc-if value="{{ nt.modern }}" hint-placeholder-val="{{ false }}"><div class="dlg-wrap"><div class="dlg" role="alertdialog" aria-modal="true" aria-label="{{ nt.title }}">
+<div class="win-t"><span>{{ nt.title }}</span><button type="button" class="wb x" aria-label="{{ x.close }}" onClick="{{ nt.close }}">×</button></div>
+<div class="dlg-b"><span class="dlg-i" aria-hidden="true">?</span><p>{{ nt.txt }}</p></div>
+<div class="dlg-f"><a class="gold" href="modern/" onClick="{{ nt.close }}">{{ x.mb }} »</a><button type="button" class="btn" onClick="{{ nt.close }}">{{ x.close }}</button></div>
+</div></div></sc-if></sc-for>
+<div class="sr" aria-live="polite">{{ liveMsg }}</div>
 <div class="frame">
 
 <header class="top">
@@ -383,28 +753,45 @@ i.wb{cursor:default}
 <div class="body">
 <main class="main" style="position: relative">
 
-<section class="hero" id="welcome" aria-labelledby="hi-h">
-<div>
-<div class="{{ winCls }}" role="group" aria-label="Aleksandr Mežennõi — Portfolio"><div class="win-t"><span>Aleksandr Mežennõi — Portfolio</span><button type="button" class="wb" title="{{ W.min }}" aria-label="{{ W.min }}" onClick="{{ winMin }}">_</button><button type="button" class="wb" title="{{ W.max }}" aria-label="{{ W.max }}" onClick="{{ winMax }}">□</button><button type="button" class="wb x" title="{{ W.close }}" aria-label="{{ W.close }}" onClick="{{ winClose }}">×</button></div>
-<div class="win-body"><div class="win-m"><button type="button" title="{{ W.file }}" onClick="{{ pClear }}">File</button><button type="button" title="{{ W.edit }}" onClick="{{ pUndo }}">Edit</button><button type="button" title="{{ W.view }}" onClick="{{ nextPic }}">View</button><button type="button" title="Help" onClick="{{ winHelp }}">Help</button></div>
-<div class="strip" style="background:{{ winBg }}"><canvas class="paint" ref="{{ setPaint }}" aria-label="{{ W.hint }}"></canvas></div>
-<div class="win-s"><span class="pal" role="group" aria-label="{{ W.colors }}"><sc-for list="{{ pal }}" as="c" hint-placeholder-count="6"><button type="button" class="{{ c.cls }}" style="background:{{ c.c }}" aria-label="{{ c.c }}" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}"></button></sc-for><button type="button" class="{{ eraseCls }}" aria-pressed="{{ eraseOn }}" title="{{ W.eraser }}" aria-label="{{ W.eraser }}" onClick="{{ pickErase }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 15.5 12 7l6 6-6.5 6.5H7z" fill="#F4A6B8" stroke="#000" stroke-width="1.3" stroke-linejoin="round"></path><path d="M12 7l3.5-3.5 6 6L18 13z" fill="#3D6FD8" stroke="#000" stroke-width="1.3" stroke-linejoin="round"></path><path d="M11 20h9" stroke="#000" stroke-width="1.3" stroke-linecap="round"></path></svg></button></span></div></div></div>
-<sc-if value="{{ winClosed }}" hint-placeholder-val="{{ false }}"><button type="button" class="deskicon" onClick="{{ winOpen }}"><img src="assets/retro/icon-folder.png" alt="" width="40" height="40"><span>Portfolio.exe</span></button></sc-if>
-<p class="lead"><sc-for list="{{ lead }}" as="p" hint-placeholder-count="1"><sc-if value="{{ p.b }}" hint-placeholder-val="{{ false }}"><b>{{ p.t }}</b></sc-if><sc-if value="{{ p.n }}" hint-placeholder-val="{{ true }}"><span>{{ p.t }}</span></sc-if></sc-for></p>
+<section class="hero desk" id="welcome" aria-labelledby="hi-h">
+<div class="{{ w7cls }}" id="w7menu">
+<span class="w7-ava"><img src="assets/retro/avatar.jpg" alt="{{ t.avaAlt }}" width="56" height="56"></span>
+<div class="w7-l">
+<ul class="w7-p"><sc-for list="{{ w7p }}" as="p" hint-placeholder-count="5"><li><a href="{{ p.href }}" target="{{ p.tgt }}" rel="noopener"><img src="{{ p.img }}" alt="" width="32" height="32"><span>{{ p.name }}</span></a></li></sc-for></ul>
+<sc-if value="{{ w7none }}" hint-placeholder-val="{{ false }}"><p class="w7-none">{{ t.w7None }}</p></sc-if>
+<a class="w7-all" href="#projects"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M2 1l4 3-4 3z" fill="currentColor"></path></svg><span>{{ t.w7All }}</span></a>
+<label class="w7-s"><input type="text" placeholder="{{ t.w7Search }}" aria-label="{{ t.w7Search }}" value="{{ w7q }}" onInput="{{ w7Find }}"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.5" fill="none" stroke="#1B4C8C" stroke-width="1.8"></circle><path d="M10 10l4.5 4.5" stroke="#1B4C8C" stroke-width="2" stroke-linecap="round"></path></svg></label>
+</div>
+<div class="w7-r">
+<b class="w7-u">{{ shownName }}</b>
+<a href="about/">{{ t.aboutBtn }}</a>
+<a href="cv/">CV</a>
+<a href="#projects">{{ t.projTitle }}</a>
+<hr>
+<a href="#experience">{{ t.expTitle }}</a>
+<a href="#basics">{{ t.basicsTitle }}</a>
+<hr>
+<a href="{{ mailHref }}" target="_blank" rel="noopener">E-mail</a>
+<a href="{{ telHref }}" target="_blank" rel="noopener">{{ t.w7Call }}</a>
+<span class="w7-sdw"><span class="w7-sd"><button type="button" title="{{ t.smOff }}" onClick="{{ winHelp }}">{{ t.w7Shut }}</button><button type="button" class="w7-ar" aria-label="{{ t.w7More }}" aria-expanded="{{ w7popA }}" aria-haspopup="menu" onClick="{{ w7PopT }}"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M2 1l4 3-4 3z" fill="currentColor"></path></svg></button></span>
+<sc-if value="{{ w7pop }}" hint-placeholder-val="{{ false }}"><span class="w7-pop" role="menu"><button type="button" role="menuitem" onClick="{{ w7Switch }}">{{ t.w7Sw }}</button><button type="button" role="menuitem" onClick="{{ w7Exit }}">{{ t.w7Shut }}</button><button type="button" role="menuitem" onClick="{{ w7Lock }}">{{ t.w7Lk }}</button><hr><button type="button" role="menuitem" onClick="{{ w7Restart }}">{{ t.w7Re }}</button><button type="button" role="menuitem" onClick="{{ w7Sleep }}">{{ t.w7Sl }}</button></span></sc-if></span>
+</div>
 </div>
 <div class="hero-r">
 <p class="welcome90" aria-hidden="true">*** Welcome to my homepage! ***</p>
-<h1 id="hi-h">{{ t.hiA }}<button type="button" onClick="{{ swapName }}" title="{{ t.nameHint }}" aria-label="{{ nameLabel }}" class="nm">{{ shownName }}</button>.<span class="l2">{{ t.role }} <span class="peek">{{ t.city }}<img class="pk" src="assets/retro/egg-estonia.webp" alt=""></span></span></h1>
-<div class="coords">{{ t.coords }}</div>
-<ul class="go hero-go">
-<li><a href="about/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"></path></svg><span>{{ t.aboutBtn }}</span></a></li>
-<li><a href="cv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"></path></svg><span>CV</span></a></li>
-</ul>
+<h1 id="hi-h">{{ t.hiA }}<span class="nmw"><button type="button" onClick="{{ swapName }}" title="{{ t.nameHint }}" aria-label="{{ nameLabel }}" class="nm">{{ shownName }}</button>.</span><span class="l2">{{ t.role }} <span class="peek">{{ t.city }}<img class="pk" src="assets/retro/egg-estonia.webp" alt=""></span></span></h1>
+<p class="lead"><sc-for list="{{ lead }}" as="p" hint-placeholder-count="1"><sc-if value="{{ p.b }}" hint-placeholder-val="{{ false }}"><b>{{ p.t }}</b></sc-if><sc-if value="{{ p.n }}" hint-placeholder-val="{{ true }}"><span>{{ p.t }}</span></sc-if></sc-for></p>
+</div>
+<div class="tb">
+<button type="button" class="orb" aria-label="Start" aria-expanded="{{ w7open }}" aria-controls="w7menu" onClick="{{ w7Toggle }}"><span>A</span></button>
+<a class="tb-b" href="about/"><img src="assets/retro/icon-user.png" alt="" width="20" height="20"><span>{{ t.aboutBtn }}</span></a>
+<a class="tb-b" href="cv/"><img src="assets/retro/icon-doc.png" alt="" width="20" height="20"><span>CV</span></a>
+<span class="tb-tray"><span class="{{ tbOnCls }}" aria-hidden="true"></span><span class="tb-clk">{{ clock }}<small>Tallinn</small></span></span>
 </div>
 </section>
 
-<div class="box" style="margin-top:22px">
-<div class="bh" id="projects" style="position: relative"><h2>{{ t.projTitle }}</h2><span class="bh-r"><span class="mr">{{ t.projLead }}</span></span></div>
+<div class="box" style="margin-top:22px;position:relative">
+<div class="bh" id="projects" style="position: relative"><h2>{{ t.projTitle }}</h2><span class="bh-r"><span class="tab cool" aria-hidden="true">Cool sites!</span><span class="mr">{{ t.projLead }}</span></span></div>
 <div class="bb" style="padding-top:2px">
 <div class="pgrid">
 <sc-for list="{{ projects }}" as="pr" hint-placeholder-count="5">
@@ -422,6 +809,7 @@ i.wb{cursor:default}
 </div>
 
 <div class="box">
+<span class="ystk" aria-hidden="true">{{ t.ystk }}</span>
 <div class="bh" id="experience"><h2>{{ t.expTitle }}</h2></div>
 <div class="bb" style="padding-top:2px">
 <sc-for list="{{ exp }}" as="e" hint-placeholder-count="4">
@@ -457,17 +845,22 @@ i.wb{cursor:default}
 </div>
 </div>
 
-<div class="box">
-<div class="bh" id="contact"><h2>{{ S.contact }}</h2></div>
-<div class="bb">
-<p class="big">{{ c.line }} <sup>{{ c.almost }}</sup></p>
-<p style="margin:6px 0 0">{{ c.contactLead }}</p>
-<table class="ktbl"><tbody>
-<tr><td>{{ S.email }}</td><td><a href="{{ mailHref }}" target="_blank" rel="noopener" style="overflow-wrap:anywhere">{{ email }}</a> <span class="live" aria-hidden="true"></span></td></tr>
-<tr><td>{{ c.phone }}</td><td><a href="{{ telHref }}" target="_blank" rel="noopener">{{ phone }}</a></td></tr>
-<tr><td>{{ c.location }}</td><td><span class="peek">Tallinn, Estonia<img class="pk" src="assets/retro/egg-estonia.webp" alt="" style="top:auto;bottom:calc(100% + 8px)"></span> — {{ clock }} ({{ zone }})</td></tr>
-</tbody></table>
-<button type="button" class="gold" onClick="{{ copyEmail }}">{{ S.copyEmail }} ▸</button>
+<div class="box icqw">
+<div class="bh" id="contact"><h2><i class="{{ onCls }}" aria-hidden="true"></i>itq — SanyaB0$$</h2><span class="icq-tb" aria-hidden="true"><i>_</i><i>×</i></span></div>
+<div class="icq-tabs"><span class="icq-tab on"><i class="{{ onCls }}" aria-hidden="true"></i>SanyaB0$$</span><span class="icq-st">{{ onText }}</span></div>
+<div class="icq-tools">
+<a class="icq-ib" href="{{ telHref }}" target="_blank" rel="noopener" title="{{ c.phone }}"><img src="assets/retro/icon-chat.png" alt="" width="20" height="20"></a>
+<a class="icq-ib" href="{{ mailHref }}" target="_blank" rel="noopener" title="E-mail"><img src="assets/retro/icon-mail.png" alt="" width="20" height="20"></a>
+<button type="button" class="icq-ib" onClick="{{ copyEmail }}" title="{{ S.copyEmail }}"><img src="assets/retro/icon-doc.png" alt="" width="20" height="20"></button>
+</div>
+<div class="icq-main">
+<div class="icq-chat">
+<div class="icq-log">
+<p class="icq-m"><b>SanyaB0$$ ({{ clock }}):</b>{{ onHi }}</p>
+<p class="icq-m"><span class="k">{{ S.email }}:</span> <a href="{{ mailHref }}" target="_blank" rel="noopener" style="overflow-wrap:anywhere">{{ email }}</a><br><span class="k">{{ c.phone }}:</span> <a href="{{ telHref }}" target="_blank" rel="noopener">{{ phone }}</a><br><span class="k">{{ c.location }}:</span> <span class="peek">Tallinn, Estonia<img class="pk" src="assets/retro/egg-estonia.webp" alt="" style="top:auto;bottom:calc(100% + 8px)"></span> — {{ clock }} ({{ zone }})</p>
+</div>
+</div>
+<div class="icq-buddy"><span class="icq-pic"><img src="assets/retro/itq-avatar.png" alt="" width="64" height="64"></span><span class="icq-bn"><i class="{{ onCls }}" aria-hidden="true"></i>SanyaB0$$</span></div>
 </div>
 </div>
 
@@ -496,7 +889,7 @@ i.wb{cursor:default}
 </div>
 </div>
 
-<span class="tab tab-in" aria-hidden="true" style="position: absolute; left: 444px; top: 373px; width: 102px; margin: 0px">Cool sites!</span></main>
+</main>
 
 <aside class="side">
 <div class="score"><b>5+</b><span>{{ t.expLead }}</span></div>
@@ -508,9 +901,9 @@ i.wb{cursor:default}
 <button type="button" class="sbtn" onClick="{{ copyEmail }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h8"></path></svg>{{ S.copyEmail }}</button>
 </div>
 </details>
-<details class="sec" open="open">
+<details class="sec term cmd" open="open">
 <summary class="sh" id="tools">{{ t.toolsTitle }}</summary>
-<div class="sb">
+<div class="sb" data-cmd="type tools.txt">
 <p class="t2" style="margin:0"><sc-for list="{{ toolText }}" as="seg" hint-placeholder-count="1"><sc-if value="{{ seg.isText }}" hint-placeholder-val="{{ true }}">{{ seg.t }}</sc-if><sc-if value="{{ seg.isTool }}" hint-placeholder-val="{{ false }}"><span class="chip peek"><sc-if value="{{ seg.img }}" hint-placeholder-val="{{ false }}"><img src="{{ seg.img }}" alt=""></sc-if><sc-if value="{{ seg.mono }}" hint-placeholder-val="{{ false }}"><span class="mono" style="background:{{ seg.bg }}">{{ seg.mono }}</span></sc-if>{{ seg.name }}<sc-if value="{{ seg.slop }}" hint-placeholder-val="{{ false }}"><img class="pk pk-l" src="assets/retro/egg-ai-slop.webp" alt=""></sc-if></span></sc-if></sc-for></p>
 <details style="margin-top:4px">
 <summary class="more"><span class="m1">{{ t.showAll }} »</span><span class="m2">« {{ t.showLess }}</span></summary>
@@ -518,9 +911,9 @@ i.wb{cursor:default}
 </details>
 </div>
 </details>
-<details class="sec" open="open">
+<details class="sec term cmd" open="open">
 <summary class="sh">{{ t.langsLabel }}</summary>
-<div class="sb">
+<div class="sb" data-cmd="lang /list">
 <sc-for list="{{ spoken }}" as="sp" hint-placeholder-count="3"><div class="lng"><b class="peek">{{ sp.n }}<sc-if value="{{ sp.pk }}" hint-placeholder-val="{{ false }}"><img class="pk pk-l" src="{{ sp.pk }}" alt=""></sc-if></b><i>{{ sp.l }}</i><span class="pb" role="img" aria-label="{{ sp.n }} {{ sp.l }}"><i style="width:{{ sp.w }}"></i></span></div></sc-for>
 </div>
 </details>
@@ -543,21 +936,10 @@ i.wb{cursor:default}
 <span class="b88 b-bike"><b>RESPECT FOR</b><i>BIKERS</i></span>
 <span class="b88 b-hand"><b>DESIGNED</b><i>BY HAND</i></span>
 <span class="b88 b-cc"><b>CLAUDE CODE</b><i>INSIDE</i></span>
-<span class="counter"><span class="cnt">000001</span>{{ x.counter }}</span>
+<span class="counter"><span class="cnt">{{ vcNum }}</span>{{ vcText }}</span>
 </div>
 <p class="copy">© {{ year }} Aleksandr Mežennõi. {{ S.rights }} <span class="upd">· {{ S.updated }}: {{ updated }}</span></p>
-</div>
-<div class="toasts" aria-live="polite">
-<sc-if value="{{ copied }}" hint-placeholder-val="{{ false }}"><div class="toast"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6"></path></svg>{{ S.copied }}</b>{{ email }}</div></sc-if>
-<sc-for list="{{ notes }}" as="nt" hint-placeholder-count="0"><sc-if value="{{ nt.plain }}" hint-placeholder-val="{{ true }}"><div class="{{ nt.cls }}" role="status"><button type="button" class="tx" aria-label="{{ x.close }}" onClick="{{ nt.close }}">×</button><b>{{ nt.icon }} {{ nt.title }}</b><span>{{ nt.txt }}</span></div></sc-if></sc-for>
-</div>
-<sc-for list="{{ notes }}" as="nt" hint-placeholder-count="0"><sc-if value="{{ nt.modern }}" hint-placeholder-val="{{ false }}"><div class="dlg-wrap"><div class="dlg" role="alertdialog" aria-modal="true" aria-label="{{ nt.title }}">
-<div class="win-t"><span>{{ nt.title }}</span><button type="button" class="wb x" aria-label="{{ x.close }}" onClick="{{ nt.close }}">×</button></div>
-<div class="dlg-b"><span class="dlg-i" aria-hidden="true">?</span><p>{{ nt.txt }}</p></div>
-<div class="dlg-f"><a class="gold" href="modern/" onClick="{{ nt.close }}">{{ x.mb }} »</a><button type="button" class="btn" onClick="{{ nt.close }}">{{ x.close }}</button></div>
-</div></div></sc-if></sc-for>
-<div class="sr" aria-live="polite">{{ liveMsg }}</div>
-</div>
+</div></div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 3400}}'>
 
@@ -588,7 +970,7 @@ const I18N = {
     lead: 'I create **visual identities**, **packaging**, **websites** and **graphics** for print and social media — since before the AI boom. I combine design and IT to bring ideas to life: from first sketches to a finished product.',
     aboutBtn: 'About me', navHome: 'Portfolio', copied: 'Email copied', copyEmail: 'Copy email',
     plinkoAside: 'if you suddenly got bored', score: 'Score', rounds: 'Rounds', points: 'points', play: 'Play', hide: 'Hide', drop: 'Drop the ball', plinkoHint: 'Points only. Nothing at stake.',
-    toolsTitle: 'Tools I use?', toolsK: 'Tools', areasK: 'Areas', pride: 'my pride', showAll: 'Show all', showLess: 'Show less',
+    ampLabel: 'Portfolio player', ampTracks: [['Visual identity','Logos and brand systems that hold together','3:12'],['Packaging','Labels and boxes that sell from the shelf','2:48'],['Websites','Designed by hand, built with Claude Code','4:05'],['Social media','Posts and campaign visuals','2:30'],['Design × IT','Since before the AI boom: from first sketch to finished product','5:01']], pfQuote: 'Design is how it works.', pfRole: 'Graphic & web designer', pfExp: '5+ years in design', pfCountry: 'Estonia', pfOnline: 'Online now!', pfView: 'View my:', pfWorks: 'Works', pfContact: 'Contacting Aleksandr', pfMsg: 'Send message', pfModern: 'Modern site', w7More: 'More options', w7Sw: 'Switch user', w7Lk: 'Lock', w7Re: 'Restart', w7Sl: 'Sleep', w7Bye: 'Restarting…', w7Wk: 'Click to wake up', w7Locked: 'Locked', w7In: 'Log in', ystk: '5+ years of experience!', w7All: 'All works', w7Search: 'Search projects', w7None: 'Nothing found', w7Shut: 'Exit to 2026', w7Call: 'Call me', smOff: 'Switch to modern design', online: 'Online · open to projects', avaAlt: 'Aleksandr Mežennõi, photo', toolsTitle: 'Tools I use?', toolsK: 'Tools', areasK: 'Areas', pride: 'my pride', showAll: 'Show all', showLess: 'Show less',
     toolsText: 'I work across branding, packaging, print, social media and web design. [ai] is my starting point for exploring ideas and developing them into logos, visual identities and graphics. [ps] is where I edit photos, build compositions and create mockups. For web projects, I shape the layout in [ai], then build and refine the site with [cd] and [cc] before publishing it through [gh]. The tools depend on the task — from a business card or campaign visual to packaging or a complete website.',
     aboutTitle: 'A bit about me', aboutLead: "I've worked both **in a company** and **freelance**, in design and IT.",
     about: [
@@ -600,7 +982,7 @@ const I18N = {
     exp: [
       { org: 'Freelance', current: true, roles: [{ title: 'Freelance Designer', detail: 'Building this landing page and continuing freelance work.', meta: 'Present · Remote · Full-time' }] },
       { org: 'Estonian Defence Forces', kv: true, roles: [{ title: 'Conscript service', meta: '01.2026 — 08.2026', detail: 'I served in the Estonian Defence Forces, first in the Kuperjanov Infantry Battalion in Võru and then in the Staff and Signal Company in Tartu. Whenever possible, I kept working as a freelance designer alongside my service — collaborating with existing clients and taking on new projects.\n\nI took part in Exercise Kevadtorm 2026, where I spent a week with American service members. Great guys.' }] },
-      { org: 'Snape OÜ', roles: [{ title: 'Graphic & Brand Designer', meta: '2025 · 6 months · Full-time', bullets: ['Designed user interfaces with a focus on clear layouts and visual consistency.', 'Created print materials, from initial concepts to production-ready artwork.', 'Developed social media graphics, promotional visuals and presentations.', 'Designed packaging, balancing brand identity, readability and product presentation.', 'Worked across digital and print formats, adapting designs to different channels and requirements.'], tools: ['Adobe Illustrator', 'Adobe Photoshop', 'ChatGPT', 'Canva', 'Microsoft 365'], areas: ['UI Design', 'Print Design', 'Social Media', 'Packaging', 'Presentations'] }] },
+      { org: 'Snape OÜ', roles: [{ title: 'Product Designer', meta: '2025 · 6 months · Full-time', bullets: ['Designed user interfaces with a focus on clear layouts and visual consistency.', 'Created print materials, from initial concepts to production-ready artwork.', 'Developed social media graphics, promotional visuals and presentations.', 'Designed packaging, balancing brand identity, readability and product presentation.', 'Worked across digital and print formats, adapting designs to different channels and requirements.'], tools: ['Adobe Illustrator', 'Adobe Photoshop', 'ChatGPT', 'Canva', 'Microsoft 365'], areas: ['UI Design', 'Print Design', 'Social Media', 'Packaging', 'Presentations'] }] },
       { org: 'Freelance', roles: [{ title: 'Freelance Designer', meta: '2021 — 2025 · Remote' }] }
     ],
     basicsTitle: 'Basics', eduLabel: 'Education', toolsLabel: 'Tools & skills', langsLabel: 'Languages',
@@ -621,7 +1003,7 @@ const I18N = {
     lead: 'Создаю **айдентику**, **упаковку**, **сайты** и **графику** для печати и соцсетей — ещё до бума ИИ. Соединяю дизайн и IT, чтобы доводить идеи до результата: от первых набросков до готового продукта.',
     aboutBtn: 'Обо мне', navHome: 'Портфолио', copied: 'Email скопирован', copyEmail: 'Скопировать email',
     plinkoAside: 'если вдруг стало скучно', score: 'Счёт', rounds: 'Раунды', points: 'очков', play: 'Играть', hide: 'Скрыть', drop: 'Бросить шар', plinkoHint: 'Только очки. Без ставок.',
-    toolsTitle: 'Чем я пользуюсь?', toolsK: 'Инструменты', areasK: 'Направления', pride: 'моя гордость', showAll: 'Показать всё', showLess: 'Свернуть',
+    ampLabel: 'Плеер портфолио', ampTracks: [['Айдентика','Логотипы и фирменные стили, которые держатся вместе','3:12'],['Упаковка','Этикетки и коробки, которые продают с полки','2:48'],['Сайты','Рисую руками, собираю в Claude Code','4:05'],['Соцсети','Посты и визуалы для кампаний','2:30'],['Дизайн × IT','Ещё до бума ИИ: от первых набросков до готового продукта','5:01']], pfQuote: 'Дизайн — это как оно работает.', pfRole: 'Графический и веб-дизайнер', pfExp: '5+ лет в дизайне', pfCountry: 'Эстония', pfOnline: 'Сейчас на сайте!', pfView: 'Смотри мои:', pfWorks: 'Работы', pfContact: 'Связаться с Сашей', pfMsg: 'Написать', pfModern: 'Современный сайт', w7More: 'Другие варианты', w7Sw: 'Сменить пользователя', w7Lk: 'Блокировать', w7Re: 'Перезагрузка', w7Sl: 'Сон', w7Bye: 'Перезагрузка…', w7Wk: 'Нажмите, чтобы разбудить', w7Locked: 'Заблокировано', w7In: 'Войти', ystk: '5+ лет опыта!', w7All: 'Все работы', w7Search: 'Найти проект', w7None: 'Ничего не найдено', w7Shut: 'Выход в 2026', w7Call: 'Позвонить', smOff: 'Современный дизайн', online: 'В сети · открыт к проектам', avaAlt: 'Александр Меженный, фото', toolsTitle: 'Чем я пользуюсь?', toolsK: 'Инструменты', areasK: 'Направления', pride: 'моя гордость', showAll: 'Показать всё', showLess: 'Свернуть',
     toolsText: 'Я работаю с брендингом, упаковкой, полиграфией, соцсетями и веб-дизайном. [ai] — моя отправная точка: здесь я исследую идеи и развиваю их в логотипы, фирменные стили и графику. В [ps] я обрабатываю фото, собираю композиции и делаю мокапы. Для веб-проектов я выстраиваю макет в [ai], затем собираю и дорабатываю сайт с помощью [cd] и [cc] и публикую его через [gh]. Инструменты зависят от задачи — от визитки или рекламного визуала до упаковки или полноценного сайта.',
     aboutTitle: 'Немного обо мне', aboutLead: 'У меня есть опыт работы **в компании** и **на фрилансе** — в дизайне и IT.',
     about: [
@@ -633,7 +1015,7 @@ const I18N = {
     exp: [
       { org: 'Фриланс', current: true, roles: [{ title: 'Freelance Designer', detail: 'Создаю этот лендинг и продолжаю работать на фрилансе.', meta: 'Сейчас · Удалённо · Полная занятость' }] },
       { org: 'Силы Самообороны Эстонии', kv: true, roles: [{ title: 'Срочная служба', meta: '01.2026 — 08.2026', detail: 'Служил в Силах обороны Эстонии — сначала в пехотном батальоне Куперьянова в Выру, затем в штабной роте и роте связи в Тарту. При возможности параллельно со службой продолжал работать фриланс-дизайнером: сотрудничал с текущими клиентами и брал новые заказы.\n\nПоучаствовал в учениях Kevadtorm 2026, где провёл неделю с американскими военнослужащими. Классные ребята.' }] },
-      { org: 'Snape OÜ', roles: [{ title: 'Graphic & Brand Designer', meta: '2025 · 6 месяцев · Полная занятость', bullets: ['Проектировал интерфейсы с упором на понятную вёрстку и визуальную целостность.', 'Создавал полиграфию — от первых концепций до макетов, готовых к печати.', 'Разрабатывал графику для соцсетей, рекламные визуалы и презентации.', 'Проектировал упаковку, балансируя айдентику бренда, читаемость и подачу продукта.', 'Работал с цифровыми и печатными форматами, адаптируя дизайн под разные каналы и требования.'], tools: ['Adobe Illustrator', 'Adobe Photoshop', 'ChatGPT', 'Canva', 'Microsoft 365'], areas: ['UI-дизайн', 'Полиграфия', 'Соцсети', 'Упаковка', 'Презентации'] }] },
+      { org: 'Snape OÜ', roles: [{ title: 'Product Designer', meta: '2025 · 6 месяцев · Полная занятость', bullets: ['Проектировал интерфейсы с упором на понятную вёрстку и визуальную целостность.', 'Создавал полиграфию — от первых концепций до макетов, готовых к печати.', 'Разрабатывал графику для соцсетей, рекламные визуалы и презентации.', 'Проектировал упаковку, балансируя айдентику бренда, читаемость и подачу продукта.', 'Работал с цифровыми и печатными форматами, адаптируя дизайн под разные каналы и требования.'], tools: ['Adobe Illustrator', 'Adobe Photoshop', 'ChatGPT', 'Canva', 'Microsoft 365'], areas: ['UI-дизайн', 'Полиграфия', 'Соцсети', 'Упаковка', 'Презентации'] }] },
       { org: 'Фриланс', roles: [{ title: 'Freelance Designer', meta: '2021 — 2025 · Удалённо' }] }
     ],
     basicsTitle: 'Основы', eduLabel: 'Образование', toolsLabel: 'Инструменты и навыки', langsLabel: 'Языки',
@@ -654,7 +1036,7 @@ const I18N = {
     lead: 'Loon **identiteete**, **pakendeid**, **veebilehti** ja **graafikat** trükiseks ning sotsiaalmeediasse — juba enne tehisintellekti buumi. Ühendan disaini ja IT, et viia ideed tulemuseni: esimestest visanditest valmis tooteni.',
     aboutBtn: 'Minust', navHome: 'Portfoolio', copied: 'E-post kopeeritud', copyEmail: 'Kopeeri e-post',
     plinkoAside: 'kui äkki igav hakkas', score: 'Skoor', rounds: 'Voorud', points: 'punkti', play: 'Mängi', hide: 'Peida', drop: 'Viska pall', plinkoHint: 'Ainult punktid. Panuseid pole.',
-    toolsTitle: 'Millega ma töötan?', toolsK: 'Tööriistad', areasK: 'Valdkonnad', pride: 'minu uhkus', showAll: 'Näita kõiki', showLess: 'Peida',
+    ampLabel: 'Portfoolio mängija', ampTracks: [['Identiteet','Logod ja brändisüsteemid, mis hoiavad kokku','3:12'],['Pakendid','Sildid ja karbid, mis müüvad riiulilt','2:48'],['Veebilehed','Disainitud käsitsi, ehitatud Claude Codega','4:05'],['Sotsiaalmeedia','Postitused ja kampaaniavisuaalid','2:30'],['Disain × IT','Juba enne tehisintellekti buumi: esimesest visandist valmis tooteni','5:01']], pfQuote: 'Disain on see, kuidas asi töötab.', pfRole: 'Graafiline ja veebidisainer', pfExp: '5+ aastat disainis', pfCountry: 'Eesti', pfOnline: 'Praegu võrgus!', pfView: 'Vaata minu:', pfWorks: 'Töid', pfContact: 'Võta ühendust', pfMsg: 'Kirjuta', pfModern: 'Moodne leht', w7More: 'Rohkem valikuid', w7Sw: 'Vaheta kasutajat', w7Lk: 'Lukusta', w7Re: 'Taaskäivita', w7Sl: 'Unerežiim', w7Bye: 'Taaskäivitamine…', w7Wk: 'Klõpsa äratamiseks', w7Locked: 'Lukustatud', w7In: 'Logi sisse', ystk: '5+ aastat kogemust!', w7All: 'Kõik tööd', w7Search: 'Otsi projekti', w7None: 'Midagi ei leitud', w7Shut: 'Välju 2026', w7Call: 'Helista', smOff: 'Moodne kujundus', online: 'Võrgus · avatud projektidele', avaAlt: 'Aleksandr Mežennõi, foto', toolsTitle: 'Millega ma töötan?', toolsK: 'Tööriistad', areasK: 'Valdkonnad', pride: 'minu uhkus', showAll: 'Näita kõiki', showLess: 'Peida',
     toolsText: 'Töötan brändingu, pakendite, trükise, sotsiaalmeedia ja veebidisainiga. [ai] on minu lähtepunkt: seal uurin ideid ja arendan neist logosid, visuaalseid identiteete ja graafikat. [ps]-is töötlen fotosid, loon kompositsioone ja mockupe. Veebiprojektide puhul kujundan paigutuse [ai]-s, seejärel ehitan ja viimistlen lehe [cd] ja [cc] abil ning avaldan selle [gh] kaudu. Tööriistad sõltuvad ülesandest — visiitkaardist või kampaaniavisuaalist pakendi või terve veebileheni.',
     aboutTitle: 'Natuke minust', aboutLead: 'Mul on kogemust nii **ettevõttes** kui ka **vabakutselisena** — disainis ja IT-s.',
     about: [
@@ -666,7 +1048,7 @@ const I18N = {
     exp: [
       { org: 'Vabakutseline', current: true, roles: [{ title: 'Freelance Designer', detail: 'Loon seda maandumislehte ja jätkan vabakutselisena.', meta: 'Praegu · Kaugtöö · Täistööaeg' }] },
       { org: 'Kaitsevägi', kv: true, roles: [{ title: 'Ajateenistus', meta: '01.2026 — 08.2026', detail: 'Teenisin Eesti Kaitseväes, algul Kuperjanovi jalaväepataljonis Võrus ning seejärel staabi- ja sidekompaniis Tartus. Võimaluse korral jätkasin teenistuse kõrvalt vabakutselise disainerina, tehes koostööd olemasolevate klientidega ja võttes vastu uusi tellimusi.\n\nOsalesin õppusel Kevadtorm 2026, kus veetsin nädala koos Ameerika kaitseväelastega. Väga ägedad kutid.' }] },
-      { org: 'Snape OÜ', roles: [{ title: 'Graphic & Brand Designer', meta: '2025 · 6 kuud · Täistööaeg', bullets: ['Kujundasin kasutajaliideseid, keskendudes selgele paigutusele ja visuaalsele järjepidevusele.', 'Lõin trükimaterjale algsetest kontseptsioonidest trükivalmis failideni.', 'Arendasin sotsiaalmeedia graafikat, reklaamvisuaale ja esitlusi.', 'Kujundasin pakendeid, tasakaalustades brändi identiteeti, loetavust ja toote esitlust.', 'Töötasin nii digitaalsete kui ka trükiformaatidega, kohandades disaini eri kanalite ja nõuete järgi.'], tools: ['Adobe Illustrator', 'Adobe Photoshop', 'ChatGPT', 'Canva', 'Microsoft 365'], areas: ['UI-disain', 'Trükidisain', 'Sotsiaalmeedia', 'Pakendid', 'Esitlused'] }] },
+      { org: 'Snape OÜ', roles: [{ title: 'Product Designer', meta: '2025 · 6 kuud · Täistööaeg', bullets: ['Kujundasin kasutajaliideseid, keskendudes selgele paigutusele ja visuaalsele järjepidevusele.', 'Lõin trükimaterjale algsetest kontseptsioonidest trükivalmis failideni.', 'Arendasin sotsiaalmeedia graafikat, reklaamvisuaale ja esitlusi.', 'Kujundasin pakendeid, tasakaalustades brändi identiteeti, loetavust ja toote esitlust.', 'Töötasin nii digitaalsete kui ka trükiformaatidega, kohandades disaini eri kanalite ja nõuete järgi.'], tools: ['Adobe Illustrator', 'Adobe Photoshop', 'ChatGPT', 'Canva', 'Microsoft 365'], areas: ['UI-disain', 'Trükidisain', 'Sotsiaalmeedia', 'Pakendid', 'Esitlused'] }] },
       { org: 'Vabakutseline', roles: [{ title: 'Freelance Designer', meta: '2021 — 2025 · Kaugtöö' }] }
     ],
     basicsTitle: 'Alused', eduLabel: 'Haridus', toolsLabel: 'Tööriistad ja oskused', langsLabel: 'Keeled',
@@ -731,9 +1113,9 @@ const ICONS = { folder: 'assets/retro/icon-folder.png', user: 'assets/retro/icon
 const NAVIC = { '#welcome': ICONS.user, '#tools': ICONS.tools, '#experience': ICONS.case, '#basics': ICONS.cap, '#projects': ICONS.globe, '#contact': ICONS.mail, '#mines': ICONS.game, '#aboutme': ICONS.user, '#outside': ICONS.pic, '#cvsheet': ICONS.doc, '#err': ICONS.error };
 const SNDW = { en: 'on', ru: 'вкл', et: 'sees' }, SNDO = { en: 'off', ru: 'выкл', et: 'väljas' };
 const X = {
-  en: { mt: 'Not into retro?', md: 'You can go back to the modern version of the site — dark and minimal.', mb: 'Back to modern design', close: 'Close', fav: 'Add to Favorites', home: 'Make Homepage', favNote: 'Press Ctrl+D (⌘+D on a Mac) to bookmark this page.', homeNote: 'Open your browser settings → Home page and paste this page’s address.', print: 'Print page', send: 'Send to a friend', sound: 'Sound', counter: 'Today: 1 visitor — that’s you!', loading: 'Loading', skip: 'Skip', ticker: ['Best viewed in Internet Explorer 6 at 800×600', 'Don’t forget to add this site to your Favorites!', 'Bikers, designers and cats welcome', 'Hand-made in Tallinn, no templates harmed', 'Turn your speakers up — the buttons click'] },
-  ru: { mt: 'Не нравится старьё?', md: 'Можно вернуться к современной версии сайта — тёмной и минималистичной.', mb: 'Вернуться к современному дизайну', close: 'Закрыть', fav: 'В избранное', home: 'Сделать стартовой', favNote: 'Нажмите Ctrl+D (⌘+D на Mac), чтобы добавить страницу в избранное.', homeNote: 'Откройте настройки браузера → «Домашняя страница» и вставьте адрес этой страницы.', print: 'Распечатать', send: 'Отправить другу', sound: 'Звук', counter: 'Сегодня 1 посетитель — это вы!', loading: 'Загрузка', skip: 'Пропустить', ticker: ['Лучше всего смотрится в Internet Explorer 6 при 800×600', 'Не забудьте добавить сайт в избранное!', 'Байкерам, дизайнерам и котам — добро пожаловать', 'Сделано вручную в Таллинне, ни один шаблон не пострадал', 'Сделайте колонки погромче — кнопки щёлкают'] },
-  et: { mt: 'Retro pole sinu teema?', md: 'Saad minna tagasi saidi moodsale versioonile — tume ja minimalistlik.', mb: 'Tagasi moodsa disaini juurde', close: 'Sulge', fav: 'Lemmikutesse', home: 'Tee avaleheks', favNote: 'Vajuta Ctrl+D (Macis ⌘+D), et leht järjehoidjatesse lisada.', homeNote: 'Ava brauseri seaded → Avaleht ja kleebi selle lehe aadress.', print: 'Prindi leht', send: 'Saada sõbrale', sound: 'Heli', counter: 'Täna 1 külastaja — see oled sina!', loading: 'Laadin', skip: 'Jäta vahele', ticker: ['Parim vaade Internet Explorer 6-s, 800×600', 'Ära unusta lehte lemmikutesse lisada!', 'Motoristid, disainerid ja kassid — tere tulemast', 'Käsitsi tehtud Tallinnas, ükski mall ei saanud viga', 'Keera kõlarid valjemaks — nupud klõpsuvad'] }
+  en: { icqOff: 'Offline · online 10:00–18:00', icqOffHi: 'I am offline now (18:00–10:00 Tallinn time). Leave a message and I will answer in the morning.', icqPh: 'Type a message…', icqHi: 'Hi! Got a project? Write to me. Always on the line (almost always).', icqSend: 'Send', icqOn: 'Online', vcLbl: 'You are visitor #', vcDay: 'visitors since 2026', mt: 'Not into retro?', md: 'You can go back to the modern version of the site — dark and minimal.', mb: 'Back to modern design', close: 'Close', fav: 'Add to Favorites', home: 'Make Homepage', favNote: 'Press Ctrl+D (⌘+D on a Mac) to bookmark this page.', homeNote: 'Open your browser settings → Home page and paste this page’s address.', print: 'Print page', send: 'Send to a friend', sound: 'Sound', counter: 'Today: 1 visitor — that’s you!', loading: 'Loading', skip: 'Skip', ticker: ['Best viewed in Internet Explorer 6 at 800×600', 'Don’t forget to add this site to your Favorites!', 'Bikers, designers and cats welcome', 'Hand-made in Tallinn, no templates harmed', 'Turn your speakers up — the buttons click'] },
+  ru: { icqOff: 'Не в сети · на связи с 10:00 до 18:00', icqOffHi: 'Сейчас я не в сети (с 18:00 до 10:00 по Таллинну). Оставь сообщение, отвечу утром.', icqPh: 'Напиши сообщение…', icqHi: 'Привет! Есть проект? Пиши. Всегда у аппарата (почти всегда).', icqSend: 'Отправить', icqOn: 'В сети', vcLbl: 'Вы посетитель №', vcDay: 'посетителей с 2026', mt: 'Не нравится старьё?', md: 'Можно вернуться к современной версии сайта — тёмной и минималистичной.', mb: 'Вернуться к современному дизайну', close: 'Закрыть', fav: 'В избранное', home: 'Сделать стартовой', favNote: 'Нажмите Ctrl+D (⌘+D на Mac), чтобы добавить страницу в избранное.', homeNote: 'Откройте настройки браузера → «Домашняя страница» и вставьте адрес этой страницы.', print: 'Распечатать', send: 'Отправить другу', sound: 'Звук', counter: 'Сегодня 1 посетитель — это вы!', loading: 'Загрузка', skip: 'Пропустить', ticker: ['Лучше всего смотрится в Internet Explorer 6 при 800×600', 'Не забудьте добавить сайт в избранное!', 'Байкерам, дизайнерам и котам — добро пожаловать', 'Сделано вручную в Таллинне, ни один шаблон не пострадал', 'Сделайте колонки погромче — кнопки щёлкают'] },
+  et: { icqOff: 'Võrgust väljas · kättesaadav 10:00–18:00', icqOffHi: 'Olen praegu võrgust väljas (18:00–10:00 Tallinna aja järgi). Jäta sõnum, vastan hommikul.', icqPh: 'Kirjuta sõnum…', icqHi: 'Tere! On projekt? Kirjuta. Alati liinil (peaaegu alati).', icqSend: 'Saada', icqOn: 'Võrgus', vcLbl: 'Oled külastaja nr ', vcDay: 'külastajat alates 2026', mt: 'Retro pole sinu teema?', md: 'Saad minna tagasi saidi moodsale versioonile — tume ja minimalistlik.', mb: 'Tagasi moodsa disaini juurde', close: 'Sulge', fav: 'Lemmikutesse', home: 'Tee avaleheks', favNote: 'Vajuta Ctrl+D (Macis ⌘+D), et leht järjehoidjatesse lisada.', homeNote: 'Ava brauseri seaded → Avaleht ja kleebi selle lehe aadress.', print: 'Prindi leht', send: 'Saada sõbrale', sound: 'Heli', counter: 'Täna 1 külastaja — see oled sina!', loading: 'Laadin', skip: 'Jäta vahele', ticker: ['Parim vaade Internet Explorer 6-s, 800×600', 'Ära unusta lehte lemmikutesse lisada!', 'Motoristid, disainerid ja kassid — tere tulemast', 'Käsitsi tehtud Tallinnas, ükski mall ei saanud viga', 'Keera kõlarid valjemaks — nupud klõpsuvad'] }
 };
 function bootFirst() { try { if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false; if (sessionStorage.getItem('am_booted')) return false; return true; } catch (e) { return false; } }
 const WIN = {
@@ -750,7 +1132,7 @@ const COLD = {
 };
 const COLD_ORDER = (() => { const a = COLD.en.map((_, i) => i); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; })();
 class Component extends DCLogic {
-  state = Object.assign(this.shellState(), { surname: false, ms: msNew(), msOpen: false, win: 'normal', winBig: false, pic: 0, pc: '#E00000' });
+  state = Object.assign(this.shellState(), { surname: false, ms: msNew(), msOpen: false, win: 'normal', winBig: false, pic: 0, pc: '#E00000', w7q: '', w7open: true, icqMsg: '', w7pop: false, rb: false, slp: false, lck: false, ampT: 2, ampOn: false, ampS: 0 });
 
   shellState() {
     const lang = readLS('am_lang', 'en');
@@ -759,6 +1141,26 @@ class Component extends DCLogic {
   toggleCrt = () => { const v = !this.state.crt; writeLS('am_crt', v ? 'on' : 'off'); this.setState({ crt: v }); };
   showNote = (title, txt, modern) => { this.nl = this.nl || []; this.nid = (this.nid || 0) + 1; const id = this.nid; this.nl = this.nl.concat([{ id, title, txt, modern: !!modern }]).slice(-8); this.setState({ notes: this.nl }); if (!modern) setTimeout(() => this.dropNote(id), 4500); };
   dropNote = (id) => { const n = (this.nl || []).find(q => q.id === id); if (n && n.modern) { try { sessionStorage.setItem('am_modern_x', '1'); } catch (e) {} } this.nl = (this.nl || []).filter(q => q.id !== id); this.setState({ notes: this.nl }); };
+  w7list() { const W7N = { 'SARLE': 'Sarle', 'LIIDIA': 'Liidia', 'A-MEZTRANS': 'A-Meztrans', 'BLACK ANTARRA': 'Black Antarra' }; const W7L = { 'SARLE': 'assets/retro/logo7-sarle.svg', 'LIIDIA': 'assets/retro/logo7-liidia.svg', 'A-MEZTRANS': 'assets/retro/logo7-ameztrans.svg', 'BLACK ANTARRA': 'assets/retro/logo7-antarra.svg' }; const q = (this.state.w7q || '').trim().toLowerCase(); return PROJ.filter(p => W7N[p.title] && (!q || p.title.toLowerCase().indexOf(q) >= 0)).map(p => ({ name: W7N[p.title], img: W7L[p.title], href: p.href, tgt: p.href.charAt(0) === '#' ? '_self' : '_blank' })); }
+  ampDur(i) { const T = I18N[this.state.lang] || I18N.en; const d = (T.ampTracks[i] || T.ampTracks[0])[2].split(':'); return (+d[0]) * 60 + (+d[1]); }
+  ampTick = () => { this.setState(st => { if (!st.ampOn) return null; const s = st.ampS + 1; if (s >= this.ampDur(st.ampT)) { const T = I18N[st.lang] || I18N.en; return { ampT: (st.ampT + 1) % T.ampTracks.length, ampS: 0 }; } return { ampS: s }; }); };
+  ampPlay = () => { if (!this.ampI) this.ampI = setInterval(this.ampTick, 1000); this.setState({ ampOn: true }); };
+  ampPause = () => { this.setState({ ampOn: false }); };
+  ampStop = () => { this.setState({ ampOn: false, ampS: 0 }); };
+  ampGo = (i) => { const T = I18N[this.state.lang] || I18N.en, n = T.ampTracks.length; if (!this.ampI) this.ampI = setInterval(this.ampTick, 1000); this.setState({ ampT: (i + n) % n, ampS: 0, ampOn: true }); };
+  ampPrev = () => this.ampGo(this.state.ampT - 1);
+  ampNext = () => this.ampGo(this.state.ampT + 1);
+  icqType = (e) => this.setState({ icqMsg: (e && e.target ? e.target.value : '').slice(0, 1500) });
+  w7PopT = () => this.setState(st => ({ w7pop: !st.w7pop }));
+  w7Exit = () => { this.setState({ w7pop: false }); this.winHelp(); };
+  w7Switch = () => { this.setState({ w7pop: false }); this.swapName(); };
+  w7Lock = () => this.setState({ w7pop: false, lck: true });
+  w7Unlock = () => this.setState({ lck: false });
+  w7Sleep = () => this.setState({ w7pop: false, slp: true });
+  w7Wake = () => this.setState({ slp: false });
+  w7Restart = () => { this.setState({ w7pop: false, rb: true }); clearTimeout(this.rbT); this.rbT = setTimeout(() => { try { window.scrollTo(0, 0); } catch (e) {} this.setState({ rb: false, boot: true }); clearTimeout(this.bootT); this.bootT = setTimeout(this.endBoot, 1800); }, 1900); };
+  w7Toggle = () => { this.setState({ w7open: !this.state.w7open }); };
+  w7Find = (e) => { this.setState({ w7q: (e && e.target ? e.target.value : '') }); };
   favClick = () => { const x = X[this.state.lang] || X.en; this.showNote(x.fav, x.favNote); };
   homeClick = () => { const x = X[this.state.lang] || X.en; this.showNote(x.home, x.homeNote); };
   printPage = () => { try { window.print(); } catch (e) {} };
@@ -785,12 +1187,27 @@ class Component extends DCLogic {
     try { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(EMAIL).then(done, legacy); return; } } catch (e) {}
     legacy();
   };
-  shellMount() { this.initEggs(); this.modT = setTimeout(() => { let seen = false; try { seen = !!sessionStorage.getItem('am_modern_x'); } catch (e) {} if (!seen) this.showNote('', '', true); }, this.state.boot ? 7000 : 5500); if (this.state.boot) this.bootT = setTimeout(this.endBoot, 1500); try { document.documentElement.lang = this.state.lang; } catch (e) {} this.clockT = setInterval(() => this.setState({ now: tallinnNow() }), 20000); }
+  shellMount() { this.initEggs(); this.vcLoad(); this.modT = setTimeout(() => { let seen = false; try { seen = !!sessionStorage.getItem('am_modern_x'); } catch (e) {} if (!seen) this.showNote('', '', true); }, this.state.boot ? 7000 : 5500); if (this.state.boot) this.bootT = setTimeout(this.endBoot, 1500); try { document.documentElement.lang = this.state.lang; } catch (e) {} this.clockT = setInterval(() => this.setState({ now: tallinnNow() }), 20000); }
   shellUnmount() { clearInterval(this.clockT); clearTimeout(this.copyT); }
+  vcLoad() {
+    const NS = 'sanya-boss-portfolio', KEY = 'visits', base = 'https://abacus.jasoncameron.dev/';
+    let seen = false; try { seen = !!sessionStorage.getItem('am_vc'); } catch (e) {}
+    let mine = 0; try { mine = +(sessionStorage.getItem('am_vc_me') || 0); } catch (e) {}
+    const url = base + (seen ? 'get/' : 'hit/') + NS + '/' + KEY;
+    try {
+      fetch(url, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(j => {
+        const v = j && typeof j.value === 'number' ? j.value : 0; if (!v) return;
+        if (!seen) { mine = v; try { sessionStorage.setItem('am_vc', '1'); sessionStorage.setItem('am_vc_me', String(v)); } catch (e) {} }
+        this.setState({ vc: v, vcMe: mine || v });
+      }).catch(() => {});
+    } catch (e) {}
+  }
   shellVals(page, nav) {
     const { lang, copied, now } = this.state;
     const S = SHELL[lang] || SHELL.en, L = lang.toUpperCase();
     return {
+      vcNum: String(Math.min(this.state.vc || 1, 999999)).padStart(6, '0'), vcText: this.state.vc ? ((X[lang] || X.en).vcLbl + (this.state.vcMe || this.state.vc)) : (X[lang] || X.en).counter,
+      ...(() => { const hh = parseInt(String((now && now.time) || '12').slice(0, 2), 10); const on = isNaN(hh) ? true : (hh >= 10 && hh < 18); const xx = X[lang] || X.en; return { isOn: on, onCls: on ? 'st on' : 'st off', onText: on ? xx.icqOn : xx.icqOff, onHi: on ? xx.icqHi : xx.icqOffHi, tbOnCls: on ? 'tb-on' : 'tb-on off' }; })(),
       x: X[lang] || X.en, notes: (this.state.notes || []).map(n => { const xx = X[lang] || X.en; return { title: n.modern ? xx.mt : n.title, txt: n.modern ? xx.md : n.txt, modern: !!n.modern, plain: !n.modern, icon: n.modern ? '☹' : 'ℹ', cls: n.modern ? 'toast modern' : 'toast', close: () => this.dropNote(n.id) }; }), favClick: this.favClick, homeClick: this.homeClick, printPage: this.printPage,
       sound: this.state.sound, soundPressed: this.state.sound ? 'true' : 'false', soundMark: this.state.sound ? '✓' : '', soundState: (this.state.sound ? SNDW[lang] || SNDW.en : SNDO[lang] || SNDO.en), toggleSound: this.toggleSound, rootClick: this.rootClick,
       boot: this.state.boot, endBoot: this.endBoot, ic: ICONS,
@@ -810,7 +1227,7 @@ class Component extends DCLogic {
   }
 
   componentDidMount() { this.shellMount(); }
-  componentWillUnmount() { this.shellUnmount(); this.msStopTimer(); (this.vidIO || []).forEach(io => io.disconnect()); }
+  componentWillUnmount() { this.shellUnmount(); clearTimeout(this.rbT); if (this.ampI) clearInterval(this.ampI); this.msStopTimer(); (this.vidIO || []).forEach(io => io.disconnect()); }
   setVid = (el) => {
     if (!el || el._wired) return; el._wired = true;
     el.muted = true; el.loop = true; el.playsInline = true; el.setAttribute('playsinline', ''); el.setAttribute('muted', '');
@@ -939,6 +1356,18 @@ class Component extends DCLogic {
       t: T, c: T,
       shownName: this.state.surname ? T.nameB : T.nameA, nameLabel: T.nameA + ' ' + T.nameB + ' — ' + T.nameHint, swapName: this.swapName,
       lead: md(T.lead),
+      ampCls: 'amp' + (this.state.ampOn ? ' playing' : ''), ampIcon: this.state.ampOn ? '▶' : (this.state.ampS ? '❚❚' : '■'),
+      ampTime: (() => { const x = this.state.ampS; return String(Math.floor(x / 60)).padStart(2, '0') + ':' + String(x % 60).padStart(2, '0'); })(),
+      ampPct: Math.round(100 * this.state.ampS / this.ampDur(this.state.ampT)) + '%',
+      ampTitle: (() => { const tr = T.ampTracks[this.state.ampT] || T.ampTracks[0]; return (this.state.ampT + 1) + '. ' + tr[0] + ' — ' + tr[1] + ' ***'; })(),
+      ampList: T.ampTracks.map((tr, i) => ({ n: i + 1, title: tr[0], dur: tr[2], cls: i === this.state.ampT ? 'on' : '', pick: () => this.ampGo(i) })),
+      ampPlay: this.ampPlay, ampPause: this.ampPause, ampStop: this.ampStop, ampPrev: this.ampPrev, ampNext: this.ampNext,
+      icqMsg: this.state.icqMsg, icqType: this.icqType,
+      emos: ['🙂', '😎', '👍', '🔥', '☕', '🚀'].map(e => ({ e, add: () => this.setState(st => ({ icqMsg: (st.icqMsg || '') + e })) })),
+      icqHref: 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Portfolio — ICQ') + '&body=' + encodeURIComponent(this.state.icqMsg || ''),
+      w7q: this.state.w7q, w7Find: this.w7Find, w7pop: this.state.w7pop, w7popA: this.state.w7pop ? 'true' : 'false', w7PopT: this.w7PopT, w7Exit: this.w7Exit, w7Switch: this.w7Switch, w7Lock: this.w7Lock, w7Unlock: this.w7Unlock, w7Sleep: this.w7Sleep, w7Wake: this.w7Wake, w7Restart: this.w7Restart, rb: this.state.rb, slp: this.state.slp, lck: this.state.lck, w7Toggle: this.w7Toggle, w7open: this.state.w7open ? 'true' : 'false', w7cls: this.state.w7open ? 'w7' : 'w7 w7-off',
+      w7p: this.w7list(),
+      w7none: this.w7list().length === 0,
       toolText: T.toolsText.split(/(\[[a-z]+\])/).filter(Boolean).map(x => { const m = x.match(/^\[([a-z]+)\]$/); return m && TOOLS[m[1]] ? Object.assign({ isTool: true, isText: false }, TOOLS[m[1]]) : { isText: true, isTool: false, t: x }; }),
       allTools: TOOL_LIST.map(x => Object.assign({}, x, { cat: C[x.c] })),
       exp: T.exp.map(e => ({
