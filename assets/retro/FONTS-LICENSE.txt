@@ -1,0 +1,10 @@
+Fonts in this folder are subsets of free fonts, converted to WOFF2.
+
+xp-ui*          Noto Sans, (c) The Noto Project Authors - SIL Open Font License 1.1
+xp-treb*        Fira Sans, (c) The Mozilla Foundation and Telefonica S.A. - SIL Open Font License 1.1
+arimo*, tinos*  Arimo and Tinos, (c) their Project Authors - SIL Open Font License 1.1
+vt323           VT323, (c) The VT323 Project Authors - SIL Open Font License 1.1
+archivo-black   Archivo Black, (c) The Archivo Black Project Authors - SIL Open Font License 1.1
+xp-sans*, xp-mono*  DejaVu Sans / DejaVu Sans Mono, (c) Bitstream, Inc. and DejaVu contributors - https://dejavu-fonts.github.io/License.html
+
+SIL Open Font License 1.1: https://openfontlicense.org

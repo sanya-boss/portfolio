@@ -54,6 +54,7 @@ Hosted on GitHub Pages from the repository root (`.nojekyll` keeps the `_ds_bund
 ## Notes
 
 - Language and theme persist across pages via `localStorage` keys `am_lang` (`en|et|ru`) and `am_theme` (`dark|light`).
-- Fonts (Geist, EB Garamond), React and Lucide icons load from public CDNs.
+- Retro fonts are self-hosted in `assets/retro/` (`fonts.css`): free stand-ins for Segoe UI, Trebuchet MS, Verdana etc., always used on phones. See `FONTS-LICENSE.txt`.
+- Modern fonts (Geist, EB Garamond), React and Lucide icons load from public CDNs.
 - The CV page's **Download PDF** button downloads `assets/cv/Mezhenny-CV-{EN|ET|RU}.pdf` for the current language.
 - SEO and link-preview tags (`description`, `og:*`, `twitter:*`, `canonical`) live in each page's static `<head>`, so crawlers and messengers see them without running JavaScript. Absolute URLs point to `https://sanya-boss.github.io/portfolio/` (retro) and `…/portfolio/modern/` (modern) — update them (and `sitemap.xml`) if the site moves to a custom domain.

@@ -1,0 +1,21 @@
+/* Self-hosted fonts of the retro site: free stand-ins for the Windows fonts phones do not have.
+   XP UI = Noto Sans (Segoe UI, Tahoma) · XP Treb = Fira Sans (Trebuchet MS) · XP Sans = DejaVu Sans (Verdana)
+   XP Mono = DejaVu Sans Mono (Lucida Console, Consolas) · Arimo = Arial · Tinos = Times New Roman */
+@font-face{font-family:'XP UI';src:url(xp-ui.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap;size-adjust:93%}
+@font-face{font-family:'XP UI';src:url(xp-ui-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap;size-adjust:93%}
+@font-face{font-family:'XP UI';src:url(xp-ui-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap;size-adjust:93%}
+@font-face{font-family:'XP Treb';src:url(xp-treb.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Treb';src:url(xp-treb-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Treb';src:url(xp-treb-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'XP Sans';src:url(xp-sans.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Sans';src:url(xp-sans-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Sans';src:url(xp-sans-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Tinos';src:url(tinos.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Tinos';src:url(tinos-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Tinos';src:url(tinos-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'XP Mono';src:url(xp-mono.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Mono';src:url(xp-mono-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Arimo';src:url(arimo.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Arimo';src:url(arimo-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'VT323';src:url(vt323.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Archivo Black';src:url(archivo-black.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
