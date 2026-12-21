@@ -18,22 +18,14 @@
 <body>
 <x-dc>
 <helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600&amp;family=Archivo+Black&amp;family=Noto+Sans:ital,wght@0,400;0,700;1,400&amp;family=Tinos:ital,wght@0,400;0,700;1,400&amp;family=VT323&amp;display=swap">
+<link rel="stylesheet" href="../assets/retro/fonts.css">
 <style>
-@font-face{font-family:'XP Sans';src:url(../assets/retro/xp-sans.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'XP Sans';src:url(../assets/retro/xp-sans-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:'XP Sans';src:url(../assets/retro/xp-sans-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:'XP Cond';src:url(../assets/retro/xp-cond.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'XP Cond';src:url(../assets/retro/xp-cond-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:'XP Mono';src:url(../assets/retro/xp-mono.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'XP Mono';src:url(../assets/retro/xp-mono-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
 
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html,body{margin:0;min-height:100%;background:#3F69C2}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.site{--v:Verdana,'XP Sans',Geneva,'DejaVu Sans',sans-serif;--tr:'Trebuchet MS','XP Sans',Verdana,'XP Sans',sans-serif;--px:'VT323','XP Mono','Courier New',monospace;
+.site{--v:Verdana,'XP Sans',Geneva,'DejaVu Sans',sans-serif;--tr:'Trebuchet MS','XP Treb',Verdana,'XP Sans',sans-serif;--px:'VT323','XP Mono','Courier New',monospace;
  --mar:#1E3F8A;--mar2:#2A55C0;--yel:#FFE27A;--red:#2A55C0;--beige:#E6ECF8;--card:#FFFFFF;--ink:#111;--mut:#555E70;
  min-height:100vh;padding:18px 14px 30px;font:400 12.5px/1.55 var(--v);color:var(--ink);
  background-color:#3F69C2;background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1.6px),linear-gradient(180deg,#7EA2E6 0,#4A74CC 600px,#3F69C2 1400px);background-size:7px 7px,100% 1400px;background-repeat:repeat,no-repeat}
@@ -321,7 +313,7 @@ i.wb{cursor:default}
 .tab{animation:none}
 @keyframes wob{0%,100%{transform:rotate(-4deg) scale(1)}25%{transform:rotate(3deg) scale(1.08)}50%{transform:rotate(-6deg) scale(1)}75%{transform:rotate(2deg) scale(1.05)}}
 @media (prefers-reduced-motion: reduce){.tab{animation:none}}
-.pc h3{font:700 17px/1.2 Tahoma,'XP Cond',Verdana,'XP Sans',sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#1F4FC9;text-shadow:1px 1px 0 #DCE6FA}
+.pc h3{font:700 17px/1.2 Tahoma,'XP UI',Verdana,'XP Sans',sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#1F4FC9;text-shadow:1px 1px 0 #DCE6FA}
 .pc h3 a{color:#1F4FC9}
 .pc h3 .new,.pc h3 .uc{font-family:var(--v);letter-spacing:0;text-shadow:none}
 /* interactive hero window */
@@ -402,7 +394,7 @@ i.wb{cursor:default}
 .abw-back{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff !important;border:1px solid #1F3E6E;background:radial-gradient(circle at 50% 30%,#BFE2FF 0,#5AA6EE 38%,#1F64C4 62%,#3C86DC 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 1px 2px rgba(0,0,0,.35);text-decoration:none !important}
 .abw-back svg{width:15px;height:15px;filter:drop-shadow(0 1px 0 rgba(0,30,80,.6))}
 .abw-back:hover{background:radial-gradient(circle at 50% 30%,#E2F3FF 0,#7CC0FF 38%,#2D7BE0 62%,#58A0F0 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 0 8px rgba(120,200,255,.9)}
-.abw-addr{flex:1;min-width:0;display:flex;align-items:center;gap:6px;height:24px;padding:0 8px;border:1px solid #8FA5C2;border-radius:2px;background:linear-gradient(180deg,#fff,#F3F7FC);box-shadow:inset 0 1px 0 rgba(255,255,255,.9);font:400 12px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;color:#1E1E1E;overflow:hidden;white-space:nowrap}
+.abw-addr{flex:1;min-width:0;display:flex;align-items:center;gap:6px;height:24px;padding:0 8px;border:1px solid #8FA5C2;border-radius:2px;background:linear-gradient(180deg,#fff,#F3F7FC);box-shadow:inset 0 1px 0 rgba(255,255,255,.9);font:400 12px/1 'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif;color:#1E1E1E;overflow:hidden;white-space:nowrap}
 .abw-addr a{color:#1E1E1E !important;text-decoration:none !important;padding:3px 4px;border:1px solid transparent;border-radius:2px}
 .abw-addr a:hover{background:linear-gradient(180deg,#F2F8FE,#D9EBFB);border-color:#94C1EA}
 .abw-addr i{font-style:normal;color:#5A6B82;font-size:9px}
@@ -410,13 +402,13 @@ i.wb{cursor:default}
 .abw-b{padding:16px 18px 18px !important;background:#fff !important;border:1px solid #7F95B4 !important;border-radius:0 0 2px 2px;box-shadow:inset 0 1px 0 #E6EDF6}
 .abw-b .welcome90{color:#2E7D1A}
 .abw .hero-go{gap:2px !important;margin-top:16px !important}
-.abw .hero-go a{min-height:44px !important;padding:0 12px !important;border:1px solid transparent !important;border-radius:3px !important;background:none !important;box-shadow:none !important;color:#1550A8 !important;font:400 15px/1.2 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;text-decoration:none !important;gap:10px !important}
+.abw .hero-go a{min-height:44px !important;padding:0 12px !important;border:1px solid transparent !important;border-radius:3px !important;background:none !important;box-shadow:none !important;color:#1550A8 !important;font:400 15px/1.2 'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif !important;text-decoration:none !important;gap:10px !important}
 .abw .hero-go a:hover{border-color:#8EB7E3 !important;background:linear-gradient(180deg,#F5FAFF,#DCEBFB) !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.8) !important;color:#0B3F99 !important}
 .abw .hero-go a::after{content:"" !important}
 .abw .hero-go svg{width:18px !important;height:18px !important;padding:3px !important;border:1px solid #1E7A1E;background:radial-gradient(circle at 50% 30%,#C8F5B8,#4CC23C 55%,#1E8E1E) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
 /* About me text: two titled columns */
 .ab-cols{gap:22px !important;font-size:13.5px !important;line-height:1.7 !important}
-.abc h3{display:flex;align-items:center;gap:8px;margin:0 0 8px;padding-bottom:6px;border-bottom:1px solid #D5E2F2;color:#1E3F7A;font:400 15.5px/1.2 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif}
+.abc h3{display:flex;align-items:center;gap:8px;margin:0 0 8px;padding-bottom:6px;border-bottom:1px solid #D5E2F2;color:#1E3F7A;font:400 15.5px/1.2 'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif}
 .abc p{margin:0;color:#2A2F38}
 .abc img{flex:none}
 .icq-log{border-radius:5px !important;box-shadow:inset 0 1px 2px rgba(60,110,30,.12)}
@@ -454,7 +446,7 @@ html,body{overflow-x:hidden}
 .brand i{color:#E7FFB8;text-shadow:0 1px 3px rgba(0,25,80,.8)}
 .tbox{background:linear-gradient(180deg,rgba(70,110,160,.9),rgba(18,40,74,.94));border:1px solid #0D2547;border-bottom:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
 .nav{background:linear-gradient(180deg,rgba(140,175,215,.7) 0,rgba(40,70,115,.88) 8%,rgba(22,44,80,.94) 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45) !important;border:1px solid #0D2547;border-bottom:0}
-.nav a,.nav button{font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;text-shadow:0 0 5px rgba(0,0,0,.6)}
+.nav a,.nav button{font-family:'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif;text-shadow:0 0 5px rgba(0,0,0,.6)}
 .nav a:hover,.nav button:hover{color:#fff;text-decoration:none;background:linear-gradient(180deg,rgba(255,255,255,.25),rgba(255,255,255,.06));border-radius:3px}
 .nav a.on{background:linear-gradient(180deg,#fff,#EAF2FC);color:#1550A8;text-shadow:none}
 .nav a.on:hover{background:linear-gradient(180deg,#fff,#EAF2FC)}
@@ -474,14 +466,14 @@ html,body{overflow-x:hidden}
 .bar2 .clk{color:#BFE3FF}.tk-i b{color:#BFE3FF}
 .body{background:rgba(236,243,252,.9) !important;border:1px solid #0D2547;border-top:0;box-shadow:0 10px 30px rgba(0,20,60,.45) !important;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 .box{border:1px solid #6F8FB8;border-radius:7px;background:#fff;box-shadow:0 2px 6px rgba(10,30,70,.18);overflow:visible}
-.bh{border-radius:6px 6px 0 0;background:linear-gradient(180deg,rgba(84,124,176,1) 0,rgba(44,76,122,1) 45%,rgba(24,48,86,1) 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4);border-bottom:1px solid #0D2547;font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;text-shadow:0 0 6px rgba(0,20,60,.7)}
+.bh{border-radius:6px 6px 0 0;background:linear-gradient(180deg,rgba(84,124,176,1) 0,rgba(44,76,122,1) 45%,rgba(24,48,86,1) 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4);border-bottom:1px solid #0D2547;font-family:'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif;text-shadow:0 0 6px rgba(0,20,60,.7)}
 .bh .mr,.bh .bh-r{color:#CFE6FF}
 .side{background:linear-gradient(180deg,rgba(32,62,104,.97),rgba(18,40,74,.98)) !important;border-left:1px solid #0D2547 !important}
-.sh{background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.04)) !important;border-top:1px solid rgba(255,255,255,.18) !important;font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;text-shadow:0 0 5px rgba(0,0,0,.5)}
+.sh{background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.04)) !important;border-top:1px solid rgba(255,255,255,.18) !important;font-family:'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif !important;text-shadow:0 0 5px rgba(0,0,0,.5)}
 details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,.08)) !important}
 .score{border:1px solid rgba(255,255,255,.18)}
 .score b{background:linear-gradient(180deg,#8EE36A,#3FA52A) !important;border:1px solid #2B7A12;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
-.gold{border:1px solid rgba(0,15,45,.75) !important;border-radius:3px !important;background:linear-gradient(180deg,#5E8EC4 0,#3C6DA6 48%,#285892 52%,#3768A3 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 0 0 1px rgba(255,255,255,.25);text-shadow:0 0 4px rgba(0,0,0,.5) !important;font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;text-transform:none !important;letter-spacing:0 !important;font-size:12px !important}
+.gold{border:1px solid rgba(0,15,45,.75) !important;border-radius:3px !important;background:linear-gradient(180deg,#5E8EC4 0,#3C6DA6 48%,#285892 52%,#3768A3 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 0 0 1px rgba(255,255,255,.25);text-shadow:0 0 4px rgba(0,0,0,.5) !important;font-family:'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif !important;text-transform:none !important;letter-spacing:0 !important;font-size:12px !important}
 .gold:hover{background:linear-gradient(180deg,#7FB0E6 0,#4F86C6 48%,#2F6AB0 52%,#4A82C2 100%) !important}
 .chip{border-color:#B9CDE5;background:linear-gradient(180deg,#FFFFFF,#EEF4FB)}
 .hero-go a{border:1px solid #8EB2DB !important;border-radius:3px !important;background:linear-gradient(180deg,#FDFEFF,#E4EEFA) !important}
@@ -496,7 +488,7 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 }
 /* === Aero windows (Windows 7 frames for every window on the site) === */
 .pv,.edlg,.docwin,.dlg,.gwin{padding:0 7px 7px !important;border:1px solid #2E4566 !important;border-radius:8px 8px 5px 5px !important;background:linear-gradient(180deg,rgba(196,218,240,.97) 0,rgba(160,190,224,.97) 34px,rgba(132,166,208,.97) 100%) !important;box-shadow:0 8px 22px rgba(0,20,60,.42),inset 0 0 0 1px rgba(255,255,255,.65) !important}
-.pv .win-t,.edlg .win-t,.docwin .win-t,.dlg .win-t,.gwin .win-t{height:30px !important;padding:0 0 0 3px !important;gap:6px;background:none !important;color:#1B2A3E !important;font:400 12.5px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;text-shadow:0 0 8px #fff,0 0 3px #fff !important;align-items:flex-start}
+.pv .win-t,.edlg .win-t,.docwin .win-t,.dlg .win-t,.gwin .win-t{height:30px !important;padding:0 0 0 3px !important;gap:6px;background:none !important;color:#1B2A3E !important;font:400 12.5px/1 'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif !important;text-shadow:0 0 8px #fff,0 0 3px #fff !important;align-items:flex-start}
 .pv .win-t span,.edlg .win-t span,.docwin .win-t span,.dlg .win-t span,.gwin .win-t span{align-self:center;line-height:1.45 !important;padding-bottom:1px}
 .pv .win-t .wb,.edlg .win-t .wb,.docwin .win-t .wb,.dlg .win-t .wb,.gwin .win-t .wb{width:27px !important;height:19px !important;margin:-1px 0 0 !important;border:1px solid #3D5577 !important;border-top:0 !important;border-radius:0 !important;background:linear-gradient(180deg,rgba(255,255,255,.75) 0,rgba(220,232,246,.55) 48%,rgba(150,178,214,.55) 52%,rgba(205,222,244,.7) 100%) !important;color:#1B2A3E !important;font:700 11px/18px 'Segoe UI',Tahoma,Verdana,sans-serif !important;text-shadow:0 0 3px #fff !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5) !important}
 .pv .win-t .wb+.wb,.edlg .win-t .wb+.wb,.docwin .win-t .wb+.wb,.dlg .win-t .wb+.wb,.gwin .win-t .wb+.wb{margin-left:-7px !important}
@@ -535,13 +527,13 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 /* sidebar details in Windows 7 style (desktop) */
 @media (min-width:900px){
  .side .lng{margin:6px 0 10px}
- .side .lng b{color:#fff !important;font:400 12.5px/1.2 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;text-shadow:0 0 5px rgba(0,0,0,.5)}
- .side .lng i{color:#CFE6FF !important;font:700 12px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important}
+ .side .lng b{color:#fff !important;font:400 12.5px/1.2 'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif !important;text-shadow:0 0 5px rgba(0,0,0,.5)}
+ .side .lng i{color:#CFE6FF !important;font:700 12px/1 'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif !important}
  .side .pb{height:14px !important;padding:0 !important;border:1px solid #1C3557 !important;border-radius:3px !important;background:linear-gradient(180deg,#DDDDDD,#F2F2F2 40%,#E4E4E4) !important;box-shadow:inset 0 1px 1px rgba(0,0,0,.2);overflow:hidden}
  .side .pb i{border-radius:2px;background:linear-gradient(180deg,#B4F0A0 0,#5FD24A 40%,#2CB42C 55%,#56CC48 100%) !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
  .side .feats li{display:flex;align-items:center;gap:8px;margin:1px 0;padding:5px 8px;border:1px solid transparent;border-radius:3px;border-bottom:1px solid transparent !important}
  .side .feats li:hover{background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.06));border-color:rgba(255,255,255,.35) !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
- .side .feats li a{color:#fff !important;text-decoration:none !important;font:400 12.5px/1.2 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif;text-shadow:0 0 5px rgba(0,0,0,.5)}
+ .side .feats li a{color:#fff !important;text-decoration:none !important;font:400 12.5px/1.2 'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif;text-shadow:0 0 5px rgba(0,0,0,.5)}
  .side .feats li img{width:20px;height:20px}
  .side .ctc b,.side .ctc dt{color:#BFE3FF !important}
 }
@@ -555,7 +547,7 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 @media (prefers-reduced-motion: reduce){.side .pb i,.side .pb i::after{animation:none !important}}
 /* Contact box as an ICQ conversation window */
 .box.icqw{border:1px solid #5E9E3A !important;border-radius:9px !important;background:linear-gradient(180deg,#F1FBE8 0,#D6EFC2 60px,#C7E8AD 100%) !important;box-shadow:0 4px 12px rgba(0,30,10,.3),inset 0 0 0 1px rgba(255,255,255,.7) !important;overflow:hidden;padding-bottom:8px}
-.icqw .bh{background:linear-gradient(180deg,#B8E68C 0,#86CC4C 45%,#5FAE2E 55%,#79C142 100%) !important;border-bottom:1px solid #4F8E2C !important;border-radius:8px 8px 0 0 !important;text-shadow:0 1px 1px #2F6A12 !important;font-family:Tahoma,'XP Cond',Verdana,sans-serif !important}
+.icqw .bh{background:linear-gradient(180deg,#B8E68C 0,#86CC4C 45%,#5FAE2E 55%,#79C142 100%) !important;border-bottom:1px solid #4F8E2C !important;border-radius:8px 8px 0 0 !important;text-shadow:0 1px 1px #2F6A12 !important;font-family:Tahoma,'XP UI',Verdana,sans-serif !important}
 .icqw .bh h2{display:flex;align-items:center;gap:8px}
 .icqw .st{display:inline-block;width:12px;height:12px;border-radius:50%;flex:none;box-shadow:0 0 0 1px #fff}
 .icqw .st.on{background:radial-gradient(circle at 35% 35%,#E9FFD2,#5FC52A 60%,#2E8A10)}
@@ -566,33 +558,33 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 .icq-tb i:first-child{border-bottom-left-radius:5px}
 .icq-tb i+i{margin-left:-1px;width:45px;border-bottom-right-radius:5px;background:linear-gradient(180deg,#E9A99A 0,#D8735B 46%,#C2401F 52%,#D96E4E 100%);color:#fff;text-shadow:0 0 3px #6B1203}
 .icq-tabs{display:flex;align-items:center;gap:10px;padding:8px 10px 0}
-.icq-tab{display:inline-flex;align-items:center;gap:6px;padding:4px 14px;border:1px solid #7DBA55;border-radius:12px;background:linear-gradient(180deg,#FFFFFF,#E3F5D3);font:700 12px/1 Tahoma,'XP Cond',Verdana,sans-serif;color:#2D5E14}
+.icq-tab{display:inline-flex;align-items:center;gap:6px;padding:4px 14px;border:1px solid #7DBA55;border-radius:12px;background:linear-gradient(180deg,#FFFFFF,#E3F5D3);font:700 12px/1 Tahoma,'XP UI',Verdana,sans-serif;color:#2D5E14}
 .icq-tab .st{width:10px;height:10px}
-.icq-st{font:400 11px/1 Tahoma,'XP Cond',Verdana,sans-serif;color:#3E6B25}
+.icq-st{font:400 11px/1 Tahoma,'XP UI',Verdana,sans-serif;color:#3E6B25}
 .icq-tools{display:flex;gap:4px;padding:8px 10px}
 .icq-ib{display:grid;place-items:center;width:34px;height:30px;padding:0;border:1px solid #7DBA55;border-radius:4px;background:linear-gradient(180deg,#FFFFFF 0,#EAF8DE 50%,#CDEBB3 51%,#E2F5D2 100%);cursor:pointer;box-shadow:inset 0 1px 0 #fff}
 .icq-ib:hover{background:linear-gradient(180deg,#FFFFFF 0,#F3FCEA 50%,#D9F2C4 51%,#ECFAE0 100%)}
 .icq-ib img{width:20px;height:20px;image-rendering:pixelated}
 .icq-main{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:10px;padding:0 10px}
 .icq-chat{display:flex;flex-direction:column;gap:8px;min-width:0}
-.icq-log{padding:10px 12px;border:1px solid #9CCB7E;background:#fff;font:400 12.5px/1.55 Tahoma,'XP Cond',Verdana,sans-serif;color:#222}
+.icq-log{padding:10px 12px;border:1px solid #9CCB7E;background:#fff;font:400 12.5px/1.55 Tahoma,'XP UI',Verdana,sans-serif;color:#222}
 .icq-m{margin:0}.icq-m+.icq-m{margin-top:8px}
 .icq-m b{display:block;color:#3A8A12}
 .icq-m .k{color:#3A8A12;font-weight:700}
 .icq-m a{color:#1A55B8}
 .icqw a,.icqw a:visited,.side .icqw a:not(.sbtn),.side .icqw a:not(.sbtn):visited{color:#1A55B8 !important}
-.icq-in{width:100%;min-height:64px;padding:8px 10px;border:1px solid #9CCB7E;background:#fff;font:400 12.5px/1.45 Tahoma,'XP Cond',Verdana,sans-serif;color:#222;resize:vertical;box-sizing:border-box}
+.icq-in{width:100%;min-height:64px;padding:8px 10px;border:1px solid #9CCB7E;background:#fff;font:400 12.5px/1.45 Tahoma,'XP UI',Verdana,sans-serif;color:#222;resize:vertical;box-sizing:border-box}
 .icq-in:focus{outline:2px solid #86CC4C;outline-offset:-1px}
 .icq-f{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .icq-emo{display:flex;flex-wrap:wrap;gap:2px}
 .icq-emo button{width:28px;height:26px;padding:0;border:1px solid transparent;border-radius:4px;background:none;font-size:16px;line-height:1;cursor:pointer}
 .icq-emo button:hover{border-color:#7DBA55;background:#F3FCEA}
-.icq-send{display:inline-flex;align-items:center;min-height:28px;padding:0 22px;border:1px solid #4F8E2C;border-radius:4px;background:linear-gradient(180deg,#FBFFF7 0,#DDF3C8 50%,#BFE59D 51%,#D6F0BC 100%);color:#1E4A0C !important;font:700 12.5px/1 Tahoma,'XP Cond',Verdana,sans-serif;text-decoration:none !important;box-shadow:inset 0 1px 0 #fff}
+.icq-send{display:inline-flex;align-items:center;min-height:28px;padding:0 22px;border:1px solid #4F8E2C;border-radius:4px;background:linear-gradient(180deg,#FBFFF7 0,#DDF3C8 50%,#BFE59D 51%,#D6F0BC 100%);color:#1E4A0C !important;font:700 12.5px/1 Tahoma,'XP UI',Verdana,sans-serif;text-decoration:none !important;box-shadow:inset 0 1px 0 #fff}
 .icq-send:hover{background:linear-gradient(180deg,#FFFFFF 0,#E8F9D8 50%,#CCEDAE 51%,#E0F5CB 100%)}
 .icq-buddy{display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:2px}
 .icq-pic{width:76px;height:76px;padding:3px;border:1px solid #7DBA55;border-radius:4px;background:#fff}
 .icq-pic img{display:block;width:100%;height:100%;object-fit:cover;border-radius:2px}
-.icq-bn{display:flex;align-items:center;gap:5px;font:700 11.5px/1 Tahoma,'XP Cond',Verdana,sans-serif;color:#2D5E14}
+.icq-bn{display:flex;align-items:center;gap:5px;font:700 11.5px/1 Tahoma,'XP UI',Verdana,sans-serif;color:#2D5E14}
 .icq-bn .st{width:10px;height:10px}
 @media (max-width:640px){.icq-main{grid-template-columns:minmax(0,1fr)}.icq-buddy{display:none}}
 .side .box.icqw{margin:12px 0 4px}
@@ -603,7 +595,7 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 .side .icq-log{font-size:11.5px}
 /* "Outside of work" as a Windows 7 cmd.exe window */
 .box.cmdbox{padding:0 7px 7px;border:1px solid #2E4566 !important;border-radius:8px 8px 5px 5px !important;background:linear-gradient(180deg,rgba(196,218,240,.97) 0,rgba(160,190,224,.97) 34px,rgba(132,166,208,.97) 100%) !important;box-shadow:0 6px 16px rgba(0,20,60,.35),inset 0 0 0 1px rgba(255,255,255,.65) !important}
-.cmdbox .bh{position:relative;min-height:30px;margin:0 -7px;padding:0 140px 0 30px !important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Crect x='.5' y='1.5' width='15' height='13' fill='%23000' stroke='%23C0C0C0'/%3E%3Crect x='.5' y='1.5' width='15' height='3' fill='%23C0C0C0'/%3E%3Ctext x='2' y='12.5' font-family='monospace' font-size='7' fill='%23C0C0C0'%3EC:%5C%3C/text%3E%3C/svg%3E") 8px 50% / 16px 16px no-repeat !important;border:0 !important;box-shadow:none !important;color:#1B2A3E !important;text-shadow:0 0 8px #fff,0 0 3px #fff !important;font:400 12.5px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important}
+.cmdbox .bh{position:relative;min-height:30px;margin:0 -7px;padding:0 140px 0 30px !important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Crect x='.5' y='1.5' width='15' height='13' fill='%23000' stroke='%23C0C0C0'/%3E%3Crect x='.5' y='1.5' width='15' height='3' fill='%23C0C0C0'/%3E%3Ctext x='2' y='12.5' font-family='monospace' font-size='7' fill='%23C0C0C0'%3EC:%5C%3C/text%3E%3C/svg%3E") 8px 50% / 16px 16px no-repeat !important;border:0 !important;box-shadow:none !important;color:#1B2A3E !important;text-shadow:0 0 8px #fff,0 0 3px #fff !important;font:400 12.5px/1 'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif !important}
 .cmdbox .bh h2{font:inherit}
 .cmd-x{position:absolute;right:6px;top:0;display:flex}
 .cmd-x button{display:grid;place-items:center;width:27px;height:19px;border:1px solid #3D5577;border-top:0;margin-left:-1px;background:linear-gradient(180deg,rgba(255,255,255,.8) 0,rgba(225,236,248,.6) 48%,rgba(150,178,214,.6) 52%,rgba(210,226,246,.75) 100%);font:700 11px/18px 'Segoe UI',Tahoma,Verdana,sans-serif;font-style:normal;color:#1B2A3E}
@@ -620,7 +612,7 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 @media (min-width:900px){
  .side{background:linear-gradient(115deg,rgba(255,255,255,.10) 0,rgba(255,255,255,0) 35%,rgba(255,255,255,0) 65%,rgba(255,255,255,.06) 85%,rgba(255,255,255,0) 100%),linear-gradient(180deg,#46709F 0,#2C4F7C 30%,#1E3A62 70%,#152C4E 100%) !important;border-left:1px solid #0D2547 !important;box-shadow:inset 1px 0 0 rgba(255,255,255,.25)}
  .side>details.sec{background:none !important;border:0 !important}
- .side>details.sec>summary.sh,.side .sh{margin:10px 0 4px !important;padding:6px 8px !important;border:1px solid transparent !important;border-radius:3px !important;background:none !important;box-shadow:none !important;color:#fff !important;font:400 13px/1.2 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;letter-spacing:0 !important;text-transform:none !important;text-shadow:0 0 6px rgba(0,20,60,.8) !important}
+ .side>details.sec>summary.sh,.side .sh{margin:10px 0 4px !important;padding:6px 8px !important;border:1px solid transparent !important;border-radius:3px !important;background:none !important;box-shadow:none !important;color:#fff !important;font:400 13px/1.2 'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif !important;letter-spacing:0 !important;text-transform:none !important;text-shadow:0 0 6px rgba(0,20,60,.8) !important}
  .side>details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08)) !important;border-color:rgba(255,255,255,.45) !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15) !important}
  .side>details.sec>summary.sh::after{color:#CFE6FF !important}
  .side>details.sec+details.sec,.side>.score+details.sec{border-top:0 !important}
@@ -629,13 +621,13 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
  .side .sb{padding:4px 8px 8px !important}
  .score{border:1px solid rgba(255,255,255,.35) !important;border-radius:6px !important;background:repeating-linear-gradient(135deg,rgba(255,255,255,.07) 0 4px,transparent 4px 8px),linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,.04)),#1B3459 !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 1px 3px rgba(0,0,0,.25) !important}
  .score b{border-radius:5px !important;border:1px solid #1E5A12 !important;background:linear-gradient(180deg,#B4F0A0 0,#5FD24A 45%,#2CB42C 55%,#56CC48 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.6) !important;text-shadow:0 1px 2px #1E5A12 !important}
- .score span,.score p{color:#fff;font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif}
- .side .kv,.side .t2{color:#E8F1FC !important;font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif}
+ .score span,.score p{color:#fff;font-family:'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif}
+ .side .kv,.side .t2{color:#E8F1FC !important;font-family:'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif}
  .side .kv b{color:#BFE3FF !important;font-weight:400 !important}
  .side a:not(.sbtn){color:#BFE3FF !important}
- .side .sbtn{border:1px solid rgba(0,15,45,.75) !important;border-radius:3px !important;background:linear-gradient(180deg,#5E8EC4 0,#3C6DA6 48%,#285892 52%,#3768A3 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 0 0 1px rgba(255,255,255,.2) !important;color:#fff !important;text-shadow:0 0 4px rgba(0,0,0,.5) !important;font:400 12px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;letter-spacing:0 !important;text-transform:none !important}
+ .side .sbtn{border:1px solid rgba(0,15,45,.75) !important;border-radius:3px !important;background:linear-gradient(180deg,#5E8EC4 0,#3C6DA6 48%,#285892 52%,#3768A3 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 0 0 1px rgba(255,255,255,.2) !important;color:#fff !important;text-shadow:0 0 4px rgba(0,0,0,.5) !important;font:400 12px/1 'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif !important;letter-spacing:0 !important;text-transform:none !important}
  .side .sbtn:hover{background:linear-gradient(180deg,#7FB0E6 0,#4F86C6 48%,#2F6AB0 52%,#4A82C2 100%) !important}
- .side .chip{border:1px solid #707070 !important;border-radius:3px !important;background:linear-gradient(180deg,#F2F2F2 0,#EBEBEB 49%,#DDDDDD 50%,#CFCFCF 100%) !important;color:#1E1E1E !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.7) !important;font-family:'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important}
+ .side .chip{border:1px solid #707070 !important;border-radius:3px !important;background:linear-gradient(180deg,#F2F2F2 0,#EBEBEB 49%,#DDDDDD 50%,#CFCFCF 100%) !important;color:#1E1E1E !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.7) !important;font-family:'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif !important}
  .side .chip:hover{border-color:#3C7FB1 !important;background:linear-gradient(180deg,#EAF6FD 0,#D9F0FC 49%,#BEE6FD 50%,#A7D9F5 100%) !important}
 }
 /* sidebar contacts: more contrast */
@@ -664,10 +656,10 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 /* tools + languages: Windows 7 cmd.exe windows (mobile only) */
 @media (max-width:899px){
 .side>details.sec.cmdm{margin:14px -2px 4px !important;padding:0 7px 7px !important;border:1px solid #2E4566 !important;border-radius:8px 8px 5px 5px !important;background:linear-gradient(180deg,rgba(196,218,240,.97) 0,rgba(160,190,224,.97) 34px,rgba(132,166,208,.97) 100%) !important;box-shadow:0 6px 16px rgba(0,20,60,.4),inset 0 0 0 1px rgba(255,255,255,.65) !important;color:#C0C0C0 !important;overflow:hidden}
-.side>details.sec.cmdm>summary.sh{position:relative;display:block !important;margin:0 !important;padding:8px 52px 8px 22px !important;min-height:0;border:0 !important;border-radius:0 !important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Crect x='.5' y='1.5' width='15' height='13' fill='%23000' stroke='%23C0C0C0'/%3E%3Crect x='.5' y='1.5' width='15' height='3' fill='%23C0C0C0'/%3E%3Ctext x='2' y='12.5' font-family='monospace' font-size='7' fill='%23C0C0C0'%3EC:%5C%3C/text%3E%3C/svg%3E") 0 50% / 16px 16px no-repeat !important;color:#1B2A3E !important;font:400 12px/1.2 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important;letter-spacing:0 !important;text-transform:none !important;text-shadow:0 0 8px #fff,0 0 3px #fff !important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:none !important}
+.side>details.sec.cmdm>summary.sh{position:relative;display:block !important;margin:0 !important;padding:8px 52px 8px 22px !important;min-height:0;border:0 !important;border-radius:0 !important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Crect x='.5' y='1.5' width='15' height='13' fill='%23000' stroke='%23C0C0C0'/%3E%3Crect x='.5' y='1.5' width='15' height='3' fill='%23C0C0C0'/%3E%3Ctext x='2' y='12.5' font-family='monospace' font-size='7' fill='%23C0C0C0'%3EC:%5C%3C/text%3E%3C/svg%3E") 0 50% / 16px 16px no-repeat !important;color:#1B2A3E !important;font:400 12px/1.2 'Segoe UI',Tahoma,'XP UI',Verdana,sans-serif !important;letter-spacing:0 !important;text-transform:none !important;text-shadow:0 0 8px #fff,0 0 3px #fff !important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:none !important}
 .side>details.sec.cmdm>summary.sh::before{content:"cmd.exe — " !important;display:inline !important;color:#1B2A3E}
 .side>details.sec.cmdm>summary.sh::after{content:"×" !important;position:absolute !important;right:0;top:0;width:44px !important;height:19px !important;margin:0 !important;border:1px solid #3D5577;border-top:0;border-radius:0 0 5px 5px;background:linear-gradient(180deg,#E9A99A 0,#D8735B 46%,#C2401F 52%,#D96E4E 100%) !important;color:#fff;font:700 12px/18px 'Segoe UI',Tahoma,Verdana,sans-serif;text-align:center;text-shadow:0 0 3px #6B1203;transform:none !important}
-.side>details.sec.cmdm:not([open])>summary.sh::after{content:"□" !important;background:linear-gradient(180deg,rgba(255,255,255,.75) 0,rgba(220,232,246,.55) 48%,rgba(150,178,214,.55) 52%,rgba(205,222,244,.7) 100%) !important;color:#1B2A3E;text-shadow:none}
+.side>details.sec.cmdm:not([open])>summary.sh::after{content:"_" !important;background:linear-gradient(180deg,rgba(255,255,255,.75) 0,rgba(220,232,246,.55) 48%,rgba(150,178,214,.55) 52%,rgba(205,222,244,.7) 100%) !important;color:#1B2A3E;text-shadow:none}
 .side>details.sec.cmdm>summary.sh:hover{background-color:transparent !important;filter:none}
 .side>details.sec.cmdm .sb{position:relative;margin:0;padding:6px 10px 10px 8px !important;border:1px solid #7F95B4;background:#000 !important}
 .side>details.sec.cmdm .sb::before{content:"Microsoft Windows [Version 6.1.7601]\A C:\\Users\\Aleksandr> " attr(data-cmd) !important;display:block !important;white-space:pre-wrap;color:#C0C0C0;font:400 11.5px/1.55 'Lucida Console','XP Mono','Courier New',monospace;margin:2px 0 6px}
@@ -813,7 +805,7 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
 </style>
-<script>/* phones: same web fonts everywhere, no system fonts */(function(){try{if(!matchMedia('(hover:none) and (pointer:coarse)').matches)return;var M={"'Segoe UI'":"'XP Cond'","Tahoma":"'XP Cond'","Verdana":"'XP Sans'","Geneva":"'XP Sans'","'DejaVu Sans'":"'XP Sans'","'Trebuchet MS'":"'XP Sans'","Arial":"Arimo","Helvetica":"Arimo","'Arial Black'":"'Archivo Black'","Impact":"'Archivo Black'","Georgia":"Tinos","'Times New Roman'":"Tinos","Times":"Tinos","'Tinos'":"Tinos","Consolas":"'XP Mono'","'Lucida Console'":"'XP Mono'","'Courier New'":"'XP Mono'"};var re=/((?:(?:'[^',;]*'|[A-Za-z][A-Za-z-]*)\s*,\s*)+(?:sans-serif|serif|monospace))/g;var fix=function(m){var o=[];m.split(',').forEach(function(x){x=x.trim();x=M[x]||x;if(o.indexOf(x)<0)o.push(x)});return o.join(',')};document.documentElement.classList.add('mfonts');var fx=function(s){if(s.__mf)return;var t=s.textContent,n=t.replace(re,fix);s.__mf=1;if(n!==t)s.textContent=n};var all=function(){var st=document.querySelectorAll('style');for(var i=0;i<st.length;i++)fx(st[i])};all();new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeName==='STYLE')fx(n);else if(n.querySelectorAll)n.querySelectorAll('style').forEach(fx)});if(m.type==='characterData'||m.type==='childList'){var p=m.target.nodeName==='STYLE'?m.target:m.target.parentNode;if(p&&p.nodeName==='STYLE'){p.__mf=0;fx(p)}}})}).observe(document.documentElement,{childList:true,subtree:true,characterData:true});var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,700;1,400;1,700&display=swap';document.head.appendChild(l)}catch(e){}})();</script>
+<script>/* phones: same web fonts everywhere, no system fonts */(function(){try{if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)&&!matchMedia('(hover:none) and (pointer:coarse)').matches)return;var M={"'Segoe UI'":"'XP UI'","Tahoma":"'XP UI'","Verdana":"'XP Sans'","Geneva":"'XP Sans'","'DejaVu Sans'":"'XP Sans'","'Trebuchet MS'":"'XP Treb'","Arial":"Arimo","Helvetica":"Arimo","'Arial Black'":"'Archivo Black'","Impact":"'Archivo Black'","Georgia":"Tinos","'Times New Roman'":"Tinos","Times":"Tinos","'Tinos'":"Tinos","Consolas":"'XP Mono'","'Lucida Console'":"'XP Mono'","'Courier New'":"'XP Mono'"};var re=/((?:(?:'[^',;]*'|[A-Za-z][A-Za-z-]*)\s*,\s*)+(?:sans-serif|serif|monospace))/g;var fix=function(m){var o=[];m.split(',').forEach(function(x){x=x.trim();x=M[x]||x;if(o.indexOf(x)<0)o.push(x)});return o.join(',')};document.documentElement.classList.add('mfonts');var fx=function(s){if(s.__mf)return;var t=s.textContent,n=t.replace(re,fix);s.__mf=1;if(n!==t)s.textContent=n};var all=function(){var st=document.querySelectorAll('style');for(var i=0;i<st.length;i++)fx(st[i])};all();new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeName==='STYLE')fx(n);else if(n.querySelectorAll)n.querySelectorAll('style').forEach(fx)});if(m.type==='characterData'||m.type==='childList'){var p=m.target.nodeName==='STYLE'?m.target:m.target.parentNode;if(p&&p.nodeName==='STYLE'){p.__mf=0;fx(p)}}})}).observe(document.documentElement,{childList:true,subtree:true,characterData:true});}catch(e){}})();</script>
 </helmet>
 <div class="{{ siteCls }}" id="top" onClick="{{ rootClick }}">
 <sc-if value="{{ boot }}" hint-placeholder-val="{{ false }}"><div class="boot" role="status" aria-live="polite"><div class="boot-box"><div class="boot-logo">Aleksandr <b>Mežennõi</b></div><div class="boot-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="boot-t">{{ x.loading }}…</div><button type="button" class="btn" onClick="{{ endBoot }}">{{ x.skip }}</button></div></div></sc-if>
@@ -841,7 +833,7 @@ input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text;us
 <section class="hero ab-hero ab1" id="aboutme" aria-labelledby="ab-h">
 <sc-if value="{{ abwOff }}" hint-placeholder-val="{{ false }}"><button type="button" class="w-re" onClick="{{ abwOpen }}"><img src="../assets/retro/icon-user.png" alt="" width="16" height="16">{{ S.about }} — Aleksandr</button></sc-if>
 <div class="{{ abwCls }}">
-<div class="win-t"><span>{{ S.about }} — Aleksandr</span><button type="button" class="wb" aria-label="Minimize" title="Minimize" onClick="{{ abwMin }}">_</button><button type="button" class="wb" aria-label="Maximize" title="Maximize" onClick="{{ abwMax }}">□</button><button type="button" class="wb x" aria-label="Close" title="Close" onClick="{{ abwMin }}">×</button></div>
+<div class="win-t"><span>{{ S.about }} — Aleksandr</span><button type="button" class="wb" aria-label="Minimize" title="Minimize" onClick="{{ abwMin }}">_</button><button type="button" class="wb x" aria-label="Close" title="Close" onClick="{{ abwMin }}">×</button></div>
 <div class="abw-nav"><a class="abw-back" href="../" title="{{ t.back }}" aria-label="{{ t.back }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 3.5 5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><span class="abw-addr"><img src="../assets/retro/icon-user.png" alt="" width="16" height="16"><a href="../">{{ S.portfolio }}</a><i aria-hidden="true">▸</i><b>{{ S.about }}</b></span></div>
 <div class="abw-main">
 <div class="abw-b">
@@ -866,13 +858,13 @@ input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text;us
 
 <sc-if value="{{ cmdOff }}" hint-placeholder-val="{{ false }}"><button type="button" class="w-re w-cmd" onClick="{{ cmdOpen }}"><span class="w-ci" aria-hidden="true">C:\</span>cmd.exe — {{ t.offTitle }}</button></sc-if>
 <div class="{{ cmdCls }}">
-<div class="bh" id="outside"><h2>cmd.exe — {{ t.offTitle }}</h2><span class="cmd-x"><button type="button" aria-label="Minimize" title="Minimize" onClick="{{ cmdMin }}">_</button><button type="button" aria-label="Maximize" title="Maximize" onClick="{{ cmdMax }}">□</button><button type="button" aria-label="Close" title="Close" onClick="{{ cmdMin }}">×</button></span></div>
+<div class="bh" id="outside"><h2>cmd.exe — {{ t.offTitle }}</h2><span class="cmd-x"><button type="button" aria-label="Minimize" title="Minimize" onClick="{{ cmdMin }}">_</button><button type="button" aria-label="Close" title="Close" onClick="{{ cmdMin }}">×</button></span></div>
 <div class="bb" data-cmd="type life.txt"><p style="margin:0;line-height:2;font-size:13px"><sc-for list="{{ t.p4 }}" as="q" hint-placeholder-count="1"><sc-if value="{{ q.t }}" hint-placeholder-val="{{ true }}"><span>{{ q.t }}</span></sc-if><sc-if value="{{ q.c }}" hint-placeholder-val="{{ false }}"><span class="chip" style="font-style:italic">{{ q.c }}</span></sc-if></sc-for></p></div>
 </div>
 
 <sc-if value="{{ icqClosed }}" hint-placeholder-val="{{ false }}"><button type="button" class="icq-re icq-main-only" onClick="{{ icqOpen }}"><i class="{{ onCls }}" aria-hidden="true"></i>itq — SanyaB0$$</button></sc-if>
 <div class="{{ icqCls }} icq-main-only">
-<div class="bh" id="contact"><h2><i class="{{ onCls }}" aria-hidden="true"></i>itq — SanyaB0$$</h2><span class="icq-tb"><button type="button" onClick="{{ icqMin }}" aria-label="Minimize" title="Minimize">_</button><button type="button" onClick="{{ icqMax }}" aria-label="Maximize" title="Maximize">□</button><button type="button" class="x" onClick="{{ icqMin }}" aria-label="Close" title="Close">×</button></span></div>
+<div class="bh" id="contact"><h2><i class="{{ onCls }}" aria-hidden="true"></i>itq — SanyaB0$$</h2><span class="icq-tb"><button type="button" onClick="{{ icqMin }}" aria-label="Minimize" title="Minimize">_</button><button type="button" class="x" onClick="{{ icqMin }}" aria-label="Close" title="Close">×</button></span></div>
 <div class="icq-tabs"><span class="icq-tab on"><i class="{{ onCls }}" aria-hidden="true"></i>SanyaB0$$</span><span class="icq-st">{{ onText }}</span></div>
 <div class="icq-tools">
 <a class="icq-ib" href="{{ telHref }}" target="_blank" rel="noopener" title="{{ c.phone }}"><img src="../assets/retro/icon-chat.png" alt="" width="20" height="20"></a>
@@ -916,13 +908,13 @@ input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text;us
 </details>
 <sc-if value="{{ sx_pdfs.off }}" hint-placeholder-val="{{ false }}"><button type="button" class="w-re w-cmd cmdlinks-re" onClick="{{ sx_pdfs.open }}"><span class="w-ci" aria-hidden="true">C:\</span>cmd.exe — {{ S.pages }}</button></sc-if>
 <div class="{{ sx_pdfs.lcls }}">
-<div class="bh"><h2>cmd.exe — {{ S.pages }}</h2><span class="cmd-x"><button type="button" aria-label="Minimize" title="Minimize" onClick="{{ sx_pdfs.min }}">_</button><button type="button" aria-label="Maximize" title="Maximize" onClick="{{ sx_pdfs.max }}">□</button><button type="button" aria-label="Close" title="Close" onClick="{{ sx_pdfs.min }}">×</button></span></div>
+<div class="bh"><h2>cmd.exe — {{ S.pages }}</h2><span class="cmd-x"><button type="button" aria-label="Minimize" title="Minimize" onClick="{{ sx_pdfs.min }}">_</button><button type="button" aria-label="Close" title="Close" onClick="{{ sx_pdfs.min }}">×</button></span></div>
 <div class="bb" data-cmd="dir /links"><p class="lnk"><span>&lt;DIR&gt;</span><a href="../">{{ S.portfolio }}</a></p><p class="lnk"><span>&lt;DIR&gt;</span><a href="../cv/">{{ S.cv }}</a></p></div>
 </div>
 
 <sc-if value="{{ icqClosed }}" hint-placeholder-val="{{ false }}"><button type="button" class="icq-re icq-dup" onClick="{{ icqOpen }}"><i class="{{ onCls }}" aria-hidden="true"></i>itq — SanyaB0$$</button></sc-if>
 <div class="{{ icqCls }} icq-dup">
-<div class="bh"><h2><i class="{{ onCls }}" aria-hidden="true"></i>itq — SanyaB0$$</h2><span class="icq-tb"><button type="button" onClick="{{ icqMin }}" aria-label="Minimize" title="Minimize">_</button><button type="button" onClick="{{ icqMax }}" aria-label="Maximize" title="Maximize">□</button><button type="button" class="x" onClick="{{ icqMin }}" aria-label="Close" title="Close">×</button></span></div>
+<div class="bh"><h2><i class="{{ onCls }}" aria-hidden="true"></i>itq — SanyaB0$$</h2><span class="icq-tb"><button type="button" onClick="{{ icqMin }}" aria-label="Minimize" title="Minimize">_</button><button type="button" class="x" onClick="{{ icqMin }}" aria-label="Close" title="Close">×</button></span></div>
 <div class="icq-tabs"><span class="icq-tab on"><i class="{{ onCls }}" aria-hidden="true"></i>SanyaB0$$</span><span class="icq-st">{{ onText }}</span></div>
 <div class="icq-tools">
 <a class="icq-ib" href="{{ telHref }}" target="_blank" rel="noopener" title="{{ c.phone }}"><img src="../assets/retro/icon-chat.png" alt="" width="20" height="20"></a>
@@ -1109,14 +1101,14 @@ class Component extends DCLogic {
       sound: this.state.sound, soundPressed: this.state.sound ? 'true' : 'false', soundMark: this.state.sound ? '✓' : '', soundState: (this.state.sound ? SNDW[lang] || SNDW.en : SNDO[lang] || SNDO.en), toggleSound: this.toggleSound, rootClick: this.rootClick,
       boot: this.state.boot, endBoot: this.endBoot, ic: ICONS,
       sendHref: 'mailto:?subject=' + encodeURIComponent('Aleksandr Mežennõi — portfolio') + '&body=' + encodeURIComponent('https://sanya-boss.github.io/portfolio/'),
-      icqCls: 'box icqw' + (this.state.icq === 'min' ? ' icq-min' : '') + (this.state.icq === 'max' ? ' icq-max' : '') + (this.state.icq === 'closed' ? ' icq-off' : ''), icqClosed: this.state.icq === 'closed',
-      icqMin: () => this.setState(st => ({ icq: st.icq === 'min' ? '' : 'min' })), icqMax: () => this.setState(st => ({ icq: st.icq === 'max' ? '' : 'max' })), icqClose: () => this.setState({ icq: 'closed' }), icqOpen: () => this.setState({ icq: '' }),
-      abwCls: 'hero-r docwin abw abw1' + ({ min: ' wmin', max: ' wmax', closed: ' woff' }[this.state.abw] || ''), abwOff: this.state.abw === 'closed',
-      abwMin: () => this.setState(st => ({ abw: st.abw === 'min' ? '' : 'min' })), abwMax: () => this.setState(st => ({ abw: st.abw === 'max' ? '' : 'max' })), abwClose: () => this.setState({ abw: 'closed' }), abwOpen: () => this.setState({ abw: '' }),
-      cmdCls: 'box cmdbox' + ({ min: ' wmin', max: ' wmax', closed: ' woff' }[this.state.cmdw] || ''), cmdOff: this.state.cmdw === 'closed',
-      cmdMin: () => this.setState(st => ({ cmdw: st.cmdw === 'min' ? '' : 'min' })), cmdMax: () => this.setState(st => ({ cmdw: st.cmdw === 'max' ? '' : 'max' })), cmdClose: () => this.setState({ cmdw: 'closed' }), cmdOpen: () => this.setState({ cmdw: '' }),
-      sx_pdfs: { lcls: 'box cmdbox cmdlinks' + ({ min: ' wmin', max: ' wmax', closed: ' woff' }[this.state.sx_pdfs] || ''), cls: 'sec sec-pages cmdm sx' + ({ min: ' sxmin', max: ' wmax', closed: ' woff' }[this.state.sx_pdfs] || ''), off: this.state.sx_pdfs === 'closed', min: () => this.setState(st => ({ sx_pdfs: st.sx_pdfs === 'min' ? '' : 'min' })), max: () => this.setState(st => ({ sx_pdfs: st.sx_pdfs === 'max' ? '' : 'max' })), close: () => this.setState({ sx_pdfs: 'closed' }), open: () => this.setState({ sx_pdfs: '' }) },
-      siteCls: 'site' + ((this.state.icq === 'max' || this.state.abw === 'max' || this.state.cmdw === 'max' || this.state.sx_pdfs === 'max') ? ' icqmax' : ''), mnav: this.state.mnav, mnavExp: this.state.mnav ? 'true' : 'false', leftCls: this.state.mnav ? 'left open' : 'left',
+      icqCls: 'box icqw' + (this.state.icq === 'min' ? ' icq-min' : '') + (this.state.icq === 'closed' ? ' icq-off' : ''), icqClosed: this.state.icq === 'closed',
+      icqMin: () => this.setState(st => ({ icq: st.icq === 'min' ? '' : 'min' })), icqClose: () => this.setState({ icq: 'closed' }), icqOpen: () => this.setState({ icq: '' }),
+      abwCls: 'hero-r docwin abw abw1' + ({ min: ' wmin', closed: ' woff' }[this.state.abw] || ''), abwOff: this.state.abw === 'closed',
+      abwMin: () => this.setState(st => ({ abw: st.abw === 'min' ? '' : 'min' })), abwClose: () => this.setState({ abw: 'closed' }), abwOpen: () => this.setState({ abw: '' }),
+      cmdCls: 'box cmdbox' + ({ min: ' wmin', closed: ' woff' }[this.state.cmdw] || ''), cmdOff: this.state.cmdw === 'closed',
+      cmdMin: () => this.setState(st => ({ cmdw: st.cmdw === 'min' ? '' : 'min' })), cmdClose: () => this.setState({ cmdw: 'closed' }), cmdOpen: () => this.setState({ cmdw: '' }),
+      sx_pdfs: { lcls: 'box cmdbox cmdlinks' + ({ min: ' wmin', closed: ' woff' }[this.state.sx_pdfs] || ''), cls: 'sec sec-pages cmdm sx' + ({ min: ' sxmin', closed: ' woff' }[this.state.sx_pdfs] || ''), off: this.state.sx_pdfs === 'closed', min: () => this.setState(st => ({ sx_pdfs: st.sx_pdfs === 'min' ? '' : 'min' })), close: () => this.setState({ sx_pdfs: 'closed' }), open: () => this.setState({ sx_pdfs: '' }) },
+      siteCls: 'site', mnav: this.state.mnav, mnavExp: this.state.mnav ? 'true' : 'false', leftCls: this.state.mnav ? 'left open' : 'left',
       toggleNav: this.toggleNav, closeNav: this.closeNav, navClick: this.navClick, navKey: this.navKey,
       mnavLabel: (MNL[lang] || MNL.en)[this.state.mnav ? 1 : 0], mnavClose: (MNL[lang] || MNL.en)[2],
       mnavClosed: !this.state.mnav, toggleCrt: this.toggleCrt, crtPressed: this.state.crt ? 'true' : 'false', crtMark: this.state.crt ? '✓' : '', crtLabel: CRTL[lang] || CRTL.en,
