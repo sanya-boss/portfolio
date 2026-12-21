@@ -536,7 +536,7 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 .icq-m b{display:block;color:#3A8A12}
 .icq-m .k{color:#3A8A12;font-weight:700}
 .icq-m a{color:#1A55B8}
-.icqw a,.icqw a:visited,.side .icqw a:not(.sbtn),.side .icqw a:not(.sbtn):visited{color:#1A55B8 !important}
+.icqw a,.icqw a:visited,.side .icqw a:not(.sbtn),.side .icqw a:not(.sbtn):visited{color:#1A55B8 !important}.side .icqw .icq-m a{color:#1A55B8 !important}
 .icq-in{width:100%;min-height:64px;padding:8px 10px;border:1px solid #9CCB7E;background:#fff;font:400 12.5px/1.45 Tahoma,'XP Cond',Verdana,sans-serif;color:#222;resize:vertical;box-sizing:border-box}
 .icq-in:focus{outline:2px solid #86CC4C;outline-offset:-1px}
 .icq-f{display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -550,7 +550,7 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 .icq-pic img{display:block;width:100%;height:100%;object-fit:cover;border-radius:2px}
 .icq-bn{display:flex;align-items:center;gap:5px;font:700 11.5px/1 Tahoma,'XP Cond',Verdana,sans-serif;color:#2D5E14}
 .icq-bn .st{width:10px;height:10px}
-@media (max-width:640px){.icq-main{grid-template-columns:minmax(0,1fr)}.icq-buddy{display:none}.icq-tb{display:none}}
+@media (max-width:640px){.icq-main{grid-template-columns:minmax(0,1fr)}.icq-buddy{display:none}}
 .side .box.icqw{margin:12px 0 4px}
 .side .icq-main{grid-template-columns:minmax(0,1fr)}
 .side .icq-buddy{display:none}
@@ -647,6 +647,97 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 .side>details.sec.cmd .sb::after,.side>details.sec.cmdm .sb::after{animation:cmdblink 1.06s steps(1) infinite}
 @media (prefers-reduced-motion:reduce){.side>details.sec.cmd .sb::after,.side>details.sec.cmdm .sb::after{animation:none}}
 .copy .upd{white-space:nowrap;display:inline-block}
+.icq-tb{position:absolute;right:6px;top:0;display:flex;z-index:2}
+.icq-tb button{box-sizing:border-box;display:grid;place-items:center;width:27px;height:20px;margin:0;padding:0;border:1px solid #3D5577;border-top:0;border-radius:0;background:linear-gradient(180deg,rgba(255,255,255,.8) 0,rgba(225,236,248,.6) 48%,rgba(150,178,214,.6) 52%,rgba(210,226,246,.75) 100%);font:700 11px/1 'Segoe UI',Tahoma,Verdana,sans-serif;color:#22324A;text-shadow:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.7);cursor:pointer}
+.icq-tb button+button{margin-left:-1px}
+.icq-tb button:first-child{border-bottom-left-radius:5px}
+.icq-tb button:hover{background:linear-gradient(180deg,rgba(255,255,255,.92) 0,rgba(235,244,252,.75) 48%,rgba(170,198,232,.7) 52%,rgba(222,236,252,.85) 100%)}
+.icq-tb button.x{width:46px;border-color:#3D5577;border-top:0;border-bottom-right-radius:5px;background:linear-gradient(180deg,#E9A99A 0,#D8735B 46%,#C2401F 52%,#D96E4E 100%);color:#fff;font-size:12px;box-shadow:inset 0 1px 0 rgba(255,220,210,.55)}
+.icq-tb button.x:hover{background:linear-gradient(180deg,#F0B3A3 0,#E07E66 45%,#CC4A27 50%,#DC6C4A 100%)}
+.icqw .bh{padding-right:112px !important}
+.icqw.icq-min{padding-bottom:0 !important}
+.icqw.icq-min>:not(.bh){display:none !important}
+.icqw.icq-max{position:fixed !important;inset:4vh 4vw !important;z-index:200 !important;margin:0 !important;overflow:auto !important;display:flex;flex-direction:column}
+.icqw.icq-max .icq-main{flex:1}
+.icqw.icq-off{display:none !important}
+.icq-re{display:inline-flex;align-items:center;gap:8px;margin:10px 0 26px;padding:6px 14px;border:1px solid #4F8E2C;border-radius:6px;background:linear-gradient(180deg,#B8E68C 0,#86CC4C 45%,#5FAE2E 55%,#79C142 100%);color:#fff;font:700 13px/1 Tahoma,Verdana,sans-serif;text-shadow:0 1px 1px #2F6A12;cursor:pointer;box-shadow:0 2px 6px rgba(0,30,10,.25)}
+.site .cmd-x i,.site .icq-tb button,.site .icq-tb i,.site .wb,.site .win-t .wb,.site .app7 .wb,.site summary.sh::after{text-shadow:none !important;filter:none !important}
+.site .cmd-x i{box-sizing:border-box;height:20px;width:27px;font:700 11px/1 'Segoe UI',Tahoma,Verdana,sans-serif;font-style:normal;color:#22324A;background:linear-gradient(180deg,#EEF3F9 0,#DDE6F1 45%,#C8D5E6 50%,#D6E1EE 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
+.site .cmd-x i:last-child{width:46px;border-color:#5A1B0C;color:#fff;font-size:12px;background:linear-gradient(180deg,#E8A493 0,#D6705A 45%,#C1401F 50%,#D2603F 100%);box-shadow:inset 0 1px 0 rgba(255,220,210,.55)}
+@media (max-width:640px){.site .cmd-x i{width:22px}.site .cmd-x i:last-child{width:34px}}
+.icqmax .main,.icqmax .side,.icqmax aside,.icqmax .body,.icqmax .frame{container-type:normal !important;backdrop-filter:none !important;-webkit-backdrop-filter:none !important;filter:none !important;transform:none !important;contain:none !important}
+.feats li:has(>a){position:relative;cursor:pointer}
+.feats li>a::after{content:"";position:absolute;inset:-1px;border-radius:3px}
+
+/* unified 3-button caption groups */
+.site .cmd-x,.site .icq-tb{display:flex}
+.site .cmd-x button,.site .icq-tb button{box-sizing:border-box !important;width:27px !important;height:20px !important;margin:0 0 0 -1px !important;padding:0 !important;display:grid !important;place-items:center !important;border:1px solid #3D5577 !important;border-top:0 !important;border-radius:0 !important;font:700 11px/1 'Segoe UI',Tahoma,Verdana,sans-serif !important;cursor:pointer;text-shadow:none !important}
+.site .cmd-x button:first-child,.site .icq-tb button:first-child{margin-left:0 !important;border-bottom-left-radius:5px !important}
+.site .cmd-x button:last-child,.site .icq-tb button:last-child{width:46px !important;border-bottom-right-radius:5px !important;font-size:12px !important}
+.site .cmd-x button:not(:last-child){color:#22324A !important;background:linear-gradient(180deg,#EEF3F9 0,#DDE6F1 45%,#C8D5E6 50%,#D6E1EE 100%) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.7) !important}
+.site .cmd-x button:not(:last-child):hover{background:linear-gradient(180deg,#F3F8FD 0,#E3EEFA 45%,#CFE0F4 50%,#DDEAF8 100%) !important}
+.site .cmd-x button:last-child{color:#fff !important;background:linear-gradient(180deg,#E9A99A 0,#D8735B 46%,#C2401F 52%,#D96E4E 100%) !important;box-shadow:inset 0 1px 0 rgba(255,220,210,.55) !important}
+.site .cmd-x button:last-child:hover,.site .icq-tb button:last-child:hover{background:linear-gradient(180deg,#F0B3A3 0,#E07E66 45%,#CC4A27 50%,#DC6C4A 100%) !important}
+.sxb{display:none !important}
+.sxmin>.sb{display:none !important}
+.wmax{position:fixed !important;z-index:200 !important;margin:0 !important;overflow:auto !important;max-width:none !important;width:auto !important;min-height:0 !important;height:auto !important;display:flex !important;flex-direction:column !important}
+.site .wmax{top:4vh !important;bottom:4vh !important;left:4vw !important;right:4vw !important;max-height:92vh !important;transform:none !important}
+.wmax>.sb{flex:1 1 auto}
+.woff{display:none !important}
+.w-re{display:inline-flex;align-items:center;gap:8px;margin:10px 0 26px;padding:6px 14px;border:1px solid #3B5172;border-radius:6px;background:linear-gradient(180deg,#EEF3F9 0,#DDE6F1 45%,#C8D5E6 50%,#D6E1EE 100%);color:#1B2A3E;font:400 13px/1 'Segoe UI',Tahoma,Verdana,sans-serif;cursor:pointer;box-shadow:0 2px 6px rgba(0,20,60,.25)}
+.w-cmd{background:#0C0C0C;color:#C0C0C0;border-color:#3B5172}
+.w-cmd:hover{background:#1E1E1E}
+.w-ci{font:700 9px/1 Consolas,'Courier New',monospace;padding:2px;border:1px solid #C0C0C0}
+.icq-dup{display:none}
+@media (max-width:899px){
+.side>details.sx{position:relative}
+.side>details.sx>.sxb{display:flex !important;position:absolute;right:6px;top:0;z-index:3}
+.side>details.sx>summary.sh::after{display:none !important}
+.side>details.sx>summary.sh{padding-right:118px !important}
+.side>details.sx.wmax{background:#0C0C0C}
+.icq-main-only{display:none !important}
+.icq-dup{display:block}
+}
+@media (max-width:899px){.side{display:flex !important;flex-direction:column}.side>.icqw,.side>.icq-re{order:9}}
+.site .side>details.sx.woff,.site details.woff{display:none !important}
+.site .side>details.sx.wmax{background:#C9DAEE !important;backdrop-filter:none !important}
+.site .side>details.sx.wmax>.sb{flex:1 1 auto !important;max-height:none !important;min-height:calc(92vh - 52px) !important;box-sizing:border-box !important}
+.site .win-t button.wb{cursor:pointer}
+.wmin>:not(.win-t):not(.bh){display:none !important}
+.wmin{min-height:0 !important;height:auto !important;padding-bottom:0 !important}
+.docwin.wmax{background-color:#C9DAEE !important}
+.docwin.wmax>.doc-desk{flex:1 1 auto;overflow:auto}
+.box.cmdbox{padding:0 7px 7px;border:1px solid #2E4566 !important;border-radius:8px 8px 5px 5px !important;background:linear-gradient(180deg,rgba(196,218,240,.97) 0,rgba(160,190,224,.97) 34px,rgba(132,166,208,.97) 100%) !important;box-shadow:0 6px 16px rgba(0,20,60,.35),inset 0 0 0 1px rgba(255,255,255,.65) !important}
+.cmdbox .bh{position:relative;min-height:30px;margin:0 -7px;padding:0 140px 0 30px !important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Crect x='.5' y='1.5' width='15' height='13' fill='%23000' stroke='%23C0C0C0'/%3E%3Crect x='.5' y='1.5' width='15' height='3' fill='%23C0C0C0'/%3E%3Ctext x='2' y='12.5' font-family='monospace' font-size='7' fill='%23C0C0C0'%3EC:%5C%3C/text%3E%3C/svg%3E") 8px 50% / 16px 16px no-repeat !important;border:0 !important;box-shadow:none !important;color:#1B2A3E !important;text-shadow:0 0 8px #fff,0 0 3px #fff !important;font:400 12.5px/1 'Segoe UI',Tahoma,'XP Cond',Verdana,sans-serif !important}
+.cmdbox .bh h2{font:inherit}
+.cmdbox .bb{padding:8px 12px 12px !important;border:1px solid #7F95B4;background:#000 !important;color:#C0C0C0;font:400 12.5px/1.8 'Lucida Console','XP Mono','Courier New',monospace}
+.cmdbox .bb::before{content:"Microsoft Windows [Version 6.1.7601]\A C:\\Users\\Aleksandr> " attr(data-cmd);display:block;white-space:pre-wrap;margin-bottom:6px;color:#C0C0C0;font:400 12px/1.55 'Lucida Console','XP Mono','Courier New',monospace}
+.cmdbox .bb::after{content:"C:\\Users\\Aleksandr>_";display:block;margin-top:6px;color:#C0C0C0;font:400 12px/1.55 'Lucida Console','XP Mono','Courier New',monospace;animation:termblink 1.06s steps(1) infinite}
+.cmdbox .bb p{font:400 12.5px/1.8 'Lucida Console','XP Mono','Courier New',monospace !important;color:#C0C0C0}
+.cmd-x{position:absolute;right:6px;top:0;display:flex}
+@keyframes termblink{50%{opacity:0}}
+.cmdbox .bh{padding-right:110px !important}
+
+.cmdlinks,.cmdlinks-re{display:none !important}
+.cmdlinks .lnk{display:flex;gap:28px;margin:0 0 2px !important}
+.cmdlinks .lnk span{min-width:48px;color:#C0C0C0}
+.cmdlinks .lnk a{color:#fff !important;text-decoration:underline}
+.wmin>:not(.win-t):not(.bh){display:none !important}
+@media (max-width:899px){
+.side>details.sec-pages{display:none !important}
+.side>.cmdlinks{display:block !important;margin:0 0 14px}
+.side>.cmdlinks.wmax{display:flex !important}
+.side>.cmdlinks.woff{display:none !important}
+.side>.cmdlinks-re{display:inline-flex !important}
+}
+@media (max-width:899px){.side>.icqw,.side>.icq-re{order:-1 !important;margin-bottom:16px !important}.side>.cmdlinks{margin-bottom:0 !important}.side{border-radius:0 0 12px 12px !important}.body{border-radius:0 0 12px 12px !important}}
+.cmdlinks .bb::after{animation:termblink 1.6s steps(1) infinite !important;animation-delay:-.45s !important}
+/* desktop: Pages stays pinned at the top while scrolling */
+@media (min-width:900px){
+ body{overflow-x:visible}
+ .side>details.sec-pages{position:sticky;top:12px;z-index:5}
+}
+@media (min-width:900px){.side>details.sec-pdfs>.sb{background:transparent !important;border:0 !important;border-radius:0 !important;box-shadow:none !important;padding:4px 8px 8px !important}}
 /* no text selection on accidental taps/clicks */
 html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
@@ -677,8 +768,9 @@ input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text;us
 <div class="body">
 <main class="main">
 <section id="cvsheet" aria-label="CV">
-<div class="docwin">
-<div class="win-t"><span>CV_Aleksandr_Mezennoi_{{ langName }}.doc — WordPad</span><i class="wb" aria-hidden="true">_</i><i class="wb" aria-hidden="true">□</i><a class="wb x" href="../" aria-label="{{ S.portfolio }}">×</a></div>
+<sc-if value="{{ docOff }}" hint-placeholder-val="{{ false }}"><button type="button" class="w-re" onClick="{{ docOpen }}"><img src="../assets/retro/icon-doc.png" alt="" width="16" height="16">CV_Aleksandr_Mezennoi_{{ langName }}.doc — WordPad</button></sc-if>
+<div class="{{ docCls }}">
+<div class="win-t"><span>CV_Aleksandr_Mezennoi_{{ langName }}.doc — WordPad</span><button type="button" class="wb" aria-label="Minimize" title="Minimize" onClick="{{ docMin }}">_</button><button type="button" class="wb" aria-label="Maximize" title="Maximize" onClick="{{ docMax }}">□</button><button type="button" class="wb x" aria-label="Close" title="Close" onClick="{{ docMin }}">×</button></div>
 <div class="win-m" aria-hidden="true"><span>File</span><span>Edit</span><span>View</span><span>Insert</span><span>Format</span><span>Help</span></div>
 <div class="doc-tb no-print">
 <a class="tbb" href="{{ pdf }}" target="_blank" rel="noopener"><img src="../assets/retro/icon-doc.png" alt="">{{ S.dl }}</a>
@@ -1045,8 +1137,9 @@ input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text;us
 </main>
 
 <aside class="side">
-<div class="box icqw">
-<div class="bh" id="contact"><h2><i class="{{ onCls }}" aria-hidden="true"></i>itq — SanyaB0$$</h2><span class="icq-tb" aria-hidden="true"><i>_</i><i>×</i></span></div>
+<sc-if value="{{ icqClosed }}" hint-placeholder-val="{{ false }}"><button type="button" class="icq-re" onClick="{{ icqOpen }}"><i class="{{ onCls }}" aria-hidden="true"></i>itq — SanyaB0$$</button></sc-if>
+<div class="{{ icqCls }}">
+<div class="bh" id="contact"><h2><i class="{{ onCls }}" aria-hidden="true"></i>itq — SanyaB0$$</h2><span class="icq-tb"><button type="button" onClick="{{ icqMin }}" aria-label="Minimize" title="Minimize">_</button><button type="button" onClick="{{ icqMax }}" aria-label="Maximize" title="Maximize">□</button><button type="button" class="x" onClick="{{ icqMin }}" aria-label="Close" title="Close">×</button></span></div>
 <div class="icq-tabs"><span class="icq-tab on"><i class="{{ onCls }}" aria-hidden="true"></i>SanyaB0$$</span><span class="icq-st">{{ onText }}</span></div>
 <div class="icq-tools">
 <a class="icq-ib" href="{{ telHref }}" target="_blank" rel="noopener" title="{{ c.phone }}"><img src="../assets/retro/icon-chat.png" alt="" width="20" height="20"></a>
@@ -1057,7 +1150,7 @@ input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text;us
 <div class="icq-chat">
 <div class="icq-log">
 <p class="icq-m"><b>SanyaB0$$ ({{ clock }}):</b>{{ onHi }}</p>
-<p class="icq-m"><span class="k">{{ S.email }}:</span> <a href="{{ mailHref }}" target="_blank" rel="noopener" style="overflow-wrap:anywhere">{{ email }}</a><br><span class="k">{{ c.phone }}:</span> <a href="{{ telHref }}" target="_blank" rel="noopener">{{ phone }}</a><br><span class="k">{{ c.location }}:</span> <span class="peek">Tallinn, Estonia<img class="pk" src="../assets/retro/egg-estonia.webp" alt="" style="top:auto;bottom:calc(100% + 8px)"></span> — {{ clock }} ({{ zone }})</p>
+<p class="icq-m"><span class="k">{{ S.email }}:</span> <a href="{{ mailHref }}" target="_blank" rel="noopener" style="overflow-wrap: anywhere; color: #2a4e9e">{{ email }}</a><br><span class="k">{{ c.phone }}:</span> <a href="{{ telHref }}" target="_blank" rel="noopener" style="color: #2a4e9e">{{ phone }}</a><br><span class="k">{{ c.location }}:</span> <span class="peek">Tallinn, Estonia<img class="pk" src="../assets/retro/egg-estonia.webp" alt="" style="top:auto;bottom:calc(100% + 8px)"></span> — {{ clock }}</p>
 </div>
 </div>
 <div class="icq-buddy"><span class="icq-pic"><img src="../assets/retro/itq-avatar.png" alt="" width="64" height="64"></span><span class="icq-bn"><i class="{{ onCls }}" aria-hidden="true"></i>SanyaB0$$</span></div>
@@ -1072,24 +1165,29 @@ input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text;us
 <li><img src="../assets/retro/icon-doc.png" alt=""><a href="{{ pdfRU }}" target="_blank" rel="noopener">CV — Русский</a><span>PDF</span></li>
 </ul></div>
 </details>
-<details class="sec sec-pages cmdm" open="open">
+<details class="sec sec-pages" open="open">
 <summary class="sh">{{ S.pages }}</summary>
-<div class="sb" data-cmd="dir /links"><ul class="feats" style="margin:0">
+<div class="sb"><ul class="feats" style="margin:0">
 <li><img src="../assets/retro/icon-folder.png" alt=""><a href="../">{{ S.portfolio }}</a></li>
 <li><img src="../assets/retro/icon-user.png" alt=""><a href="../about/">{{ S.about }}</a></li>
 </ul></div>
 </details>
+<sc-if value="{{ sx_pages.off }}" hint-placeholder-val="{{ false }}"><button type="button" class="w-re w-cmd cmdlinks-re" onClick="{{ sx_pages.open }}"><span class="w-ci" aria-hidden="true">C:\</span>cmd.exe — {{ S.pages }}</button></sc-if>
+<div class="{{ sx_pages.lcls }}">
+<div class="bh"><h2>cmd.exe — {{ S.pages }}</h2><span class="cmd-x"><button type="button" aria-label="Minimize" title="Minimize" onClick="{{ sx_pages.min }}">_</button><button type="button" aria-label="Maximize" title="Maximize" onClick="{{ sx_pages.max }}">□</button><button type="button" aria-label="Close" title="Close" onClick="{{ sx_pages.min }}">×</button></span></div>
+<div class="bb" data-cmd="dir /links"><p class="lnk"><span>&lt;DIR&gt;</span><a href="../">{{ S.portfolio }}</a></p><p class="lnk"><span>&lt;DIR&gt;</span><a href="../about/">{{ S.about }}</a></p></div>
+</div>
 
 </aside>
 </div>
 
-<footer class="foot"><nav aria-label="Footer"><a href="https://sanya-boss.github.io/portfolio/sitemap.xml" target="_blank" rel="noopener">Sitemap</a><button type="button" onClick="{{ printPage }}">{{ x.print }}</button><a href="{{ sendHref }}" target="_blank" rel="noopener">{{ x.send }}</a><a href="#top">↑ {{ S.top }}</a></nav></footer>
+<footer class="foot"><nav aria-label="Footer"><a href="https://sanya-boss.github.io/portfolio/sitemap.xml" target="_blank" rel="noopener">Sitemap</a><a href="{{ sendHref }}" target="_blank" rel="noopener">{{ x.send }}</a><a href="#top">↑ {{ S.top }}</a></nav></footer>
 <div class="badges" aria-label="Badges">
 <span class="b88 b-tal"><b>MADE IN</b><i>ESTONIA</i></span>
 <span class="b88 b-bike"><b>RESPECT FOR</b><i>BIKERS</i></span>
 <span class="b88 b-hand"><b>DESIGNED</b><i>BY HAND</i></span>
 <span class="b88 b-cc"><b>CLAUDE CODE</b><i>INSIDE</i></span>
-<span class="counter"><span class="cnt">{{ vcNum }}</span>{{ vcText }}</span>
+<span class="counter"><span class="cnt">{{ vcNum }}</span></span>
 </div>
 <p class="copy">© {{ year }} Aleksandr Mežennõi. {{ S.rights }} <span class="upd">· {{ S.updated }}: {{ updated }}</span></p>
 </div>
@@ -1247,7 +1345,12 @@ class Component extends DCLogic {
       sound: this.state.sound, soundPressed: this.state.sound ? 'true' : 'false', soundMark: this.state.sound ? '✓' : '', soundState: (this.state.sound ? SNDW[lang] || SNDW.en : SNDO[lang] || SNDO.en), toggleSound: this.toggleSound, rootClick: this.rootClick,
       boot: this.state.boot, endBoot: this.endBoot, ic: ICONS,
       sendHref: 'mailto:?subject=' + encodeURIComponent('Aleksandr Mežennõi — portfolio') + '&body=' + encodeURIComponent('https://sanya-boss.github.io/portfolio/'),
-      siteCls: 'site', mnav: this.state.mnav, mnavExp: this.state.mnav ? 'true' : 'false', leftCls: this.state.mnav ? 'left open' : 'left',
+      icqCls: 'box icqw' + (this.state.icq === 'min' ? ' icq-min' : '') + (this.state.icq === 'max' ? ' icq-max' : '') + (this.state.icq === 'closed' ? ' icq-off' : ''), icqClosed: this.state.icq === 'closed',
+      icqMin: () => this.setState(st => ({ icq: st.icq === 'min' ? '' : 'min' })), icqMax: () => this.setState(st => ({ icq: st.icq === 'max' ? '' : 'max' })), icqClose: () => this.setState({ icq: 'closed' }), icqOpen: () => this.setState({ icq: '' }),
+      sx_pages: { lcls: 'box cmdbox cmdlinks' + ({ min: ' wmin', max: ' wmax', closed: ' woff' }[this.state.sx_pages] || ''), cls: 'sec sec-pages cmdm sx' + ({ min: ' sxmin', max: ' wmax', closed: ' woff' }[this.state.sx_pages] || ''), off: this.state.sx_pages === 'closed', min: () => this.setState(st => ({ sx_pages: st.sx_pages === 'min' ? '' : 'min' })), max: () => this.setState(st => ({ sx_pages: st.sx_pages === 'max' ? '' : 'max' })), close: () => this.setState({ sx_pages: 'closed' }), open: () => this.setState({ sx_pages: '' }) },
+      docCls: 'docwin' + ({ min: ' wmin', max: ' wmax', closed: ' woff' }[this.state.docw] || ''), docOff: this.state.docw === 'closed',
+      docMin: () => this.setState(st => ({ docw: st.docw === 'min' ? '' : 'min' })), docMax: () => this.setState(st => ({ docw: st.docw === 'max' ? '' : 'max' })), docClose: () => this.setState({ docw: 'closed' }), docOpen: () => this.setState({ docw: '' }),
+      siteCls: 'site' + ((this.state.icq === 'max' || this.state.docw === 'max' || this.state.sx_pages === 'max') ? ' icqmax' : ''), mnav: this.state.mnav, mnavExp: this.state.mnav ? 'true' : 'false', leftCls: this.state.mnav ? 'left open' : 'left',
       toggleNav: this.toggleNav, closeNav: this.closeNav, navClick: this.navClick, navKey: this.navKey,
       mnavLabel: (MNL[lang] || MNL.en)[this.state.mnav ? 1 : 0], mnavClose: (MNL[lang] || MNL.en)[2],
       mnavClosed: !this.state.mnav, toggleCrt: this.toggleCrt, crtPressed: this.state.crt ? 'true' : 'false', crtMark: this.state.crt ? '✓' : '', crtLabel: CRTL[lang] || CRTL.en,
