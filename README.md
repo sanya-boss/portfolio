@@ -5,7 +5,7 @@ Trilingual (EN / ET / RU), plain static HTML — no build step.
 
 The main address serves the **retro** version (Windows XP / 2004 web-portal style).
 The previous dark/light design is kept under `modern/`; the retro site links to it
-via the "Back to the modern design" button.
+via the shut-down button in the Start menu.
 Phones and tablets are redirected from each retro page to its modern counterpart (script at the top of each `<head>`);
 computers stay on the retro version.
 
