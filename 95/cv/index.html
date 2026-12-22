@@ -101,7 +101,7 @@ main{display:flex;flex-direction:column}.cv{flex:1;display:flex;flex-direction:c
 .desk.dc{display:block;min-height:290px;padding:12px 8px 46px}.w97 .dc .wp.gone{display:none}.dc .ic{position:absolute;left:10px;top:14px}.w97 .dc .wp{z-index:3}.dc .ap{z-index:9}.w97 .dc .dw{z-index:9;bottom:auto;top:90px;left:150px}.wt2{display:flex;justify-content:space-between;gap:8px;padding:3px 3px 6px}.wt2 span{display:flex;gap:4px}.w97 .wt2 a{display:flex;align-items:center;gap:7px;color:#000;text-decoration:none}.rl{height:18px;margin:0 3px 3px;border:1px solid;border-color:#808080 #fff #fff #808080;background:repeating-linear-gradient(90deg,#000 0 1px,transparent 1px 10px) 0 100%/100% 5px no-repeat,#fff}
 .wd{overflow:auto;padding:10px 0;background:#808080;border:1px solid;border-color:#808080 #fff #fff #808080;box-shadow:inset 1px 1px 0 #000,inset -1px -1px 0 #DFDFDF}.a4{width:760px;height:1075px;margin:0 auto;padding:40px 42px 30px;background:#fff;box-shadow:3px 3px 0 #000;font:13px/16px 'Desk UI',Arial,sans-serif}.w97 .a4 h2{font:700 13px/16px 'Desk UI',Arial,sans-serif}.r2{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:28px;align-items:start}.r2>div,.rf>div{align-content:start}.a4>div{display:flex !important;flex-direction:column;height:100%;gap:20px}.w97 .a4 a{color:inherit}.w97 .a4 h2{display:block;text-align:left}.w97 .a4 h2::before,.w97 .a4 h2::after{display:none}.w97 .a4 ul{padding-left:16px;list-style:square}.a4 footer{margin-top:auto}.ws{display:flex;justify-content:space-between;margin-top:3px;padding:3px 7px;border:1px solid;border-color:#808080 #fff #fff #808080}
 .tt .mx::before{content:"";position:absolute;left:3px;top:2px;width:9px;height:8px;border:1px solid #000;border-top-width:2px}.w97 .wp.max{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;transform:none !important}.wp.max .wd{flex:1}.rf{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.w97 .pxl{display:inline-block;width:16px;height:16px;margin-right:4px;vertical-align:-3px;background:url(../assets/logos.png) 0 0;image-rendering:pixelated}.w97 .g-ps{background-position:-16px 0}.w97 .g-cd,.w97 .g-cc{background-position:-32px 0}.w97 .g-gh{background-position:-48px 0}.egg{position:fixed;left:0;top:0;z-index:95;width:182px;pointer-events:none;opacity:0;transition:opacity .15s}.egg.on{opacity:1}.egg img{display:block;width:100%;border:2px solid #000}
+.w97 .pxl{display:inline-block;width:16px;height:16px;margin-right:4px;vertical-align:-3px;background:url(../assets/logos.png) 0 0;image-rendering:pixelated}.w97 .g-ps{background-position:-16px 0}.w97 .g-cd,.w97 .g-cc{background-position:-32px 0}.w97 .g-gh{background-position:-48px 0}.egg{position:fixed;left:0;top:0;z-index:95;width:182px;pointer-events:none;visibility:hidden}.egg.on{visibility:visible}.egg img{display:block;width:100%;border:2px solid #000}
 .b2{display:grid;grid-template-columns:240px minmax(0,1fr);gap:14px}.b2 .cv{margin-top:0}
 @media (min-width:760px){.b1 .bd{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 16px}.w97 .b1 .bd p{margin:0}.b1 .bt{width:auto}}
 @media (max-width:759px){.w97 .dc .ic{right:10px}.desk.dc{padding:10px 6px 60px}.b2{grid-template-columns:minmax(0,1fr)}.tt .mx::before{left:17px;top:16px;z-index:1}.w97 .dc .dw{position:absolute;left:10px;right:10px;width:auto}.w97 .wt2 .bt{padding:4px 9px}}
@@ -628,7 +628,7 @@ class Component extends DCLogic {
     try { fetch('https://abacus.jasoncameron.dev/' + (seen ? 'get/' : 'hit/') + 'sanya-boss-portfolio/visits', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(j => { if (!j || typeof j.value !== 'number') return; try { sessionStorage.setItem('am_vc', '1'); } catch (e) {} this.setState({ vc: j.value }); }).catch(() => {}); } catch (e) {}
     try { fetch('https://api.open-meteo.com/v1/forecast?latitude=59.437&longitude=24.7536&current=temperature_2m&timezone=Europe%2FTallinn').then(r => r.ok ? r.json() : null).then(j => { const v = j && j.current && j.current.temperature_2m; if (typeof v !== 'number') return; const t = Math.round(v); this.setState({ wx: (t > 0 ? '+' : t < 0 ? '−' : '') + Math.abs(t) + '°C' }); }).catch(() => {}); } catch (e) {}
   }
-  componentWillUnmount() { if (this.eggEl) { this.eggEl.remove(); window.removeEventListener('mousemove', this.onEggMove); document.removeEventListener('mouseleave', this.onEggLeave); } clearInterval(this.ck); clearTimeout(this.bt); clearTimeout(this.ct); document.removeEventListener('pointerdown', this.out); document.removeEventListener('keydown', this.esc); document.removeEventListener('keydown', this.keys); clearInterval(this.mt); clearTimeout(this.lt); this.mute(); clearTimeout(this.c1); clearTimeout(this.c2); document.removeEventListener('visibilitychange', this.vis); window.removeEventListener('resize', this.rs); }
+  componentWillUnmount() { if (this.eggEl) { this.eggEl.remove(); window.removeEventListener('mousemove', this.onEggMove); window.removeEventListener('scroll', this.onEggLeave); document.removeEventListener('mouseleave', this.onEggLeave); } clearInterval(this.ck); clearTimeout(this.bt); clearTimeout(this.ct); document.removeEventListener('pointerdown', this.out); document.removeEventListener('keydown', this.esc); document.removeEventListener('keydown', this.keys); clearInterval(this.mt); clearTimeout(this.lt); this.mute(); clearTimeout(this.c1); clearTimeout(this.c2); document.removeEventListener('visibilitychange', this.vis); window.removeEventListener('resize', this.rs); }
   setLang = (k) => { writeLS('am_lang', k); try { document.documentElement.lang = k; } catch (e) {} this.setState({ lang: k }); };
   copy = () => {
     const done = () => { const n = (this.cn = (this.cn || 0) + 1), W = Math.max(40, window.innerWidth - 250), H = Math.max(40, window.innerHeight - 110), k = n - 1; this.setState(st => ({ copied: true, menu: false, cp: st.cp.concat([{ id: n, x: (16 + (k * 24) % W + (Math.floor(k * 24 / W) * 37) % 120) % W + 8, y: 16 + (k * 24) % H }]).slice(-200) })); clearTimeout(this.ct); this.ct = setTimeout(() => this.setState({ cp: [], copied: false }), 6000); };
@@ -660,35 +660,36 @@ class Component extends DCLogic {
     try { if (!window.matchMedia('(hover: hover)').matches) return; } catch (e) { return; }
     const el = document.createElement('div'); el.className = 'egg'; el.setAttribute('aria-hidden', 'true');
     const img = document.createElement('img'); img.alt = ''; img.decoding = 'async'; el.appendChild(img); document.body.appendChild(el); this.eggEl = el;
-    let reduce = false; try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
-    let tx = 0, ty = 0, x = 0, y = 0, s = .85, ts = .85, on = false, raf = 0, cur = '';
-    const tick = () => {
-      const k = reduce ? 1 : 0.18; x += (tx - x) * k; y += (ty - y) * k; s += (ts - s) * (reduce ? 1 : 0.2);
-      el.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0) scale(' + s + ')';
-      if (on || Math.abs(tx - x) + Math.abs(ty - y) > 0.5 || Math.abs(ts - s) > 0.01) raf = requestAnimationFrame(tick); else raf = 0;
+    Object.values(EGG).forEach(u => { new Image().src = u; });
+    // the picture pops up under the hovered word, stays there and goes away at once
+    let cur = null;
+    const place = () => {
+      if (!cur) return; const r = cur.r, W = 182, H = el.offsetHeight || 160;
+      const x = Math.max(8, Math.min(r.left, window.innerWidth - W - 8)), y = r.bottom + 6 + H > window.innerHeight - 8 ? Math.max(8, r.top - H - 6) : r.bottom + 6;
+      el.style.left = Math.round(x) + 'px'; el.style.top = Math.round(y) + 'px';
     };
+    const hide = () => { cur = null; el.classList.remove('on'); };
+    img.onload = place;
     const USA = /американскими военнослужащими|American service members|Ameerika kaitseväelastega/;
     const usaAt = (e) => {
       const det = e.target.closest && e.target.closest('details'); if (!det) return false;
       const m = USA.exec(det.textContent); if (!m) return false;
       const w = document.createTreeWalker(det, NodeFilter.SHOW_TEXT); let n, off = 0;
-      while ((n = w.nextNode())) { const L = n.nodeValue.length; if (m.index < off + L) { const s0 = m.index - off; if (s0 + m[0].length > L) return false; const rg = document.createRange(); rg.setStart(n, s0); rg.setEnd(n, s0 + m[0].length); return [...rg.getClientRects()].some(r => e.clientX >= r.left - 2 && e.clientX <= r.right + 2 && e.clientY >= r.top - 2 && e.clientY <= r.bottom + 2); } off += L; }
+      while ((n = w.nextNode())) { const L = n.nodeValue.length; if (m.index < off + L) { const s0 = m.index - off; if (s0 + m[0].length > L) return false; const rg = document.createRange(); rg.setStart(n, s0); rg.setEnd(n, s0 + m[0].length); return [...rg.getClientRects()].find(r => e.clientX >= r.left - 2 && e.clientX <= r.right + 2 && e.clientY >= r.top - 2 && e.clientY <= r.bottom + 2); } off += L; }
       return false;
     };
     this.onEggMove = (e) => {
-      let src = '';
       const pk = e.target.closest && e.target.closest('[data-egg]');
-      if (pk) src = EGG[pk.getAttribute('data-egg')] || '';
-      if (!src && usaAt(e)) src = '../../assets/retro/egg-america.webp';
-      tx = e.clientX + 18; ty = e.clientY + 18;
-      const W = 182, H = el.offsetHeight || 160;
-      if (tx + W > window.innerWidth - 8) tx = e.clientX - W - 18;
-      if (ty + H > window.innerHeight - 8) ty = e.clientY - H - 18;
-      if (src) { if (src !== cur) { cur = src; img.src = src; } if (!on) { on = true; if (!x && !y) { x = tx; y = ty; } } ts = 1; el.classList.add('on'); }
-      else if (on) { on = false; ts = .85; el.classList.remove('on'); }
-      if (!raf) raf = requestAnimationFrame(tick);
+      let src = pk ? EGG[pk.getAttribute('data-egg')] || '' : '', key = pk, r = null;
+      if (!src && (r = usaAt(e))) { src = EGG.america; key = 'usa'; }
+      if (!src) { if (cur) hide(); return; }
+      if (cur && cur.key === key) return;
+      if (key === pk) r = [...pk.getClientRects()].find(q => e.clientY >= q.top - 2 && e.clientY <= q.bottom + 2) || pk.getBoundingClientRect();
+      cur = { key, r }; if (img.getAttribute('src') !== src) img.src = src;
+      place(); el.classList.add('on');
     };
-    this.onEggLeave = () => { on = false; ts = .85; el.classList.remove('on'); };
+    this.onEggLeave = hide;
+    window.addEventListener('scroll', this.onEggLeave, { passive: true });
     window.addEventListener('mousemove', this.onEggMove, { passive: true });
     document.addEventListener('mouseleave', this.onEggLeave);
   }
