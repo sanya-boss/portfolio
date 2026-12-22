@@ -803,6 +803,15 @@ details.sec>summary.sh:hover{background:linear-gradient(180deg,rgba(255,255,255,
 /* no text selection on accidental taps/clicks */
 html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+/* Go back to 95: a Windows 95 button in the footer bar */
+@font-face{font-family:'Desk UI';src:url(../95/assets/ui-r.woff2) format('woff2');font-weight:400;font-display:swap}
+.site .foot{position:relative}
+.site .foot .go95{position:absolute;right:12px;top:50%;display:inline-flex;align-items:center;gap:7px;height:28px;margin:-14px 0 0;padding:0 11px 0 8px;border:1px solid;border-color:#fff #000 #000 #fff;border-radius:0;background:#C0C0C0;box-shadow:inset 1px 1px 0 #DFDFDF,inset -1px -1px 0 #808080;color:#000 !important;font:400 13px/16px 'Desk UI',Tahoma,'XP UI',Verdana,sans-serif;letter-spacing:0;text-transform:none;text-decoration:none !important;text-shadow:none !important;white-space:nowrap}
+.site .foot .go95::before,.site .foot .go95::after{content:none}
+.site .foot .go95 svg{display:block;flex:none}
+.site .foot .go95:hover{background:#CCCCCC}
+.site .foot .go95:active{border-color:#000 #fff #fff #000;box-shadow:inset 1px 1px 0 #808080;padding:1px 10px 0 9px}
+@media (max-width:759px){.site .foot .go95{position:static;width:max-content;height:44px;margin:12px auto 0}}
 </style>
 <script>/* phones: same web fonts everywhere, no system fonts */(function(){try{if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)&&!matchMedia('(hover:none) and (pointer:coarse)').matches)return;var M={"'Segoe UI'":"'XP UI'","Tahoma":"'XP UI'","Verdana":"'XP Sans'","Geneva":"'XP Sans'","'DejaVu Sans'":"'XP Sans'","'Trebuchet MS'":"'XP Treb'","Arial":"Arimo","Helvetica":"Arimo","'Arial Black'":"'Archivo Black'","Impact":"'Archivo Black'","Georgia":"Tinos","'Times New Roman'":"Tinos","Times":"Tinos","'Tinos'":"Tinos","Consolas":"'XP Mono'","'Lucida Console'":"'XP Mono'","'Courier New'":"'XP Mono'"};var re=/((?:(?:'[^',;]*'|[A-Za-z][A-Za-z-]*)\s*,\s*)+(?:sans-serif|serif|monospace))/g;var fix=function(m){var o=[];m.split(',').forEach(function(x){x=x.trim();x=M[x]||x;if(o.indexOf(x)<0)o.push(x)});return o.join(',')};document.documentElement.classList.add('mfonts');var fx=function(s){if(s.__mf)return;var t=s.textContent,n=t.replace(re,fix);s.__mf=1;if(n!==t)s.textContent=n};var all=function(){var st=document.querySelectorAll('style');for(var i=0;i<st.length;i++)fx(st[i])};all();new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeName==='STYLE')fx(n);else if(n.querySelectorAll)n.querySelectorAll('style').forEach(fx)});if(m.type==='characterData'||m.type==='childList'){var p=m.target.nodeName==='STYLE'?m.target:m.target.parentNode;if(p&&p.nodeName==='STYLE'){p.__mf=0;fx(p)}}})}).observe(document.documentElement,{childList:true,subtree:true,characterData:true});}catch(e){}})();</script>
 </helmet>
@@ -933,7 +942,7 @@ input,textarea,[contenteditable],[contenteditable] *{-webkit-user-select:text;us
 </aside>
 </div>
 
-<footer class="foot"><nav aria-label="Footer"><a href="https://sanya-boss.github.io/portfolio/sitemap.xml" target="_blank" rel="noopener">Sitemap</a><a href="{{ sendHref }}" target="_blank" rel="noopener">{{ x.send }}</a><a href="#top">↑ {{ S.top }}</a></nav></footer>
+<footer class="foot"><nav aria-label="Footer"><a href="https://sanya-boss.github.io/portfolio/sitemap.xml" target="_blank" rel="noopener">Sitemap</a><a href="{{ sendHref }}" target="_blank" rel="noopener">{{ x.send }}</a><a href="#top">↑ {{ S.top }}</a></nav><a class="go95" href="../95/"><svg width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path fill="#000" d="M0 0h16v16H0z"/><path fill="#E00000" d="M1 1h7v7H1z"/><path fill="#FFE000" d="M8 1h7v7H8z"/><path fill="#0000D0" d="M1 8h7v7H1z"/><path fill="#00A000" d="M8 8h7v7H8z"/><path fill="#fff" d="M7 3h2v2h1v3h1v5H9v-2H7v2H5V8h1V5h1zM7 7v2h2V7z"/></svg><span>Go back to 95</span></a></footer>
 <div class="badges" aria-label="Badges">
 <span class="b88 b-tal"><b>MADE IN</b><i>ESTONIA</i></span>
 <span class="b88 b-bike"><b>RESPECT FOR</b><i>BIKERS</i></span>

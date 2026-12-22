@@ -14,6 +14,9 @@ computers stay on the retro version.
 | Portfolio (retro) | `/`               | `index.html`               |
 | About (retro)     | `/about/`         | `about/index.html`         |
 | CV (retro, A4)    | `/cv/`            | `cv/index.html`            |
+| Portfolio (Win 95)| `/95/`           | `95/index.html`            |
+| About (Win 95)    | `/95/about/`      | `95/about/index.html`      |
+| CV (Win 95)       | `/95/cv/`         | `95/cv/index.html`         |
 | Not found         | any other         | `404.html`                 |
 | Portfolio (modern)| `/modern/`        | `modern/index.html`        |
 | About (modern)    | `/modern/about/`  | `modern/about/index.html`  |
@@ -34,6 +37,8 @@ computers stay on the retro version.
 │   ├── cv/                 CV PDFs: EN · ET · RU (one A4 page each)
 │   └── retro/              Icons, images, videos, posters and easter eggs of the retro site
 │                           (lo-*.gif are pixel fallback logos used in code — keep them)
+│
+├── 95/                     Windows 95 version: own assets/ and lib/ (React); also uses assets/retro/ and lib/support.js
 │
 ├── modern/                 Previous dark/light site, moved as-is (own assets/, design-system/, lib/)
 │
