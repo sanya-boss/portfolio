@@ -18,6 +18,7 @@
 <meta property="og:image" content="https://sanya-boss.github.io/portfolio/assets/og-image.jpg">
 <script src="../lib/react.production.min.js"></script>
 <script src="../lib/react-dom.production.min.js"></script>
+<script src="../lib/midi.js"></script>
 <script src="../../lib/support.js"></script>
 </head>
 <body>
@@ -343,7 +344,7 @@ function tune(ac, out, id, t) {
     if (p > 123) hiss(t + S / 2, 0.1, 0.3, 1500);
     i++; t += S; } };
 }
-const TUNES = [{ id: 'bigboss', f: 'BigBoss.mid', file: '../assets/BigBoss.mp3' }, { id: 'galaxy', f: 'GALAXY.MID' }];
+const TUNES = [{ id: 'bigboss', f: 'BigBoss.mid', file: '../assets/BigBoss.mid' }, { id: 'galaxy', f: 'GALAXY.MID' }];
 class Component extends DCLogic {
   constructor(p) { super(p); const l = readLS('am_lang', 'en'); this.state = { pv: 0, max: false, lang: ['en', 'et', 'ru'].indexOf(l) >= 0 ? l : 'en', now: tallinnNow(), boot: bootFirst(), vc: 0, wx: '', surname: false, hid: START.hid, app: START.app, top: START.top, cal: { d: '0', a: null, op: '', f: true }, ms: this.msNew(), flag: false, crash: '', on: false, menu: false, cp: [], copied: false }; }
   componentDidMount() {
@@ -368,19 +369,22 @@ class Component extends DCLogic {
   };
   at = {};
   music = () => { if (this.state.on) this.mute(); else this.play(); };
-  // a tune with an audio file plays the file; the synth version steps in while the file is missing
+  // a tune with a .mid file plays the file; the built-in version steps in while the file is missing or broken
   play() {
-    const T = TUNES[this.tr]; if (!T.file || T.bad) return this.synth();
-    const a = this.au = new Audio(T.file); a.loop = true; a.volume = 0.5; this.setState({ on: true });
-    const fail = (e) => { if (e && e.name === 'AbortError') return; if (e && e.name === 'NotAllowedError') { if (this.au === a) this.mute(); return; } T.bad = true; if (this.au === a) { this.au = null; this.synth(); } };
-    const p = a.play(); if (p) p.catch(fail);
+    const C = window.AudioContext || window.webkitAudioContext; if (!C) return; this.ac = this.ac || new C(); this.ac.resume();
+    const T = TUNES[this.tr], job = this.job = {}; this.setState({ on: true });
+    if (!T.file || T.bad) return this.start((ac, out, t) => tune(ac, out, T.id, t));
+    T.load = T.load || fetch(T.file).then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(b => window.Midi.parse(b));
+    T.load.then(song => { if (this.job === job) this.start((ac, out, t) => window.Midi.player(ac, out, song, t)); },
+      () => { T.bad = true; if (this.job === job) this.start((ac, out, t) => tune(ac, out, T.id, t)); });
   }
-  synth() {
+  start(make) {
     try {
-      const C = window.AudioContext || window.webkitAudioContext; if (!C) return; this.ac = this.ac || new C(); this.ac.resume();
-      const ac = this.ac, out = ac.createGain(); out.gain.value = 0.16; out.connect(ac.destination); this.out = out;
-      const run = tune(ac, out, TUNES[this.tr].id, ac.currentTime + 0.08), step = () => run(ac.currentTime + 0.25);
-      step(); this.pt = setInterval(step, 60); this.setState({ on: true });
+      clearInterval(this.pt); if (this.gn) this.gn.disconnect();
+      const ac = this.ac, out = ac.createGain(); out.gain.value = 0.16; out.connect(ac.destination); this.gn = out;
+      if (TUNES[this.tr].file && !TUNES[this.tr].bad) out.gain.value = 0.35;
+      const run = make(ac, out, ac.currentTime + 0.08), step = () => run(ac.currentTime + 0.25);
+      step(); this.pt = setInterval(step, 60);
     } catch (e) {}
   }
   tr = 0;
@@ -388,7 +392,7 @@ class Component extends DCLogic {
   skip(d) { const on = this.state.on; if (on) this.mute(); this.tr = (this.tr + d + TUNES.length) % TUNES.length; this.setState({ tr: this.tr }); if (on) this.play(); }
   prevT = () => this.skip(-1);
   nextT = () => this.skip(1);
-  mute() { clearInterval(this.pt); if (this.au) { this.au.pause(); this.au = null; } if (this.out) { try { this.out.disconnect(); } catch (e) {} this.out = null; } if (this.state.on) this.setState({ on: false }); }
+  mute() { clearInterval(this.pt); this.job = null; if (this.gn) { try { this.gn.disconnect(); } catch (e) {} this.gn = null; } if (this.state.on) this.setState({ on: false }); }
   componentDidUpdate() { this.snap(); }
   // keep centred pixel text on whole pixels
   snap() { document.querySelectorAll('.nv .sc-interp,.w97 h2 .sc-interp,.lg .sc-interp,.bt .sc-interp,.hx .sc-interp,.ic .sc-interp,.cb .sc-interp,.ft p').forEach(x => { x.style.position = 'relative'; x.style.left = '0px'; const l = x.getClientRects()[0]; if (l) x.style.left = (Math.round(l.left) - l.left) + 'px'; }); }
