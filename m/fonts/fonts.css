@@ -26,3 +26,6 @@
 @font-face{font-family:'Px T36';src:url(t36b.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:'Px M15';src:url(m15r.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'Px M15';src:url(m15b.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+/* the "Exit to 2026" button wears the font of the modern site */
+@font-face{font-family:'Geist';src:url(../../modern/design-system/fonts/Geist-normal-600-cyrillic.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0301,U+0400-045F}
+@font-face{font-family:'Geist';src:url(../../modern/design-system/fonts/Geist-normal-600-latin.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF}
