@@ -1,0 +1,28 @@
+/* Fonts of the phone pages, all self-hosted and free, with Cyrillic and Estonian letters.
+   Phones have no Segoe UI, Tahoma or Lucida Console, so these stand in for them:
+   XP UI = Noto Sans (Segoe UI, Tahoma), XP Sans = DejaVu Sans (Verdana), XP Mono = DejaVu Sans Mono (Lucida Console),
+   Arimo = Arial, Tinos = Times New Roman, Desk UI and Px = the Windows 95 pixel fonts */
+@font-face{font-family:'XP UI';src:url(xp-ui.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap;size-adjust:93%}
+@font-face{font-family:'XP UI';src:url(xp-ui-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap;size-adjust:93%}
+@font-face{font-family:'XP UI';src:url(xp-ui-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap;size-adjust:93%}
+@font-face{font-family:'XP Sans';src:url(xp-sans.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Sans';src:url(xp-sans-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Sans';src:url(xp-sans-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Tinos';src:url(tinos.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Tinos';src:url(tinos-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Tinos';src:url(tinos-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'XP Mono';src:url(xp-mono.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'XP Mono';src:url(xp-mono-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Arimo';src:url(arimo.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Arimo';src:url(arimo-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Desk UI';src:url(ui-r.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Desk UI';src:url(ui-b.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Px T16';src:url(t16r.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Px T16';src:url(t16b.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Px T16';src:url(t16i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Px T20';src:url(t20b.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Px T20';src:url(t20i.woff2) format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'Px T26';src:url(t26b.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Px T36';src:url(t36b.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Px M15';src:url(m15r.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Px M15';src:url(m15b.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
