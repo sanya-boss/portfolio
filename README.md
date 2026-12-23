@@ -6,7 +6,7 @@ Trilingual (EN / ET / RU), plain static HTML — no build step.
 The main address serves the **retro** version (Windows XP / 2004 web-portal style).
 The previous dark/light design is kept under `modern/`; the retro site links to it
 via the shut-down button in the Start menu.
-Phones and tablets are redirected from each retro page to its modern counterpart (script at the top of each `<head>`);
+Phones and tablets are redirected from each retro page to its phone version in `m/95/` (script at the top of each `<head>`);
 computers stay on the retro version.
 
 | Page              | URL               | Source                     |
@@ -39,6 +39,8 @@ computers stay on the retro version.
 │                           (lo-*.gif are pixel fallback logos used in code — keep them)
 │
 ├── 95/                     Windows 95 version: own assets/ and lib/ (React); also uses assets/retro/ and lib/support.js
+│
+├── m/                      Phone-only versions: 95/ (default on phones), 2004/ and their fonts/; computers are redirected to the full pages
 │
 ├── modern/                 Previous dark/light site, moved as-is (own assets/, design-system/, lib/)
 │
