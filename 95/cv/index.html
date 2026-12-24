@@ -655,7 +655,7 @@ function tune(ac, out, id, t) {
     if (p > 123) hiss(t + S / 2, 0.1, 0.3, 1500);
     i++; t += S; } };
 }
-const TUNES = [{ id: 'bigboss', f: 'BigBoss.mid', file: '../assets/BigBoss.mid' }, { id: 'venom', f: 'venom.mid', file: '../assets/venom.mid' }, { id: 'galaxy', f: 'galaxy.mid' }];
+const TUNES = [{ id: 'bigboss', f: 'BigBoss.mid', file: '../assets/BigBoss.mid' }, { id: 'venom', f: 'venom.mid', file: '../assets/venom.mid', vol: 1.2 }, { id: 'galaxy', f: 'galaxy.mid' }];
 class Component extends DCLogic {
   constructor(p) { super(p); const l = readLS('am_lang', 'en'); this.state = { pv: 0, max: false, lang: ['en', 'et', 'ru'].indexOf(l) >= 0 ? l : 'en', now: tallinnNow(), boot: bootFirst(), vc: 0, wx: '', surname: false, hid: START.hid, app: START.app, top: START.top, cal: { d: '0', a: null, op: '', f: true }, ms: this.msNew(), flag: false, crash: '', on: false, menu: false, cp: [], copied: false }; }
   componentDidMount() {
@@ -693,7 +693,7 @@ class Component extends DCLogic {
     try {
       clearInterval(this.pt); if (this.gn) this.gn.disconnect();
       const ac = this.ac, out = ac.createGain(); out.gain.value = 0.16; out.connect(ac.destination); this.gn = out;
-      if (TUNES[this.tr].file && !TUNES[this.tr].bad) out.gain.value = 0.35;
+      if (TUNES[this.tr].file && !TUNES[this.tr].bad) out.gain.value = TUNES[this.tr].vol || 0.35;
       const run = make(ac, out, ac.currentTime + 0.08), step = () => run(ac.currentTime + 0.25);
       step(); this.pt = setInterval(step, 60);
     } catch (e) {}
