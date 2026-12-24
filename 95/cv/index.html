@@ -638,7 +638,7 @@ function tune(ac, out, id, t) {
       if (i % 4 === 2) note('sawtooth', 5200, t, 0.03, 0.10); else if (i % 8 === 0) note('sine', 66, t, 0.12, 0.8);
       i++; t += S; } };
   }
-  // BigBoss: warm bell lead with an echo, soft plucked chords, round bass, brushed drums
+  // bb: warm bell lead with an echo, soft plucked chords, round bass, brushed drums
   const S = 60 / 112 / 2, lead = ac.createGain(), dl = ac.createDelay(1), fb = ac.createGain(), lp = ac.createBiquadFilter(), wet = ac.createGain();
   dl.delayTime.value = S * 3; fb.gain.value = 0.32; wet.gain.value = 0.3; lp.type = 'lowpass'; lp.frequency.value = 2400;
   lead.connect(out); lead.connect(dl); dl.connect(lp); lp.connect(fb); fb.connect(dl); lp.connect(wet); wet.connect(out);
@@ -655,7 +655,7 @@ function tune(ac, out, id, t) {
     if (p > 123) hiss(t + S / 2, 0.1, 0.3, 1500);
     i++; t += S; } };
 }
-const TUNES = [{ id: 'bigboss', f: 'BigBoss.mid', file: '../assets/BigBoss.mid' }, { id: 'venom', f: 'venom.mid', file: '../assets/venom.mid', vol: 1.2 }, { id: 'galaxy', f: 'galaxy.mid' }];
+const TUNES = [{ id: 'bigboss', f: 'bb.mid', file: '../assets/bb.mid' }, { id: 'venom', f: 'venom.mid', file: '../assets/venom.mid', vol: 1.2 }, { id: 'galaxy', f: 'galaxy.mid' }, { id: 'pp', f: 'pp.mid', file: '../assets/pp.mid', vol: 1.3 }];
 class Component extends DCLogic {
   constructor(p) { super(p); const l = readLS('am_lang', 'en'); this.state = { pv: 0, max: false, lang: ['en', 'et', 'ru'].indexOf(l) >= 0 ? l : 'en', now: tallinnNow(), boot: bootFirst(), vc: 0, wx: '', surname: false, hid: START.hid, app: START.app, top: START.top, cal: { d: '0', a: null, op: '', f: true }, ms: this.msNew(), flag: false, crash: '', on: false, menu: false, cp: [], copied: false }; }
   componentDidMount() {
