@@ -322,7 +322,7 @@ function tune(ac, out, id, t) {
     if (p > 123) hiss(t + S / 2, 0.1, 0.3, 1500);
     i++; t += S; } };
 }
-const TUNES = [{ id: 'bigboss', f: 'BigBoss.mid', file: 'assets/BigBoss.mid' }, { id: 'galaxy', f: 'GALAXY.MID' }];
+const TUNES = [{ id: 'bigboss', f: 'BigBoss.mid', file: 'assets/BigBoss.mid' }, { id: 'venom', f: 'venom.mid', file: 'assets/venom.mp3', snd: true }, { id: 'galaxy', f: 'galaxy.mid' }];
 class Component extends DCLogic {
   constructor(p) { super(p); const l = readLS('am_lang', 'en'); this.state = { pv: 0, max: false, lang: ['en', 'et', 'ru'].indexOf(l) >= 0 ? l : 'en', now: tallinnNow(), boot: bootFirst(), vc: 0, wx: '', surname: false, hid: START.hid, app: START.app, top: START.top, cal: { d: '0', a: null, op: '', f: true }, ms: this.msNew(), flag: false, crash: '', on: false, menu: false, cp: [], copied: false }; }
   // the name is typed letter by letter; it changes only on a click
@@ -354,15 +354,16 @@ class Component extends DCLogic {
   };
   at = {};
   music = () => { if (this.state.on) this.mute(); else this.play(); };
-  // a tune with a .mid file plays the file; the built-in version steps in while the file is missing or broken
+  // a tune with a .mid file plays the file; the built-in version steps in while the file is missing or broken; snd marks a recording (mp3)
   play() {
     const C = window.AudioContext || window.webkitAudioContext; if (!C) return; this.ac = this.ac || new C(); this.ac.resume();
     const T = TUNES[this.tr], job = this.job = {}; this.setState({ on: true });
     if (!T.file || T.bad) return this.start((ac, out, t) => tune(ac, out, T.id, t));
-    T.load = T.load || fetch(T.file).then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(b => window.Midi.parse(b));
-    T.load.then(song => { if (this.job === job) this.start((ac, out, t) => window.Midi.player(ac, out, song, t)); },
-      () => { T.bad = true; if (this.job === job) this.start((ac, out, t) => tune(ac, out, T.id, t)); });
+    T.load = T.load || fetch(T.file).then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(b => T.snd ? new Promise((ok, no) => this.ac.decodeAudioData(b, ok, no)) : window.Midi.parse(b));
+    T.load.then(song => { if (this.job === job) this.start((ac, out, t) => T.snd ? this.loop(ac, out, song, t) : window.Midi.player(ac, out, song, t)); },
+      () => { if (T.snd) { T.load = null; if (this.job === job) this.mute(); return; } T.bad = true; if (this.job === job) this.start((ac, out, t) => tune(ac, out, T.id, t)); });
   }
+  loop(ac, out, buf, t) { const s = this.src = ac.createBufferSource(); s.buffer = buf; s.loop = true; s.connect(out); s.start(t); return () => {}; }
   start(make) {
     try {
       clearInterval(this.pt); if (this.gn) this.gn.disconnect();
@@ -384,7 +385,7 @@ class Component extends DCLogic {
   skip(d) { const on = this.state.on; if (on) this.mute(); this.tr = (this.tr + d + TUNES.length) % TUNES.length; this.setState({ tr: this.tr }); if (on) this.play(); }
   prevT = () => this.skip(-1);
   nextT = () => this.skip(1);
-  mute() { clearInterval(this.pt); this.job = null; if (this.gn) { try { this.gn.disconnect(); } catch (e) {} this.gn = null; } if (this.state.on) this.setState({ on: false }); }
+  mute() { clearInterval(this.pt); this.job = null; if (this.src) { try { this.src.stop(); } catch (e) {} this.src = null; } if (this.gn) { try { this.gn.disconnect(); } catch (e) {} this.gn = null; } if (this.state.on) this.setState({ on: false }); }
   componentDidUpdate() { this.snap(); }
   // keep centred pixel text on whole pixels
   snap() { document.querySelectorAll('.md .ps,.nv .sc-interp,.w97 h2 .sc-interp,.lg .sc-interp,.bt .sc-interp,.hx .sc-interp,.ic .sc-interp,.cb .sc-interp,.ft p').forEach(x => { x.style.position = 'relative'; x.style.left = '0px'; const l = x.getClientRects()[0]; if (l) x.style.left = (Math.round(l.left) - l.left) + 'px'; }); }
