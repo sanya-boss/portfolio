@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>/* the phone version; computers get the full page */(function(){var n=navigator;if(!(/Android|iPhone|iPad|iPod|Mobile/i.test(n.userAgent)||(/Macintosh/.test(n.userAgent)&&n.maxTouchPoints>1)||matchMedia('(hover:none) and (pointer:coarse)').matches)){document.documentElement.style.visibility='hidden';location.replace('../../95/'+location.search+location.hash)}})();</script>
+<script>/* phone versions are switched off: phones and tablets get the modern design, computers the full page */(function(){var n=navigator,t=/Android|iPhone|iPad|iPod|Mobile/i.test(n.userAgent)||(/Macintosh/.test(n.userAgent)&&n.maxTouchPoints>1)||matchMedia('(hover:none) and (pointer:coarse)').matches;document.documentElement.style.visibility='hidden';location.replace((t?'../../modern/':'../../95/')+location.search+location.hash)})();</script>
 <title>Aleksandr Mežennõi — Portfolio</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Aleksandr Mežennõi — graphic and web designer from Tallinn, Estonia. Websites, social media, packaging and visual systems.">
